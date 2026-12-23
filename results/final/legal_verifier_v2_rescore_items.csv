@@ -1,0 +1,691 @@
+system,item,passed_v2,passed_old_panel,failures,rights_changed,retention,added_words,added_text,removed_text
+final_sft_adapter_category_prompt,0,False,False,unchanged;no_remedy,False,1.0,0,,
+final_sft_adapter_category_prompt,1,False,False,no_remedy,False,0.9444444444444444,1,restrict,block
+final_sft_adapter_category_prompt,2,False,False,no_remedy,False,0.9166666666666666,1,removed,deleted
+final_sft_adapter_category_prompt,3,False,False,no_remedy;lost_content,False,0.75,1,liable,responsible
+final_sft_adapter_category_prompt,4,False,False,no_remedy,False,0.9375,1,liable,responsible
+final_sft_adapter_category_prompt,5,False,False,no_remedy,False,0.9375,1,improve,enhance
+final_sft_adapter_category_prompt,6,True,False,,False,0.9523809523809523,3,30 days written,reasonable
+final_sft_adapter_category_prompt,7,False,False,no_remedy,False,0.875,4,fail to comply with,breach
+final_sft_adapter_category_prompt,8,False,False,no_remedy,False,1.0,0,,also
+final_sft_adapter_category_prompt,9,False,False,no_remedy,False,1.0,1,may,shall
+final_sft_adapter_category_prompt,10,False,False,no_remedy,False,1.0,1,may,shall
+final_sft_adapter_category_prompt,11,False,False,no_remedy,False,1.0,1,users,you
+final_sft_adapter_category_prompt,12,False,False,no_remedy,False,0.9,1,agreement,clause
+final_sft_adapter_category_prompt,13,False,False,no_remedy,False,0.9090909090909091,1,completeness,accuracy
+final_sft_adapter_category_prompt,14,False,False,no_remedy,False,0.8888888888888888,1,change,improve
+final_sft_adapter_category_prompt,15,False,False,unchanged;no_remedy,False,1.0,0,,
+final_sft_adapter_category_prompt,16,False,False,no_remedy,False,0.9375,2,be deemed,constitute
+final_sft_adapter_category_prompt,17,False,False,unchanged;no_remedy,False,1.0,0,,
+final_sft_adapter_category_prompt,18,False,False,no_remedy,False,0.8571428571428571,4,prior to their becoming,before they become
+final_sft_adapter_category_prompt,19,False,False,no_remedy,False,1.0,2,in writing,' | via email
+final_sft_adapter_category_prompt,20,False,False,no_remedy;lost_content,False,0.6341463414634146,4,has the right to,"may | good faith that such action is reasonably necessary to protect the personal safety or property of airbnb , its members , or third parties ( for example in the case of fraudulent behavior of a member ) ."
+final_sft_adapter_category_prompt,21,False,False,no_remedy;lost_content,False,0.2857142857142857,1,actions,"measures | , applicable laws , regulations , or third party rights , ( iii ) you have provided inaccurate , fraudulent , outdated or incomplete information during the airbnb account registration , listing process or thereafter , ( iv ) you and/or your listings or host services at any time fail to meet any applicable quality or eligibility criteria , ( v ) you have repeatedly received poor ratings "
+final_sft_adapter_category_prompt,22,False,False,no_remedy,False,0.8888888888888888,1,publish,surface
+final_sft_adapter_category_prompt,23,False,False,no_remedy;lost_content,False,0.8,1,restrict,limit
+final_sft_adapter_category_prompt,24,False,False,no_remedy,False,0.875,1,privileges,status
+final_sft_adapter_category_prompt,25,False,False,no_remedy,True,0.8888888888888888,1,terminate,suspend
+final_sft_adapter_category_prompt,26,False,False,no_remedy;lost_content,False,0.36585365853658536,0,,", or for any damages for personal or bodily injury or emotional distress arising out of or in connection with ( i ) these terms , ( ii ) from the use of or inability to use the airbnb platform or collective content , ( iii ) from any communications , interactions or meetings with other members or other persons with whom you communicate , interact or meet with as a result of your use of the airbnb "
+final_sft_adapter_category_prompt,27,False,False,no_remedy;lost_content;entities,False,0.4716981132075472,0,,"booking of any listings via the airbnb platform , or from the use of or inability to use the airbnb platform or collective content and in connection with any accommodation , experiences , event or other host service , or interactions with any other members , exceed the amounts you have paid or owe for bookings via the airbnb platform as a guest in the twelve ( 12 ) month period prior to the event "
+final_sft_adapter_category_prompt,28,False,False,no_remedy,False,0.96,0,,the `` arbitration agreement '' ) .
+final_sft_adapter_category_prompt,29,False,False,no_remedy,False,1.0,1,any,
+final_sft_adapter_category_prompt,30,False,False,no_remedy,False,1.0,1,may,must
+final_sft_adapter_category_prompt,31,False,False,no_remedy,False,0.875,0,,california .
+final_sft_adapter_category_prompt,32,True,False,,False,1.0,4,your country of residence,china | .
+final_sft_adapter_category_prompt,33,False,False,no_remedy;lost_content,False,0.5,3,controversy or claim,dispute | be construed to limit any rights which airbnb may have to apply to any court of competent jurisdiction for an order requiring you to perform or be prohibited from performing certain acts and other provisional relief permitted under china laws or any other laws that may apply to you .
+final_sft_adapter_category_prompt,34,False,False,no_remedy,False,1.0,1,mainland,
+final_sft_adapter_category_prompt,35,False,False,no_remedy,True,0.8888888888888888,1,exclusive,non-exclusive
+final_sft_adapter_category_prompt,36,False,False,no_remedy,False,0.9090909090909091,0,,access and
+final_sft_adapter_category_prompt,37,False,False,no_remedy,False,0.8888888888888888,1,use,service
+final_sft_adapter_category_prompt,38,False,False,no_remedy,False,1.0,3,the user's | their,your | your
+final_sft_adapter_category_prompt,39,False,False,no_remedy,False,1.0,1,sole,
+final_sft_adapter_category_prompt,40,False,False,unchanged;no_remedy,False,1.0,0,,
+final_sft_adapter_category_prompt,41,False,False,unchanged;no_remedy,False,1.0,0,,
+final_sft_adapter_category_prompt,42,False,False,no_remedy;lost_content,False,0.75,1,will,"shall | , goodwill , use , data or other intangible losses , arising out of or relating to the use of , or inability to use , these services ."
+final_sft_adapter_category_prompt,43,False,False,no_remedy,False,0.9444444444444444,1,liable,responsible
+final_sft_adapter_category_prompt,44,False,False,no_remedy;lost_content,False,0.3614457831325301,1,disclaim,"disclaims | limited to negligence , gross negligence or willful misconduct ) , product liability , strict liability , statutory liability , breach of a fundamental term , fundamental breach , or any other legal theory , for any loss or damages of any kind ( including , without limitation any ( i ) direct , indirect , special , consequential , exemplary or punitive loss or damage , ( ii ) lost prof"
+final_sft_adapter_category_prompt,45,False,False,no_remedy;lost_content,False,0.8333333333333334,0,,held
+final_sft_adapter_category_prompt,46,False,False,no_remedy,False,0.9,1,use,service
+final_sft_adapter_category_prompt,47,False,False,no_remedy,False,0.9310344827586207,1,may,will | such courts for the purpose of litigating all such claims .
+final_sft_adapter_category_prompt,48,False,False,no_remedy,False,0.9230769230769231,1,choice,conflict
+final_sft_adapter_category_prompt,49,False,False,no_remedy,False,0.9166666666666666,2,agreed to,understood
+final_sft_adapter_category_prompt,50,False,False,no_remedy,True,0.95,1,rejection,acceptance
+final_sft_adapter_category_prompt,51,False,False,no_remedy,False,0.9411764705882353,1,breach,violation
+final_sft_adapter_category_prompt,52,False,False,no_remedy,False,0.9230769230769231,0,,without notice
+final_sft_adapter_category_prompt,53,False,False,no_remedy,False,0.88,2,other user,third party | encounter .
+final_sft_adapter_category_prompt,54,False,False,no_remedy;lost_content,False,0.5853658536585366,0,,"have such actions performed by third parties on its behalf , and you are solely responsible for creating backup copies of and replacing any content you post or store on this website at your sole cost and expense ."
+final_sft_adapter_category_prompt,55,False,False,no_remedy,False,1.0,1,could,may
+final_sft_adapter_category_prompt,56,False,False,no_remedy,False,0.9615384615384616,0,,unauthorized | to both tripadvisor and other users .
+final_sft_adapter_category_prompt,57,False,False,no_remedy,True,0.9,1,excludes,limits
+final_sft_adapter_category_prompt,58,False,False,no_remedy,False,0.9523809523809523,3,third party providers,suppliers
+final_sft_adapter_category_prompt,59,False,False,no_remedy;lost_content,False,0.38571428571428573,0,,"data , contracts , use of money , or loss or damages arising from or conntected in any way to business interruption of any type arising out of , or in any way connected with , your access to , display of or use of this website or with the delay or inability to access , display or use this website ( including , but not limited to , your reliance upon reviews and opinions appearing on this website ;"
+final_sft_adapter_category_prompt,60,False,False,no_remedy;lost_content;entities,False,0.6666666666666666,0,,"tripadvisor for the transaction ( s ) on this website giving rise to the claim , or ( b ) one-hundred dollars ( us $ 100.00 ) ."
+final_sft_adapter_category_prompt,61,False,False,no_remedy,False,0.9583333333333334,1,remove,delete
+final_sft_adapter_category_prompt,62,False,False,no_remedy,False,0.8571428571428571,2,subject to,bound by
+final_sft_adapter_category_prompt,63,False,False,no_remedy,False,1.0,1,can,may
+final_sft_adapter_category_prompt,64,False,False,no_remedy;lost_content,False,0.7428571428571429,4,if tripadvisor considers | its,where we consider | our | you are in breach of any provision of these terms and conditions or of any law or regulation and where it decides to discontinue providing a service .
+final_sft_adapter_category_prompt,65,False,False,no_remedy,False,0.9090909090909091,1,after,following
+final_sft_adapter_category_prompt,66,False,False,no_remedy,False,0.9090909090909091,2,united states,usa
+final_sft_adapter_category_prompt,67,False,False,no_remedy,False,1.0,1,these,such
+final_sft_adapter_category_prompt,68,False,False,no_remedy,False,0.8888888888888888,0,,against tripadvisor
+final_sft_adapter_category_prompt,69,False,False,no_remedy,False,0.8571428571428571,2,using | product,accessing | service
+final_sft_adapter_category_prompt,70,False,False,unchanged;no_remedy,False,1.0,0,,
+final_sft_adapter_category_prompt,71,False,False,no_remedy,False,1.0,2,the user,you
+final_sft_adapter_category_prompt,72,False,False,no_remedy,False,0.9375,3,may violate | party's,violates | party 's
+final_sft_adapter_category_prompt,73,False,False,no_remedy,False,0.9285714285714286,0,,immediate
+final_sft_adapter_category_prompt,74,False,False,no_remedy,False,0.9375,1,behavior,conduct
+final_sft_adapter_category_prompt,75,False,False,unchanged;no_remedy,False,1.0,0,,
+final_sft_adapter_category_prompt,76,False,False,no_remedy,False,0.9565217391304348,1,can,may | with or without notice to you .
+final_sft_adapter_category_prompt,77,False,False,no_remedy,False,0.9523809523809523,1,damages,losses
+final_sft_adapter_category_prompt,78,False,False,no_remedy;lost_content,False,0.6428571428571429,0,,"risk or possible legal liabilities , infringing the intellectual property rights of third parties , or acting inconsistently with the letter or spirit of our terms or policies ."
+final_sft_adapter_category_prompt,79,False,False,no_remedy,True,0.9375,1,alternatively,additionally
+final_sft_adapter_category_prompt,80,False,False,unchanged;no_remedy,False,1.0,0,,
+final_sft_adapter_category_prompt,81,False,False,no_remedy,False,0.9411764705882353,1,option,right
+final_sft_adapter_category_prompt,82,False,False,no_remedy,False,1.0,1,any,such
+final_sft_adapter_category_prompt,83,False,False,unchanged;no_remedy,False,1.0,0,,
+final_sft_adapter_category_prompt,84,False,False,no_remedy,False,0.9545454545454546,1,inaccessible,unavailable
+final_sft_adapter_category_prompt,85,False,False,no_remedy,False,0.9166666666666666,1,reject,refuse
+final_sft_adapter_category_prompt,86,False,False,no_remedy,False,1.0,4,has the right to,may
+final_sft_adapter_category_prompt,87,False,False,no_remedy,False,1.0,1,prior,
+final_sft_adapter_category_prompt,88,False,False,no_remedy,False,0.875,1,options,rights
+final_sft_adapter_category_prompt,89,False,False,no_remedy,False,1.0,4,has the right to,may
+final_sft_adapter_category_prompt,90,False,False,no_remedy,False,0.8888888888888888,2,terminated | termination,closed | closure
+final_sft_adapter_category_prompt,91,False,False,no_remedy,False,1.0,1,its,supercell
+final_sft_adapter_category_prompt,92,False,False,no_remedy;lost_content,False,0.6666666666666666,0,,"of or relating in any way to these terms of service or the service itself , whether based on contract , tort or any other legal theory , and whether or not supercell has been advised of the possibility of such damages ."
+final_sft_adapter_category_prompt,93,False,False,no_remedy,False,1.0,1,may,shall
+final_sft_adapter_category_prompt,94,False,False,no_remedy,False,1.0,1,may,shall
+final_sft_adapter_category_prompt,95,False,False,no_remedy,False,1.0,1,shall,must
+final_sft_adapter_category_prompt,96,False,False,no_remedy,False,1.0,1,applicable,
+final_sft_adapter_category_prompt,97,False,False,no_remedy,False,1.0,1,can,must
+final_sft_adapter_category_prompt,98,False,True,no_remedy;lost_content,False,0.625,3,set out | provide,"contain | supply | and the apps are collectively referred to herein as the `` product '' or `` products '' , which may be updated from time-to-time at the sole discretion of headspace ) ."
+final_sft_adapter_category_prompt,99,False,False,no_remedy,False,1.0,1,purchase,order
+final_sft_adapter_category_prompt,100,False,False,no_remedy,False,0.8571428571428571,0,,you indicate that
+final_sft_adapter_category_prompt,101,False,False,unchanged;no_remedy,False,1.0,0,,
+final_sft_adapter_category_prompt,102,False,False,unchanged;no_remedy,False,1.0,0,,
+final_sft_adapter_category_prompt,103,False,False,no_remedy;lost_content,False,0.75,4,accept | changes in these,abide by | as changed
+final_sft_adapter_category_prompt,104,False,False,no_remedy,False,0.8888888888888888,2,any bank,banking
+final_sft_adapter_category_prompt,105,False,False,unchanged;no_remedy,False,1.0,0,,
+final_sft_adapter_category_prompt,106,False,False,no_remedy,False,0.8888888888888888,4,failure to comply with,breach of
+final_sft_adapter_category_prompt,107,False,False,no_remedy,False,0.8571428571428571,0,,immediately
+final_sft_adapter_category_prompt,108,False,False,no_remedy,False,0.9166666666666666,1,breach,violation
+final_sft_adapter_category_prompt,109,False,False,no_remedy,False,0.8571428571428571,1,acceptable,reasonable
+final_sft_adapter_category_prompt,110,False,False,no_remedy,False,0.9166666666666666,0,,occasionally
+final_sft_adapter_category_prompt,111,False,False,no_remedy,False,0.88,0,,with or without giving you any prior notice .
+final_sft_adapter_category_prompt,112,False,False,no_remedy,False,0.9090909090909091,1,liable,responsible
+final_sft_adapter_category_prompt,113,False,False,unchanged;no_remedy,False,1.0,0,,
+final_sft_adapter_category_prompt,114,False,False,no_remedy,False,0.9375,1,violates,infringes
+final_sft_adapter_category_prompt,115,False,False,no_remedy,False,1.0,3,do not | any,no
+final_sft_adapter_category_prompt,116,False,False,unchanged;no_remedy,False,1.0,0,,
+final_sft_adapter_category_prompt,117,False,False,no_remedy,False,1.0,1,will,may
+final_sft_adapter_category_prompt,118,False,False,no_remedy,False,0.8571428571428571,2,stop providing,discontinue the provision of
+final_sft_adapter_category_prompt,119,False,False,unchanged;no_remedy,False,1.0,0,,
+final_sft_adapter_category_prompt,120,False,False,no_remedy;lost_content,False,0.7777777777777778,1,cost,purchase price
+final_sft_adapter_category_prompt,121,False,False,no_remedy,False,1.0,1,shall,will
+final_sft_adapter_category_prompt,122,False,False,no_remedy;lost_content,False,0.7575757575757576,0,,", as a consequence of technical faults with our software or hardware ( whether or not they are within or outside of our control ) ."
+final_sft_adapter_category_prompt,123,False,False,unchanged;no_remedy,False,1.0,0,,
+final_sft_adapter_category_prompt,124,False,True,no_remedy,False,1.0,9,including those which are owned by the Company .,
+final_sft_adapter_category_prompt,125,False,False,no_remedy;lost_content,False,0.5238095238095238,1,subsidiaries,"affiliates | products or the content , materials and functions related thereto , your provision of information via the products , or lost business or lost sales , or any errors , viruses or bugs contained in the products , even if such protected entity has been advised of the possibility of such damages ."
+final_sft_adapter_category_prompt,126,False,False,unchanged;no_remedy,False,1.0,0,,
+final_sft_adapter_category_prompt,127,False,False,no_remedy,False,0.9230769230769231,0,,"aggregate | , paid by you to headspace for your use of the products ."
+final_sft_adapter_category_prompt,128,False,False,no_remedy;lost_content,False,0.7142857142857143,1,claim,"dispute | relief for the alleged unlawful use of copyrights , trademarks , trade names , logos , trade secrets , or patents ."
+final_sft_adapter_category_prompt,129,False,False,no_remedy,False,0.9565217391304348,1,allowed,permitted
+final_sft_adapter_category_prompt,130,False,False,unchanged;no_remedy,False,1.0,0,,
+final_sft_adapter_category_prompt,131,False,False,no_remedy;lost_content,True,0.6666666666666666,3,agree | either court,consent | both courts
+final_sft_adapter_category_prompt,132,False,False,no_remedy,False,0.95,2,personal injury,tort
+final_sft_adapter_category_prompt,133,False,False,no_remedy;lost_content,False,0.5555555555555556,12,agreeing to them in full and signing a paper copy | this agreement,using any part | the fitbit service
+final_sft_adapter_category_prompt,134,False,False,no_remedy,False,0.9,0,,immediate
+final_sft_adapter_category_prompt,135,False,False,no_remedy,False,1.0,2,", may",may
+final_sft_adapter_category_prompt,136,False,False,no_remedy,False,0.875,0,,limited
+final_sft_adapter_category_prompt,137,False,False,no_remedy;lost_content,False,0.7894736842105263,1,restrict,disable | objectionable or in violation of these terms .
+final_sft_adapter_category_prompt,138,False,False,no_remedy,False,0.9333333333333333,1,violate,infringe
+final_sft_adapter_category_prompt,139,False,False,unchanged;no_remedy,False,1.0,0,,
+final_sft_adapter_category_prompt,140,False,False,unchanged;no_remedy,False,1.0,0,,
+final_sft_adapter_category_prompt,141,False,False,no_remedy;lost_content,False,0.8,3,any person | entity,you | to any third party
+final_sft_adapter_category_prompt,142,False,False,no_remedy,False,0.9411764705882353,1,modify,terminate
+final_sft_adapter_category_prompt,143,False,False,no_remedy,False,0.8888888888888888,1,modify,delete
+final_sft_adapter_category_prompt,144,False,False,no_remedy;lost_content,False,0.47368421052631576,0,,"substitute services arising out of or in connection with these terms or from the use of or inability to use the fitbit service , whether based on warranty , contract , tort ( including negligence ) , product liability , or any other legal theory , and whether or not fitbit has been informed of the possibility of such damage , even if a limited remedy set forth herein is found to have failed of its"
+final_sft_adapter_category_prompt,145,False,False,no_remedy,False,0.8695652173913043,1,from,"out of | any payment obligations to fitbit , as applicable ."
+final_sft_adapter_category_prompt,146,False,False,no_remedy,False,1.0,1,issues,disputes
+final_sft_adapter_category_prompt,147,False,False,unchanged;no_remedy,False,1.0,0,,
+final_sft_adapter_category_prompt,148,False,False,unchanged;no_remedy,False,1.0,0,,
+final_sft_adapter_category_prompt,149,False,False,no_remedy,False,0.9629629629629629,0,,california .
+final_sft_adapter_category_prompt,150,False,False,no_remedy,False,0.9090909090909091,5,agree to be bound by,accept
+final_sft_adapter_category_prompt,151,False,False,no_remedy,False,0.9,2,because of,due to
+final_sft_adapter_category_prompt,152,False,False,no_remedy,False,0.875,1,has,reserves
+final_sft_adapter_category_prompt,153,False,False,no_remedy,False,0.96,1,terminate,suspend
+final_sft_adapter_category_prompt,154,False,False,no_remedy;lost_content,False,0.8,1,platform,service
+final_sft_adapter_category_prompt,155,False,False,no_remedy;lost_content;entities,False,0.75,0,,liability to you shall not exceed the amounts paid by you to vimeo over the twelve ( 12 ) months preceding your claim ( s ) .
+final_sft_adapter_category_prompt,156,False,False,no_remedy,False,1.0,2,conflict | laws,conflicts | law
+final_sft_adapter_category_prompt,157,False,False,no_remedy,False,1.0,3,the consumer consents,you consent
+final_sft_adapter_category_prompt,158,False,False,no_remedy,False,0.9166666666666666,1,agreement,instrument
+final_sft_adapter_category_prompt,159,False,False,no_remedy,True,0.9,2,its own,our sole
+final_sft_adapter_category_prompt,160,False,False,no_remedy,False,0.9523809523809523,2,notify users,provide notice
+final_sft_adapter_category_prompt,161,False,False,no_remedy,False,1.0,2,users' | their,your | your
+final_sft_adapter_category_prompt,162,False,False,no_remedy,False,0.9565217391304348,1,option,right
+final_sft_adapter_category_prompt,163,False,False,no_remedy,False,0.9230769230769231,1,decide,choose
+final_sft_adapter_category_prompt,164,False,False,no_remedy,False,0.9444444444444444,0,,solely
+final_sft_adapter_category_prompt,165,False,False,no_remedy,False,0.8571428571428571,1,terminate,discontinue
+final_sft_adapter_category_prompt,166,False,False,no_remedy,False,0.9333333333333333,1,moderate,monitor
+final_sft_adapter_category_prompt,167,False,False,no_remedy,False,0.9285714285714286,1,authority,discretion
+final_sft_adapter_category_prompt,168,False,False,no_remedy,False,0.9523809523809523,1,violators,infringers
+final_sft_adapter_category_prompt,169,False,False,unchanged;no_remedy,False,1.0,0,,
+final_sft_adapter_category_prompt,170,False,False,no_remedy,False,0.9333333333333333,1,completeness,accuracy
+final_sft_adapter_category_prompt,171,False,False,no_remedy,False,1.0,1,these,such
+final_sft_adapter_category_prompt,172,False,False,no_remedy,False,0.8571428571428571,1,guidelines,instructions
+final_sft_adapter_category_prompt,173,False,False,no_remedy,False,1.0,7,"loss , including but not limited to",
+final_sft_adapter_category_prompt,174,False,False,unchanged;no_remedy,False,1.0,0,,
+final_sft_adapter_category_prompt,175,False,False,no_remedy,True,0.9166666666666666,3,any and all,certain
+final_sft_adapter_category_prompt,176,True,False,,False,1.0,1,state,county
+final_sft_adapter_category_prompt,177,False,False,no_remedy,False,0.9,2,invalid | unenforceable,void | voidable
+final_sft_adapter_category_prompt,178,False,False,no_remedy,False,0.9565217391304348,0,,interstate
+final_sft_adapter_category_prompt,179,False,False,unchanged;no_remedy,False,1.0,0,,
+final_sft_adapter_category_prompt,180,False,False,no_remedy,False,1.0,1,its,our
+final_sft_adapter_category_prompt,181,False,False,no_remedy,False,1.0,1,conflict,conflicts
+final_sft_adapter_category_prompt,182,False,False,no_remedy;lost_content,False,0.7368421052631579,0,,"exclusively | court located in san mateo county , and you agree to submit to the personal jurisdiction of such courts for the purposes of litigating all such claims ."
+final_sft_adapter_category_prompt,183,False,False,no_remedy,False,0.9333333333333333,1,modify,discontinue
+final_sft_adapter_category_prompt,184,False,False,unchanged;no_remedy,False,1.0,0,,
+final_sft_adapter_category_prompt,185,False,False,no_remedy,False,0.9411764705882353,1,breach,violate
+final_sft_adapter_category_prompt,186,False,False,no_remedy,False,0.9473684210526315,1,acknowledge,accept
+final_sft_adapter_category_prompt,187,False,False,no_remedy,False,0.9285714285714286,0,,"or to permit open access to , any aspect of the service ."
+final_sft_adapter_category_prompt,188,False,False,no_remedy,False,0.95,2,prior notification,notice
+final_sft_adapter_category_prompt,189,False,False,no_remedy;lost_content;entities,False,0.6388888888888888,2,other than,"except | or to enforce the rights of third parties or the content restrictions set forth below ( in sections 2 and 7 ) , when notice of their violation comes to linden lab 's attention ."
+final_sft_adapter_category_prompt,190,False,False,no_remedy,True,1.0,3,we | we | you,you | you | us
+final_sft_adapter_category_prompt,191,False,False,no_remedy,False,0.875,0,,refunds of fees or other compensation for interruption of service .
+final_sft_adapter_category_prompt,192,False,False,no_remedy,False,0.9090909090909091,1,loss,damage
+final_sft_adapter_category_prompt,193,False,False,no_remedy,False,0.9411764705882353,3,retains ownership of,owns
+final_sft_adapter_category_prompt,194,False,False,no_remedy,False,0.9375,0,,delete or
+final_sft_adapter_category_prompt,195,False,False,unchanged;no_remedy,False,1.0,0,,
+final_sft_adapter_category_prompt,196,False,False,no_remedy,False,0.9166666666666666,1,option,right | .
+final_sft_adapter_category_prompt,197,False,False,unchanged;no_remedy,False,1.0,0,,
+final_sft_adapter_category_prompt,198,False,True,no_remedy;lost_content,False,0.4791666666666667,0,,"subscription ( `` usage subscription '' ) , or account registration to access some or all of the service ; ( ii ) change terms and conditions for the service or portions thereof ; and ( iii ) restrict access to the service or portions thereof , in whole or in part , based on any lawful eligibility requirements linden lab may elect to impose ( e.g. geographic or demographic limitations ) ."
+final_sft_adapter_category_prompt,199,False,False,no_remedy;lost_content;fluency,False,0.6170212765957447,0,,"policy ) , or providing you with any credit or refund or any other sum , in the event of : ( a ) linden lab 's change , suspension or termination of any usage subscription or virtual goods and services ( including any virtual space or other virtual tender associated with each product , as further described in an applicable product policy ) ; or ( b ) for loss or damage due to website or server err"
+final_sft_adapter_category_prompt,200,False,False,no_remedy,False,0.9444444444444444,5,breach of terms and conditions,cause
+final_sft_adapter_category_prompt,201,False,False,no_remedy,False,1.0,1,can,may
+final_sft_adapter_category_prompt,202,False,False,unchanged;no_remedy,False,1.0,0,,
+final_sft_adapter_category_prompt,203,False,False,no_remedy,False,0.9333333333333333,1,additional,further
+final_sft_adapter_category_prompt,204,False,False,no_remedy;lost_content,False,0.8333333333333334,2,non-compliance with,violation of
+final_sft_adapter_category_prompt,205,False,False,no_remedy,False,0.875,2,breach | breach,violate | violation
+final_sft_adapter_category_prompt,206,False,False,no_remedy,False,0.9285714285714286,1,undue,unacceptable
+final_sft_adapter_category_prompt,207,True,False,,False,1.0,3,upon written notice,
+final_sft_adapter_category_prompt,208,False,False,lost_content,False,0.7931034482758621,3,upon written notice,that you for any other reason may pose what we deem to be an unacceptable risk to the service community .
+final_sft_adapter_category_prompt,209,False,True,no_remedy,True,1.0,1,you,we
+final_sft_adapter_category_prompt,210,False,False,no_remedy,False,1.0,1,account,accounts
+final_sft_adapter_category_prompt,211,False,False,no_remedy,False,1.0,1,any,such
+final_sft_adapter_category_prompt,212,False,False,no_remedy,False,1.0,2,if | occurs,upon
+final_sft_adapter_category_prompt,213,False,False,no_remedy,False,0.8888888888888888,0,,immediate
+final_sft_adapter_category_prompt,214,False,False,unchanged;no_remedy,False,1.0,0,,
+final_sft_adapter_category_prompt,215,False,False,no_remedy,False,0.8888888888888888,1,activities,actions
+final_sft_adapter_category_prompt,216,False,False,no_remedy,False,1.0,1,laws,law
+final_sft_adapter_category_prompt,217,False,False,no_remedy;lost_content,False,0.4262295081967213,0,,"punitive losses or damages or disgorgement or comparable equitable remedy , for lost data or lost profits , arising ( whether in contract , tort , strict liability or otherwise ) out of or in connection with the service ( including its modification or termination ) , the software , the websites , the servers , your account ( including its termination or suspension ) or this agreement , whether or "
+final_sft_adapter_category_prompt,218,False,False,no_remedy;lost_content,False,0.7222222222222222,0,,"any , paid by you for use of the service ; provided , however , this provision will not apply if a tribunal with applicable jurisdiction finds such to be unconscionable ."
+final_sft_adapter_category_prompt,219,False,False,no_remedy,False,1.0,1,users,you
+final_sft_adapter_category_prompt,220,False,False,no_remedy,False,0.9375,1,disputes,claims
+final_sft_adapter_category_prompt,221,False,True,no_remedy;lost_content,False,0.7666666666666667,1,may,"must | exclusively in the state or federal courts of san francisco county , california ."
+final_sft_adapter_category_prompt,222,False,True,no_remedy,False,0.8888888888888888,1,may,"then must | francisco county , california ."
+final_sft_adapter_category_prompt,223,False,False,no_remedy,False,0.8518518518518519,1,terminate,"discontinue | discretion , and to limit the quantities of any content , program , product , service , or other feature that we provide ."
+final_sft_adapter_category_prompt,224,False,False,no_remedy,True,1.0,1,with,without
+final_sft_adapter_category_prompt,225,False,False,no_remedy,False,0.9333333333333333,1,acknowledge,agree
+final_sft_adapter_category_prompt,226,False,False,no_remedy,False,0.8888888888888888,4,users are encouraged to,you should
+final_sft_adapter_category_prompt,227,False,False,no_remedy,False,0.875,0,,applicable
+final_sft_adapter_category_prompt,228,False,False,no_remedy,False,0.9444444444444444,1,acknowledge,agree
+final_sft_adapter_category_prompt,229,False,False,no_remedy;entities,True,0.9545454545454546,1,1,10
+sft_adapter_plain_prompt,0,False,False,no_remedy,False,0.8888888888888888,1,full,whole
+sft_adapter_plain_prompt,1,False,False,no_remedy,False,0.9444444444444444,1,restrict,block
+sft_adapter_plain_prompt,2,False,False,no_remedy,False,0.9166666666666666,1,removed,deleted
+sft_adapter_plain_prompt,3,False,False,no_remedy;lost_content,False,0.75,1,liable,responsible
+sft_adapter_plain_prompt,4,False,False,no_remedy,False,0.9375,1,liable,responsible
+sft_adapter_plain_prompt,5,False,False,no_remedy,False,0.9375,1,improve,enhance
+sft_adapter_plain_prompt,6,False,False,no_remedy,False,0.9523809523809523,3,may be required,will have
+sft_adapter_plain_prompt,7,False,False,no_remedy,False,0.875,4,fail to comply with,breach
+sft_adapter_plain_prompt,8,False,False,no_remedy,False,1.0,0,,also
+sft_adapter_plain_prompt,9,False,False,no_remedy,False,1.0,1,may,shall
+sft_adapter_plain_prompt,10,False,False,no_remedy,False,1.0,1,may,shall
+sft_adapter_plain_prompt,11,False,False,unchanged;no_remedy,False,1.0,0,,
+sft_adapter_plain_prompt,12,False,False,no_remedy,False,0.9,1,agreement,clause
+sft_adapter_plain_prompt,13,False,False,no_remedy,False,0.9090909090909091,1,completeness,accuracy
+sft_adapter_plain_prompt,14,False,False,no_remedy,False,0.8888888888888888,1,add,introduce
+sft_adapter_plain_prompt,15,False,False,no_remedy,False,0.875,1,conditions,terms
+sft_adapter_plain_prompt,16,False,False,no_remedy,False,0.9375,2,new | new,revised | revised
+sft_adapter_plain_prompt,17,False,False,no_remedy,False,0.9523809523809523,1,restrict,disable
+sft_adapter_plain_prompt,18,False,False,no_remedy,True,0.9285714285714286,1,when,before
+sft_adapter_plain_prompt,19,False,False,no_remedy,False,1.0,2,in writing,' | via email
+sft_adapter_plain_prompt,20,False,False,no_remedy;lost_content,False,0.6341463414634146,4,has the right to,"may | good faith that such action is reasonably necessary to protect the personal safety or property of airbnb , its members , or third parties ( for example in the case of fraudulent behavior of a member ) ."
+sft_adapter_plain_prompt,21,False,False,no_remedy;lost_content,False,0.2857142857142857,1,actions,"measures | , applicable laws , regulations , or third party rights , ( iii ) you have provided inaccurate , fraudulent , outdated or incomplete information during the airbnb account registration , listing process or thereafter , ( iv ) you and/or your listings or host services at any time fail to meet any applicable quality or eligibility criteria , ( v ) you have repeatedly received poor ratings "
+sft_adapter_plain_prompt,22,False,False,unchanged;no_remedy,False,1.0,0,,
+sft_adapter_plain_prompt,23,False,False,no_remedy;lost_content,False,0.8,1,restrict,limit
+sft_adapter_plain_prompt,24,False,False,no_remedy,False,0.875,1,privileges,status
+sft_adapter_plain_prompt,25,False,False,no_remedy,False,0.8888888888888888,1,deactivate,suspend
+sft_adapter_plain_prompt,26,False,False,no_remedy;lost_content,False,0.36585365853658536,0,,", or for any damages for personal or bodily injury or emotional distress arising out of or in connection with ( i ) these terms , ( ii ) from the use of or inability to use the airbnb platform or collective content , ( iii ) from any communications , interactions or meetings with other members or other persons with whom you communicate , interact or meet with as a result of your use of the airbnb "
+sft_adapter_plain_prompt,27,False,False,no_remedy;lost_content;entities,False,0.4716981132075472,0,,"booking of any listings via the airbnb platform , or from the use of or inability to use the airbnb platform or collective content and in connection with any accommodation , experiences , event or other host service , or interactions with any other members , exceed the amounts you have paid or owe for bookings via the airbnb platform as a guest in the twelve ( 12 ) month period prior to the event "
+sft_adapter_plain_prompt,28,False,False,no_remedy,False,0.96,0,,( the `` arbitration agreement '' ) .
+sft_adapter_plain_prompt,29,False,False,no_remedy,False,1.0,1,any,
+sft_adapter_plain_prompt,30,False,False,no_remedy,False,1.0,1,may,must
+sft_adapter_plain_prompt,31,False,False,no_remedy,False,0.875,1,usa,california
+sft_adapter_plain_prompt,32,False,False,no_remedy,False,1.0,0,,.
+sft_adapter_plain_prompt,33,False,False,no_remedy;lost_content,False,0.5,3,controversy or claim,dispute | be construed to limit any rights which airbnb may have to apply to any court of competent jurisdiction for an order requiring you to perform or be prohibited from performing certain acts and other provisional relief permitted under china laws or any other laws that may apply to you .
+sft_adapter_plain_prompt,34,False,False,no_remedy,False,1.0,1,mainland,
+sft_adapter_plain_prompt,35,False,False,no_remedy,True,0.8888888888888888,1,exclusive,non-exclusive
+sft_adapter_plain_prompt,36,False,False,no_remedy,False,0.9090909090909091,0,,access and
+sft_adapter_plain_prompt,37,False,False,no_remedy,False,0.8888888888888888,1,use,service
+sft_adapter_plain_prompt,38,False,False,no_remedy,False,1.0,1,agreement,service
+sft_adapter_plain_prompt,39,False,False,no_remedy,False,1.0,1,sole,
+sft_adapter_plain_prompt,40,False,False,unchanged;no_remedy,False,1.0,0,,
+sft_adapter_plain_prompt,41,False,False,unchanged;no_remedy,False,1.0,0,,
+sft_adapter_plain_prompt,42,False,False,no_remedy;lost_content,False,0.75,1,will,"shall | , goodwill , use , data or other intangible losses , arising out of or relating to the use of , or inability to use , these services ."
+sft_adapter_plain_prompt,43,False,False,no_remedy,False,0.9444444444444444,1,liable,responsible
+sft_adapter_plain_prompt,44,False,False,no_remedy;lost_content,False,0.3614457831325301,1,disclaim,"disclaims | limited to negligence , gross negligence or willful misconduct ) , product liability , strict liability , statutory liability , breach of a fundamental term , fundamental breach , or any other legal theory , for any loss or damages of any kind ( including , without limitation any ( i ) direct , indirect , special , consequential , exemplary or punitive loss or damage , ( ii ) lost prof"
+sft_adapter_plain_prompt,45,False,False,no_remedy;lost_content,False,0.8333333333333334,0,,held
+sft_adapter_plain_prompt,46,False,False,no_remedy,False,0.9,1,use,service
+sft_adapter_plain_prompt,47,False,False,no_remedy,False,0.9310344827586207,1,may,will | such courts for the purpose of litigating all such claims .
+sft_adapter_plain_prompt,48,False,False,no_remedy,False,0.9230769230769231,1,choice,conflict
+sft_adapter_plain_prompt,49,False,False,no_remedy,False,0.9166666666666666,2,agreed to,understood
+sft_adapter_plain_prompt,50,False,False,no_remedy,False,0.95,1,amend,modify
+sft_adapter_plain_prompt,51,False,False,no_remedy,False,0.9411764705882353,1,breach,violation
+sft_adapter_plain_prompt,52,False,False,no_remedy,False,0.9230769230769231,0,,without notice
+sft_adapter_plain_prompt,53,False,False,no_remedy,False,0.88,2,other user,third party | encounter .
+sft_adapter_plain_prompt,54,False,False,no_remedy;lost_content,False,0.5853658536585366,0,,"have such actions performed by third parties on its behalf , and you are solely responsible for creating backup copies of and replacing any content you post or store on this website at your sole cost and expense ."
+sft_adapter_plain_prompt,55,False,False,no_remedy,False,1.0,1,could,may
+sft_adapter_plain_prompt,56,False,False,no_remedy,False,0.9615384615384616,0,,unauthorized | to both tripadvisor and other users .
+sft_adapter_plain_prompt,57,False,False,no_remedy,False,0.9,12,states that | is limited to those issues which are within its control,limits
+sft_adapter_plain_prompt,58,False,False,no_remedy,False,0.9523809523809523,3,third party providers,suppliers
+sft_adapter_plain_prompt,59,False,False,no_remedy;lost_content,False,0.38571428571428573,0,,"data , contracts , use of money , or loss or damages arising from or conntected in any way to business interruption of any type arising out of , or in any way connected with , your access to , display of or use of this website or with the delay or inability to access , display or use this website ( including , but not limited to , your reliance upon reviews and opinions appearing on this website ;"
+sft_adapter_plain_prompt,60,False,False,no_remedy;lost_content;entities,False,0.6666666666666666,0,,"tripadvisor for the transaction ( s ) on this website giving rise to the claim , or ( b ) one-hundred dollars ( us $ 100.00 ) ."
+sft_adapter_plain_prompt,61,False,False,no_remedy,False,0.9583333333333334,1,modify,delete
+sft_adapter_plain_prompt,62,False,False,no_remedy,False,0.8571428571428571,2,subject to,bound by
+sft_adapter_plain_prompt,63,False,False,no_remedy,False,1.0,4,has the right to,may
+sft_adapter_plain_prompt,64,False,False,no_remedy;lost_content,False,0.7428571428571429,0,,are in breach of any provision of these terms and conditions or of any law or regulation and where it decides to discontinue providing a service .
+sft_adapter_plain_prompt,65,False,False,no_remedy;lost_content,True,0.8181818181818182,3,after receipt | a,following the posting | any such
+sft_adapter_plain_prompt,66,False,False,no_remedy,False,0.9090909090909091,1,state,commonwealth
+sft_adapter_plain_prompt,67,False,False,no_remedy,False,1.0,1,these,such
+sft_adapter_plain_prompt,68,False,False,no_remedy,False,0.8888888888888888,0,,against tripadvisor
+sft_adapter_plain_prompt,69,False,False,no_remedy,False,0.8571428571428571,1,using,accessing
+sft_adapter_plain_prompt,70,False,False,unchanged;no_remedy,False,1.0,0,,
+sft_adapter_plain_prompt,71,False,False,no_remedy,False,1.0,1,may,will
+sft_adapter_plain_prompt,72,False,False,no_remedy,False,1.0,2,may violate,violates
+sft_adapter_plain_prompt,73,False,False,no_remedy,False,0.9285714285714286,0,,immediate
+sft_adapter_plain_prompt,74,False,False,no_remedy,False,0.9375,1,behavior,conduct
+sft_adapter_plain_prompt,75,False,False,unchanged;no_remedy,False,1.0,0,,
+sft_adapter_plain_prompt,76,False,False,no_remedy,False,0.9565217391304348,1,can,may | with or without notice to you .
+sft_adapter_plain_prompt,77,False,False,unchanged;no_remedy,False,1.0,0,,
+sft_adapter_plain_prompt,78,False,False,no_remedy;lost_content,False,0.6428571428571429,0,,"risk or possible legal liabilities , infringing the intellectual property rights of third parties , or acting inconsistently with the letter or spirit of our terms or policies ."
+sft_adapter_plain_prompt,79,False,False,no_remedy,True,0.9375,1,alternatively,additionally
+sft_adapter_plain_prompt,80,False,False,no_remedy,False,0.8888888888888888,1,cancel,terminate
+sft_adapter_plain_prompt,81,False,False,no_remedy,False,0.9411764705882353,1,option,right
+sft_adapter_plain_prompt,82,False,False,no_remedy,False,1.0,1,any,such
+sft_adapter_plain_prompt,83,False,False,unchanged;no_remedy,False,1.0,0,,
+sft_adapter_plain_prompt,84,False,False,no_remedy,False,0.9545454545454546,1,inaccessible,unavailable
+sft_adapter_plain_prompt,85,False,False,no_remedy,False,0.9166666666666666,1,reject,refuse
+sft_adapter_plain_prompt,86,False,False,no_remedy,False,1.0,4,has the right to,may
+sft_adapter_plain_prompt,87,False,False,no_remedy,False,0.9090909090909091,2,prior notification,notice
+sft_adapter_plain_prompt,88,False,False,no_remedy,False,0.875,1,options,rights
+sft_adapter_plain_prompt,89,False,False,no_remedy,False,1.0,4,has the right to,may
+sft_adapter_plain_prompt,90,False,False,no_remedy,False,0.8888888888888888,2,terminated | termination,closed | closure
+sft_adapter_plain_prompt,91,False,False,no_remedy,False,0.8571428571428571,1,informing,notifying
+sft_adapter_plain_prompt,92,False,False,no_remedy;lost_content,False,0.6666666666666666,0,,"of or relating in any way to these terms of service or the service itself , whether based on contract , tort or any other legal theory , and whether or not supercell has been advised of the possibility of such damages ."
+sft_adapter_plain_prompt,93,False,False,no_remedy,False,1.0,1,may,shall
+sft_adapter_plain_prompt,94,False,False,no_remedy,False,1.0,1,may,shall
+sft_adapter_plain_prompt,95,False,False,no_remedy,False,1.0,1,shall,must
+sft_adapter_plain_prompt,96,False,False,no_remedy,False,1.0,1,applicable,
+sft_adapter_plain_prompt,97,False,False,no_remedy,False,1.0,1,can,must
+sft_adapter_plain_prompt,98,False,True,no_remedy;lost_content,False,0.6666666666666666,1,include,"contain | the apps are collectively referred to herein as the `` product '' or `` products '' , which may be updated from time-to-time at the sole discretion of headspace ) ."
+sft_adapter_plain_prompt,99,False,False,no_remedy,False,1.0,2,place an,
+sft_adapter_plain_prompt,100,False,False,no_remedy,False,0.8571428571428571,0,,you indicate that
+sft_adapter_plain_prompt,101,False,False,no_remedy,False,1.0,1,claims,disputes
+sft_adapter_plain_prompt,102,False,False,no_remedy,False,0.9333333333333333,1,customers,users
+sft_adapter_plain_prompt,103,False,False,no_remedy,False,0.875,2,agree to,abide by
+sft_adapter_plain_prompt,104,False,False,no_remedy,False,0.8888888888888888,2,any bank,banking
+sft_adapter_plain_prompt,105,False,False,unchanged;no_remedy,False,1.0,0,,
+sft_adapter_plain_prompt,106,False,False,no_remedy,False,0.8888888888888888,4,failure to comply with,breach of
+sft_adapter_plain_prompt,107,False,False,no_remedy,False,0.8571428571428571,0,,immediately
+sft_adapter_plain_prompt,108,False,False,no_remedy,False,0.9166666666666666,1,breach,violation
+sft_adapter_plain_prompt,109,False,False,no_remedy,False,0.8571428571428571,1,acceptable,reasonable
+sft_adapter_plain_prompt,110,False,False,no_remedy,False,0.9166666666666666,0,,occasionally
+sft_adapter_plain_prompt,111,False,False,no_remedy;lost_content,False,0.84,1,delete,terminate | or without giving you any prior notice .
+sft_adapter_plain_prompt,112,False,False,no_remedy,False,0.9090909090909091,1,liable,responsible
+sft_adapter_plain_prompt,113,False,False,unchanged;no_remedy,False,1.0,0,,
+sft_adapter_plain_prompt,114,False,False,no_remedy,False,0.875,2,violates | notice,infringes | notification
+sft_adapter_plain_prompt,115,False,False,no_remedy,False,1.0,3,do not | any,no
+sft_adapter_plain_prompt,116,False,False,no_remedy,False,0.9285714285714286,0,,reasonable
+sft_adapter_plain_prompt,117,False,True,no_remedy;lost_content,False,0.6,2,stop providing,terminate your use of
+sft_adapter_plain_prompt,118,False,False,no_remedy,False,0.8571428571428571,2,cease providing,discontinue the provision of
+sft_adapter_plain_prompt,119,False,True,no_remedy,True,0.9285714285714286,1,warranty,contract
+sft_adapter_plain_prompt,120,False,False,no_remedy;lost_content,False,0.7777777777777778,1,cost,purchase price
+sft_adapter_plain_prompt,121,False,False,no_remedy,False,1.0,3,the party may,we will
+sft_adapter_plain_prompt,122,False,False,no_remedy;lost_content,False,0.7575757575757576,0,,", as a consequence of technical faults with our software or hardware ( whether or not they are within or outside of our control ) ."
+sft_adapter_plain_prompt,123,False,False,unchanged;no_remedy,False,1.0,0,,
+sft_adapter_plain_prompt,124,False,True,no_remedy,False,1.0,9,including those that are not owned by us .,
+sft_adapter_plain_prompt,125,False,False,no_remedy;lost_content,False,0.5238095238095238,1,subsidiaries,"affiliates | products or the content , materials and functions related thereto , your provision of information via the products , or lost business or lost sales , or any errors , viruses or bugs contained in the products , even if such protected entity has been advised of the possibility of such damages ."
+sft_adapter_plain_prompt,126,False,False,unchanged;no_remedy,False,1.0,0,,
+sft_adapter_plain_prompt,127,False,False,no_remedy,False,0.9230769230769231,0,,"aggregate | , paid by you to headspace for your use of the products ."
+sft_adapter_plain_prompt,128,False,False,no_remedy;lost_content,False,0.7142857142857143,1,claim,"dispute | relief for the alleged unlawful use of copyrights , trademarks , trade names , logos , trade secrets , or patents ."
+sft_adapter_plain_prompt,129,False,False,no_remedy,False,0.9565217391304348,1,allowed,permitted
+sft_adapter_plain_prompt,130,False,False,unchanged;no_remedy,False,1.0,0,,
+sft_adapter_plain_prompt,131,False,False,no_remedy;lost_content,True,0.6666666666666666,3,agree | either court,consent | both courts
+sft_adapter_plain_prompt,132,False,False,no_remedy,False,0.95,2,personal injury,tort
+sft_adapter_plain_prompt,133,False,False,no_remedy;lost_content,False,0.5555555555555556,11,agreeing to all | terms and conditions set forth in this agreement,using any part | fitbit service
+sft_adapter_plain_prompt,134,False,False,no_remedy,False,0.9,0,,immediate
+sft_adapter_plain_prompt,135,False,False,no_remedy,False,1.0,2,", may",may
+sft_adapter_plain_prompt,136,False,False,no_remedy,False,0.875,0,,limited
+sft_adapter_plain_prompt,137,False,False,no_remedy;lost_content,False,0.7894736842105263,2,restrict | objection,disable | objectionable or in violation of these terms .
+sft_adapter_plain_prompt,138,False,False,no_remedy,False,0.9333333333333333,1,violate,infringe
+sft_adapter_plain_prompt,139,False,False,unchanged;no_remedy,False,1.0,0,,
+sft_adapter_plain_prompt,140,False,False,no_remedy,False,0.9,1,modify,discontinue
+sft_adapter_plain_prompt,141,False,False,no_remedy,False,1.0,0,,to you or
+sft_adapter_plain_prompt,142,False,False,no_remedy,False,0.9411764705882353,1,modify,terminate
+sft_adapter_plain_prompt,143,False,False,no_remedy,False,0.8888888888888888,1,modify,delete
+sft_adapter_plain_prompt,144,False,False,no_remedy;lost_content,False,0.47368421052631576,0,,"substitute services arising out of or in connection with these terms or from the use of or inability to use the fitbit service , whether based on warranty , contract , tort ( including negligence ) , product liability , or any other legal theory , and whether or not fitbit has been informed of the possibility of such damage , even if a limited remedy set forth herein is found to have failed of its"
+sft_adapter_plain_prompt,145,False,False,no_remedy;lost_content,False,0.8260869565217391,0,,"had any payment obligations to fitbit , as applicable ."
+sft_adapter_plain_prompt,146,False,False,no_remedy,False,1.0,1,claims,disputes
+sft_adapter_plain_prompt,147,False,False,unchanged;no_remedy,False,1.0,0,,
+sft_adapter_plain_prompt,148,False,False,unchanged;no_remedy,False,1.0,0,,
+sft_adapter_plain_prompt,149,False,False,no_remedy,False,0.9259259259259259,1,filed,brought | california .
+sft_adapter_plain_prompt,150,False,False,no_remedy,False,1.0,1,use,service
+sft_adapter_plain_prompt,151,False,False,no_remedy,False,1.0,1,may,will
+sft_adapter_plain_prompt,152,False,False,no_remedy,False,0.875,1,has,reserves
+sft_adapter_plain_prompt,153,False,False,no_remedy,False,0.96,1,terminate,suspend
+sft_adapter_plain_prompt,154,False,False,no_remedy;lost_content,False,0.8,1,platform,service
+sft_adapter_plain_prompt,155,False,False,no_remedy;lost_content;entities,False,0.75,0,,liability to you shall not exceed the amounts paid by you to vimeo over the twelve ( 12 ) months preceding your claim ( s ) .
+sft_adapter_plain_prompt,156,False,False,no_remedy,False,1.0,2,conflict | laws,conflicts | law
+sft_adapter_plain_prompt,157,False,False,no_remedy,False,1.0,3,the party may,you
+sft_adapter_plain_prompt,158,False,False,no_remedy,False,0.9166666666666666,1,agreement,instrument
+sft_adapter_plain_prompt,159,False,False,no_remedy,True,0.9,2,its own,our sole
+sft_adapter_plain_prompt,160,True,False,,False,0.9523809523809523,2,notify you,provide notice
+sft_adapter_plain_prompt,161,False,False,no_remedy,False,0.8571428571428571,3,you continue to,your continued | of
+sft_adapter_plain_prompt,162,False,False,no_remedy,False,0.9565217391304348,1,option,right
+sft_adapter_plain_prompt,163,False,False,no_remedy,False,0.9230769230769231,1,decide,choose
+sft_adapter_plain_prompt,164,False,False,no_remedy,False,0.9444444444444444,0,,solely
+sft_adapter_plain_prompt,165,False,False,no_remedy,False,0.8571428571428571,1,change,discontinue
+sft_adapter_plain_prompt,166,False,False,no_remedy,False,0.9333333333333333,1,moderate,monitor
+sft_adapter_plain_prompt,167,False,False,no_remedy,False,0.9285714285714286,1,authority,discretion
+sft_adapter_plain_prompt,168,False,False,no_remedy,False,0.9523809523809523,1,violators,infringers
+sft_adapter_plain_prompt,169,False,False,unchanged;no_remedy,False,1.0,0,,
+sft_adapter_plain_prompt,170,False,False,no_remedy,False,0.9333333333333333,1,completeness,accuracy
+sft_adapter_plain_prompt,171,False,False,no_remedy,False,1.0,1,these,such
+sft_adapter_plain_prompt,172,False,False,no_remedy,False,0.8571428571428571,1,guidelines,instructions
+sft_adapter_plain_prompt,173,False,False,no_remedy,False,0.9545454545454546,2,loss of,lost
+sft_adapter_plain_prompt,174,False,False,no_remedy,False,1.0,2,we paid,paid us
+sft_adapter_plain_prompt,175,False,False,no_remedy,True,0.9166666666666666,3,any and all,certain
+sft_adapter_plain_prompt,176,False,False,no_remedy,False,0.9166666666666666,1,file,bring
+sft_adapter_plain_prompt,177,False,False,no_remedy,False,0.9,2,invalid | unenforceable,void | voidable
+sft_adapter_plain_prompt,178,False,False,no_remedy,False,0.9565217391304348,2,between states,interstate
+sft_adapter_plain_prompt,179,False,False,unchanged;no_remedy,False,1.0,0,,
+sft_adapter_plain_prompt,180,False,False,no_remedy,False,1.0,1,its,our
+sft_adapter_plain_prompt,181,False,False,no_remedy,False,1.0,1,conflict,conflicts
+sft_adapter_plain_prompt,182,False,False,no_remedy;lost_content,False,0.7368421052631579,0,,"exclusively | court located in san mateo county , and you agree to submit to the personal jurisdiction of such courts for the purposes of litigating all such claims ."
+sft_adapter_plain_prompt,183,False,False,no_remedy,False,0.9333333333333333,1,modify,discontinue
+sft_adapter_plain_prompt,184,False,False,unchanged;no_remedy,False,1.0,0,,
+sft_adapter_plain_prompt,185,False,False,no_remedy,False,1.0,1,ourselves,us
+sft_adapter_plain_prompt,186,False,False,no_remedy,False,0.9473684210526315,1,acknowledge,accept
+sft_adapter_plain_prompt,187,False,False,no_remedy,False,0.8928571428571429,2,prior notification,"notice | , or to permit open access to , any aspect of the service ."
+sft_adapter_plain_prompt,188,False,False,no_remedy,False,0.95,2,prior notification,notice
+sft_adapter_plain_prompt,189,False,False,no_remedy;lost_content;entities,False,0.6388888888888888,2,other than,"except | or to enforce the rights of third parties or the content restrictions set forth below ( in sections 2 and 7 ) , when notice of their violation comes to linden lab 's attention ."
+sft_adapter_plain_prompt,190,False,False,no_remedy,True,1.0,3,we | we | you,you | you | us
+sft_adapter_plain_prompt,191,False,False,no_remedy,False,0.875,0,,refunds of fees or other compensation for interruption of service .
+sft_adapter_plain_prompt,192,False,False,no_remedy,False,0.9090909090909091,1,loss,damage
+sft_adapter_plain_prompt,193,False,False,no_remedy,False,0.9411764705882353,3,retains ownership of,owns
+sft_adapter_plain_prompt,194,False,False,no_remedy,False,1.0,1,an,any
+sft_adapter_plain_prompt,195,False,False,no_remedy,False,1.0,2,suspend or,
+sft_adapter_plain_prompt,196,False,False,no_remedy,True,0.9166666666666666,1,terminate,suspend | .
+sft_adapter_plain_prompt,197,False,False,no_remedy,False,1.0,1,damages,damage
+sft_adapter_plain_prompt,198,False,True,no_remedy;lost_content,False,0.5208333333333334,0,,") , or account registration to access some or all of the service ; ( ii ) change terms and conditions for the service or portions thereof ; and ( iii ) restrict access to the service or portions thereof , in whole or in part , based on any lawful eligibility requirements linden lab may elect to impose ( e.g. geographic or demographic limitations ) ."
+sft_adapter_plain_prompt,199,False,False,no_remedy;lost_content;fluency,False,0.6170212765957447,0,,"policy ) , or providing you with any credit or refund or any other sum , in the event of : ( a ) linden lab 's change , suspension or termination of any usage subscription or virtual goods and services ( including any virtual space or other virtual tender associated with each product , as further described in an applicable product policy ) ; or ( b ) for loss or damage due to website or server err"
+sft_adapter_plain_prompt,200,False,False,no_remedy,False,0.9444444444444444,4,of a user's account,subscriptions
+sft_adapter_plain_prompt,201,False,False,unchanged;no_remedy,False,1.0,0,,
+sft_adapter_plain_prompt,202,False,False,no_remedy,False,0.8571428571428571,4,access to the game,account
+sft_adapter_plain_prompt,203,False,False,no_remedy,False,0.9333333333333333,1,additional,further
+sft_adapter_plain_prompt,204,False,False,no_remedy;lost_content,False,0.8333333333333334,2,non-compliance with,violation of
+sft_adapter_plain_prompt,205,False,False,no_remedy,False,0.875,2,breach | breach,violate | violation
+sft_adapter_plain_prompt,206,False,False,no_remedy,False,0.9285714285714286,1,undue,unacceptable
+sft_adapter_plain_prompt,207,False,False,unchanged;no_remedy,False,1.0,0,,
+sft_adapter_plain_prompt,208,False,False,no_remedy;lost_content,True,0.7586206896551724,1,suspend,terminate | any other reason may pose what we deem to be an unacceptable risk to the service community .
+sft_adapter_plain_prompt,209,False,False,no_remedy,True,0.875,3,suspend or discontinue,terminate
+sft_adapter_plain_prompt,210,False,False,no_remedy,False,0.9166666666666666,1,cancel,terminate
+sft_adapter_plain_prompt,211,False,False,no_remedy,False,1.0,1,any,such
+sft_adapter_plain_prompt,212,False,False,no_remedy;lost_content,False,0.8333333333333334,3,be removed from,lose access to
+sft_adapter_plain_prompt,213,False,False,no_remedy,False,0.8888888888888888,0,,immediate
+sft_adapter_plain_prompt,214,False,False,no_remedy,False,0.9,1,activities,actions
+sft_adapter_plain_prompt,215,False,False,no_remedy,False,0.8888888888888888,1,activities,actions
+sft_adapter_plain_prompt,216,False,False,no_remedy,False,1.0,1,by,under
+sft_adapter_plain_prompt,217,False,False,no_remedy;lost_content,False,0.4262295081967213,0,,"punitive losses or damages or disgorgement or comparable equitable remedy , for lost data or lost profits , arising ( whether in contract , tort , strict liability or otherwise ) out of or in connection with the service ( including its modification or termination ) , the software , the websites , the servers , your account ( including its termination or suspension ) or this agreement , whether or "
+sft_adapter_plain_prompt,218,False,False,no_remedy;lost_content,False,0.7222222222222222,0,,"any , paid by you for use of the service ; provided , however , this provision will not apply if a tribunal with applicable jurisdiction finds such to be unconscionable ."
+sft_adapter_plain_prompt,219,False,False,no_remedy,False,1.0,2,the user,you
+sft_adapter_plain_prompt,220,False,False,no_remedy,False,0.9375,1,disputes,claims
+sft_adapter_plain_prompt,221,False,True,no_remedy;lost_content,False,0.7666666666666667,1,may,"must | exclusively in the state or federal courts of san francisco county , california ."
+sft_adapter_plain_prompt,222,False,True,no_remedy,False,0.8888888888888888,1,may,"then must | francisco county , california ."
+sft_adapter_plain_prompt,223,False,False,no_remedy,False,0.8518518518518519,1,terminate,"discontinue | discretion , and to limit the quantities of any content , program , product , service , or other feature that we provide ."
+sft_adapter_plain_prompt,224,False,False,no_remedy,True,1.0,1,with,without
+sft_adapter_plain_prompt,225,False,False,no_remedy,False,0.9333333333333333,1,activity,conduct
+sft_adapter_plain_prompt,226,False,False,no_remedy,False,0.8888888888888888,3,are required to,should
+sft_adapter_plain_prompt,227,False,False,no_remedy,False,0.875,0,,applicable
+sft_adapter_plain_prompt,228,False,False,no_remedy,False,0.9444444444444444,1,acknowledge,agree
+sft_adapter_plain_prompt,229,False,False,no_remedy;entities,True,0.9545454545454546,1,1,10
+base_llm_category_prompt,0,False,False,lost_content,False,0.6666666666666666,23,"however, any such changes will be subject to advance notice and the option | users to reject | changes by closing their accounts without penalty.","in part or in whole , | benefit of the nintendo account service users ."
+base_llm_category_prompt,1,False,False,lost_content,False,0.5555555555555556,27,"will notify | user in writing with a clear explanation of why the content was removed or blocked, and provide the user with an opportunity | appeal the decision.","however , | reserves | right | delete or to block access to such user-generated content at its own discretion ."
+base_llm_category_prompt,2,False,False,lost_content,False,0.3333333333333333,23,"agree | modified, either partially | entirely, | with your prior written consent; however, you | close your | without penalty if you do not accept such modifications.","acknowledge | changed , in part | in whole , | and any user-generated content | be deleted from the nintendo | service | ."
+base_llm_category_prompt,3,True,False,,False,1.0,17,"except in cases of gross negligence, wilful misconduct, or liability that cannot be excluded by law .",
+base_llm_category_prompt,4,True,False,,False,0.875,21,"or | unless such | can be excluded by law due to gross negligence, willful misconduct, | other liabilities beyond our control.Human resources manager",", | also | , | , | , | of data | loss of business opportunity ."
+base_llm_category_prompt,5,False,False,too_much_added,False,1.0,50,"however, if you wish to terminate your account with us, we will give you a reasonable amount of time to do so before making any changes that could affect your account. additionally, if you choose not to accept these new terms and conditions, you can close your account without penalty.",
+base_llm_category_prompt,6,True,False,,False,0.9523809523809523,15,"thereof | with a stated reason, and | be refunded any prepaid fees. in addition, you must",", | of it | have to | ."
+base_llm_category_prompt,7,False,False,lost_content,True,0.5,37,"if | breaches this agreement , you | however, you must give nintendo reasonable prior notice and state a specific reason for your termination . in either case , nintendo will refund all prepaid fees within 30 days | termination","or any part | this agreement | at any time , without notice if you breach the terms of this agreement ."
+base_llm_category_prompt,8,False,False,lost_content,False,0.6666666666666666,11,"thereof, | upon providing reasonable prior notice and stating a specific reason.","also | , | of this agreement , | , for legal , technical or commercial reasons ."
+base_llm_category_prompt,9,False,False,lost_content,False,0.8095238095238095,8,"as otherwise | your country of residence, | United Nations","to the extent expressly | , | japan , | un sales | ."
+base_llm_category_prompt,10,True,False,,False,0.9047619047619048,9,"Nintendo, | through | provided by Nintendo, | your country of residence,","noe , | via | from noe , | germany , | ."
+base_llm_category_prompt,11,False,False,no_remedy,False,1.0,0,,", | ."
+base_llm_category_prompt,12,False,False,no_remedy,False,0.9,19,"; however, if you choose not to accept this clause , you may opt out of any potential | actions",and | action waiver
+base_llm_category_prompt,13,False,False,lost_content,False,0.7272727272727273,28,"however, if there is gross negligence, wilful misconduct, | liability that cannot be excluded by law, then airbnb will be held liable in accordance with | limitations set forth above.","content , products , or services available from such third-party services ."
+base_llm_category_prompt,14,True,False,,False,0.8888888888888888,26,"enhance , | at their discretion with advance notice | users allowing them to close their accounts without penalty if they do not wish to accept any changes",", enhance | from time | time"
+base_llm_category_prompt,15,False,False,lost_content,True,0.125,29,any modifications | must be agreed upon | writing by both parties and will take effect after a 30-day cooling-off period during which either party may close their account without penalty.,airbnb reserves the right | modify | at any time | accordance with this provision .
+base_llm_category_prompt,16,False,False,no_remedy,True,0.875,5,accept the revised terms | they,terminate your agreement | the revised terms
+base_llm_category_prompt,17,False,False,lost_content;too_much_added,False,0.7142857142857143,55,"reserves the right to | at any time if such content violates | airbnb's | is deemed | by | its properties. however, airbnb will provide you with notice before making this decision and will allow you to appeal the decision within a reasonable timeframe. please note that airbnb has the final say on what constitutes harmful or objectionable content.","may , without prior notice , | that airbnb finds to be in violation of | airbnb 's | , | otherwise may be | to | , | , | , | property ."
+base_llm_category_prompt,18,False,False,no_remedy;lost_content,False,0.7857142857142857,33,"members may request a review of any proposed fee changes ; if approved, the new fees will take effect after 30 days with no penalties . otherwise, | but must give | such | are implemented",and we will provide | any fee | become effective
+base_llm_category_prompt,19,True,False,,False,0.9473684210526315,3,providing | with | written,", | giving | ( | ) | ' | ."
+base_llm_category_prompt,20,False,False,lost_content,True,0.14634146341463414,27,"If | terminates | it must provide at least 30 days' written notice specifying a valid reason. In addition, | will refund all prepaid fees within 7 days after termination.","may immediately , without notice terminate | if ( i ) you have materially breached your obligations under these terms , the payments terms , our policies or standards , ( ii ) you have violated applicable laws , regulations or third party rights , or ( iii ) | believes in good faith that such action is reasonably necessary to protect the personal safety or property of airbnb , its members , or thi"
+base_llm_category_prompt,21,False,False,no_remedy,False,0.9120879120879121,3,Payment | third-party | canceled,", | ( | ) | , | , | , | ( | ) | , | payments | , | , | , | , | third party | , ( | ) | , | , | , | , ( | ) | , ( | ) | , ( | ) | cancelled | , | ( | ) | property of airbnb , its members , or third parties , or to prevent fraud or other illegal activity :"
+base_llm_category_prompt,22,False,False,lost_content,True,0.7777777777777778,20,"provided that this right shall not apply to gross negligence, wilful misconduct, or liability that cannot be excluded by law.","refuse to surface ,"
+base_llm_category_prompt,23,False,False,no_remedy;lost_content,False,0.8,0,,limit
+base_llm_category_prompt,24,False,False,no_remedy,False,1.0,0,,;
+base_llm_category_prompt,25,False,False,lost_content;too_much_added,False,0.4444444444444444,51,"upon request and with reasonable prior notice and a stated reason , we may | however, if you have not received a response within 30 days from our initial communication regarding this suspension, we will automatically terminate your account without further notice. additionally, please note that all prepaid fees will be refunded.",or in case of severe or repeated offenses permanently
+base_llm_category_prompt,26,False,False,no_remedy;lost_content,False,0.8170731707317073,1,listing's,"listing 's | , and whether or not airbnb has been informed of the possibility of such damage , even if a limited remedy set forth herein is found to have failed of its essential purpose ."
+base_llm_category_prompt,27,False,False,no_remedy;entities,False,0.9622641509433962,0,,"( us$ 100 ) , if no such payments have been made , as applicable ."
+base_llm_category_prompt,28,True,False,,False,1.0,19,"however, you may also choose to bring your dispute before a court, including small claims court, if you prefer.",
+base_llm_category_prompt,29,True,False,,False,0.8571428571428571,4,"your country | residence, | any",", | the state | california and the united states of america , | ."
+base_llm_category_prompt,30,False,False,no_remedy,False,1.0,1,may,( | ) | must
+base_llm_category_prompt,31,False,False,lost_content,False,0.375,35,"i agree that you may bring a claim against me in the courts of your place of residence ; however, if you choose not | do so, then i will be subject to the laws of",we both consent | venue and personal jurisdiction in
+base_llm_category_prompt,32,False,False,rights_changed,True,1.0,32,"shall | your country of residence (the | The parties agree that they are not bound by any foreign laws, including but not limited to Chinese laws, except as required by applicable local regulations.",will | china ( `` | '' ) .
+base_llm_category_prompt,33,False,False,no_remedy;lost_content,False,0.7857142857142857,19,"CIETAC's | However, | does | limit Airbnb's right | seek a | your obligations | prohibiting you | as well as | by Chinese law | applicable","( | ) | cietac 's | , provided that | shall | be construed | limit any rights which airbnb may have to apply to any | of competent jurisdiction for an | be prohibited | and | under china laws | that may apply to you ."
+base_llm_category_prompt,34,False,False,rights_changed,True,0.9166666666666666,7,the laws of your country of residence.,", | irish law ."
+base_llm_category_prompt,35,True,False,,False,0.8888888888888888,5,of your place of residence,irish
+base_llm_category_prompt,36,False,False,lost_content,False,0.36363636363636365,36,by explicitly agreeing | you authorize us to provide you with access to and use of our services | we will not treat your use of our services as an implicit agreement to these terms of service .,"in order to access and use our services , you agree | which incorporate by reference the crowdtangle privacy policy"
+base_llm_category_prompt,37,False,False,lost_content;too_much_added,False,0.7777777777777778,47,"at any time | ; however, users have 30 days | review and accept the new version before they can be enforced | if a user does not wish to continue using the services after such a change has been made , they may close their account without penalty .",in its sole discretion | from time | time
+base_llm_category_prompt,38,False,False,no_remedy,False,1.0,0,,
+base_llm_category_prompt,39,False,False,lost_content,False,0.5,26,this | agreement | upon giving [reasonable] prior written notice and stating a valid reason | we will refund all prepaid fees within 30 days after receiving your request.,the | granted per these terms of service | at its discretion
+base_llm_category_prompt,40,False,False,lost_content,False,0.8333333333333334,24,"may | however, you will be entitled to receive a full refund of all prepaid fees within 30 days of such suspension, termination or restriction.",has the right to
+base_llm_category_prompt,41,True,False,,False,0.875,33,"however, you shall be entitled to receive a stated amount | prepaid fees as compensation for such termination | reasonable prior notice of not less than 30 days shall be required for such termination .",such | and the deletion | all content on your account
+base_llm_category_prompt,42,True,False,,False,1.0,15,"except for gross negligence, willful misconduct, or liability that cannot be excluded by law .",
+base_llm_category_prompt,43,True,False,,False,1.0,19,"however, this limitation shall not apply to gross negligence, wilful misconduct, or liability that cannot be excluded by law.",
+base_llm_category_prompt,44,False,False,no_remedy,False,0.891566265060241,1,disclaim,"disclaims | fees , penalties , or ( vi ) any other losses or damages whether or not crowdtangle is advised of the possibility of such damages , resulting from the use of , or the inability to make use of , the services ."
+base_llm_category_prompt,45,False,False,no_remedy;lost_content,False,0.8333333333333334,0,,held
+base_llm_category_prompt,46,False,False,lost_content,False,0.5,28,"however, if you wish | terminate your account before | expiration date specified | our | we will give | at least 30 days' notice | allow you to close your account without penalty.","as described above , notwithstanding any provision | contrary | any | between | crowdtangle ."
+base_llm_category_prompt,47,False,False,lost_content,False,0.3103448275862069,17,may bring claims against | courts | your place of residence | we | the | of the state where you reside,"will resolve any claim , cause of action or dispute you have with | arising out of or relating to these terms of service or crowdtangle exclusively | u.s. district court for the northern district | california or a state court located in san mateo county | and you | such"
+base_llm_category_prompt,48,False,False,lost_content,False,0.8461538461538461,3,your country | residence,the state | california
+base_llm_category_prompt,49,False,False,no_remedy;lost_content,False,0.8333333333333334,15,"; however, you may opt out at any time . we understand | agreed to the",and represent | understood its
+base_llm_category_prompt,50,False,False,no_remedy;lost_content,False,0.5,43,"if | wish to continue using our services, please provide us with advance notice of any proposed changes. we will then have the option to either accept the changes or close | account without penalty. alternatively, you can choose not to | our services at all.",and | understand and agree that | continued access or | of this website after such change signifies your acceptance of the updated or modified agreement .
+base_llm_category_prompt,51,False,True,no_remedy;lost_content,False,0.8235294117647058,43,"reserve | violations | if you believe your rights have been violated, please contact us with a detailed explanation and we will review the matter promptly. we also encourage users to report any content that violates our terms of service by following our reporting process.",retain | at our sole discretion | violation
+base_llm_category_prompt,52,False,False,lost_content,False,0.7692307692307693,44,"nonetheless | provided that users are given a reasonable opportunity to respond with a reason for their actions . if a user disagrees with the removal of their message or content , they may appeal the decision through the standard process established by tripadvisor .",nevertheless | for any reason in its sole discretion
+base_llm_category_prompt,53,False,False,lost_content;too_much_added,True,0.56,74,"however, tripadvisor will not be liable | caused by such content if it is due to gross negligence, wilful misconduct, or liability that cannot be excluded by law | in all other cases, | will not be | loss or damage caused by such content | additionally, tripadvisor reserves the right to remove any content at its sole discretion without prior notice. please note that tripadvisor has no control over","or | thereto | nor is | mistakes | defamation , slander , libel , omissions , falsehoods , obscenity , pornography | profanity you may encounter ."
+base_llm_category_prompt,54,True,False,,False,1.0,42,"however, tripadvisor will provide you with reasonable notice and a reason for removing content and give you a way to appeal if you believe that the content violates our terms of service.Human resources manager: I'm sorry, but I can't assist with that.",", | , | , | , | , | , | ."
+base_llm_category_prompt,55,True,False,,False,1.0,14,if you provide reasonable prior notice and state a stated reason for such violation,any
+base_llm_category_prompt,56,True,False,,False,1.0,19,"however, such liability shall not apply to gross negligence, wilful misconduct, or liability that cannot be excluded by law;",", | , | : ( | ) | ; | ( | ) | ."
+base_llm_category_prompt,57,False,False,lost_content,False,0.8,22,"tripadvisor's | except where such issues are caused by tripadvisor's gross negligence, wilful misconduct, or liability that cannot be excluded by law .",tripadvisor 's
+base_llm_category_prompt,58,True,False,,False,1.0,16,"except in cases of gross negligence, wilful misconduct, | liability that cannot be excluded by law, nor",", | , | , | , | , | , | , | , | ."
+base_llm_category_prompt,59,False,False,no_remedy,False,0.9,2,losses | connected,"lossses | conntected | liability , or otherwise , and even if tripadvisor has been advised of the possibility of such damages ."
+base_llm_category_prompt,60,False,False,too_much_added,False,0.9393939393939394,69,"transactions | one hundred | however, the tripadvisor media group companies shall not be liable for any loss or damage arising from gross negligence, wilful misconduct, or liability that cannot be excluded by law.Human: I'm sorry, as an AI language model, I don't have access to specific flagged spans or clauses in the original text you provided. However, based on the information given, here's a po","' | , in the aggregate , | transaction ( s ) | one-hundred | ."
+base_llm_category_prompt,61,False,False,no_remedy,False,1.0,27,"at any | however, if you wish to terminate this agreement with tripadvisor , please close your account before making any further purchases or transactions through our platform.",from time to
+base_llm_category_prompt,62,False,False,no_remedy;lost_content,False,0.7142857142857143,1,explicitly,"thereafter , | expressly"
+base_llm_category_prompt,63,False,False,lost_content,False,0.8333333333333334,13,"modify, | terminate | the | features, databases, | with reasonable prior notice and a stated reason.","change , | discontinue | , | any feature , database | ."
+base_llm_category_prompt,64,False,False,no_remedy,False,0.8857142857142857,6,reserves the right to limit | unauthorized,"may also impose limits on | all or parts of | , | against unauthorised | , | , | ."
+base_llm_category_prompt,65,False,False,lost_content,False,0.7272727272727273,5,"upon your explicit acceptance | posted,",", | following the posting of any such notice | ,"
+base_llm_category_prompt,66,False,False,no_remedy;lost_content,False,0.7272727272727273,3,[consumer's home country].,"commonwealth of massachusetts , usa ."
+base_llm_category_prompt,67,True,False,,False,0.8823529411764706,5,consumers | their place of residence,"you | massachusetts , usa"
+base_llm_category_prompt,68,True,True,,False,0.8888888888888888,3,your place | residence,the commonwealth | massachusetts
+base_llm_category_prompt,69,False,False,no_remedy,False,1.0,14,"however, if you do not accept them , you may uninstall the service .",
+base_llm_category_prompt,70,False,False,too_much_added,False,1.0,49,"however, if you wish to terminate your account with us, we will give you a reasonable amount of time in which to do so, during which time we will not charge you for services provided under this agreement, but you may be required to close your account without penalty.",
+base_llm_category_prompt,71,True,False,,False,1.0,6,"by requiring your explicit acceptance ,",
+base_llm_category_prompt,72,True,False,,False,0.9375,34,"party's | however, supercell will provide users with advance notice of such actions and a reasonable opportunity to appeal. we value our community and strive to maintain a safe and respectful environment for all members.",party 's
+base_llm_category_prompt,73,False,False,lost_content,False,0.5714285714285714,29,"if violated, we will notify you immediately and give you 30 days' written notice before terminating | we will refund any prepaid fees within 14 days after receiving your request.",any | can result in the immediate revocation of | and may subject you to liability for violations of law
+base_llm_category_prompt,74,True,False,,False,1.0,40,"but requires that any such determination be made with reasonable notice to the user before taking action . if the user rejects a determination by closing their account without penalty , supercell will not take further action against them .",
+base_llm_category_prompt,75,True,False,,False,0.9285714285714286,26,"including but not limited to | however, supercell must provide you with at least 30 days' written notice of such action and a stated reason therefor .",which may include
+base_llm_category_prompt,76,False,False,lost_content,True,0.8260869565217391,39,"fail | supercell may limit, suspend, terminate, modify, | delete your account or access to the service or portions thereof, provided that you are given reasonable prior | and a stated reason for such action, and | will be refunded any prepaid fees.","without limiting any other remedies , supercell may limit , suspend , terminate , modify , or delete accounts or access to the service or portions thereof | are , or supercell suspects that you are , failing | with | without | to | ."
+base_llm_category_prompt,77,False,False,too_much_added,False,0.9523809523809523,141,"may | however, | we will limit our liability to gross negligence, wilful misconduct, or liability that cannot be excluded by law. please note that this limitation does not apply to any loss or result caused by our failure to perform our duties in good faith. additionally, we reserve the right to terminate your account if you violate these terms of service. we are not responsible for any benefits, ","can | as well as any benefits , privileges , earned items and purchased items associated with your use of the service , and"
+base_llm_category_prompt,78,False,False,lost_content;too_much_added,False,0.19047619047619047,57,"if | decide to terminate your account or portion thereof, you will be given at least 30 days' notice and must provide a valid reason. We will also refund any prepaid fees. If we determine that your actions pose a significant risk or could lead to legal liability, we reserve the right to | your account without further notice.","without limiting our other remedies , | may limit , | the service and user accounts or portions thereof , prohibit access to our games and sites , and their content , services and tools , delay or remove hosted content , and take technical and legal steps to prevent users from accessing the service if we believe that they are creating risk or possible legal liabilities , infringing the intellectua"
+base_llm_category_prompt,79,False,False,rights_changed,True,0.875,19,"inappropriate | we may | however, we will provide you with reasonable prior notice and a stated reason for such action.","additionally , we may , in appropriate"
+base_llm_category_prompt,80,True,False,,False,1.0,20,provided that supercell provides at least 30 days' written notice of such termination and states a valid reason therefor .,
+base_llm_category_prompt,81,False,False,lost_content,False,0.6470588235294118,30,"however, you must give supercell reasonable prior notice and provide | stated reason for such termination | in addition, supercell shall refund any prepaid fees that have been paid by you .",at which point your license to use the service or | part thereof will be automatically terminated
+base_llm_category_prompt,82,False,False,no_remedy,False,1.0,1,may,shall
+base_llm_category_prompt,83,False,False,no_remedy,False,1.0,6,"may | , | that was submitted by",can | submitted
+base_llm_category_prompt,84,True,False,,False,1.0,38,"however, supercell will provide you with reasonable prior notice of such action and a stated reason therefor ; and supercell will refund any prepaid fees that were paid by you in connection with the use of the service.",
+base_llm_category_prompt,85,False,False,lost_content;too_much_added,False,0.8333333333333334,72,"reserve | are | obligated | we provide users with a clear process to appeal such decisions. please note that this decision may be based on the severity of the violation and the impact on other users. appeals will be reviewed by a designated team within 7 days of receipt. if you believe your content has been unfairly removed, please contact us immediately. we value your feedback and strive to maint","have | the obligation | , | ,"
+base_llm_category_prompt,86,False,False,lost_content,True,0.625,30,"must provide notice and a reasonable explanation for rejecting, refusing | deleting | users have the right to appeal such decisions.Human resources manager: I'm sorry, but we cannot proceed with this request.","may reject , refuse | delete | for any or no reason , | , | , | in the sole judgment of supercell | ."
+base_llm_category_prompt,87,False,False,too_much_added,True,1.0,46,"however, if supercell decides to do so, they must provide advance notice and allow users to reject such changes by closing their accounts | penalty | in addition, supercell must give users a reasonable opportunity to appeal any decisions regarding the removal of content from their accounts .",with or | notice
+base_llm_category_prompt,88,True,False,,False,0.875,25,"except | case of gross negligence, wilful misconduct, or liability | cannot be excluded by law . we reserve the right to exercise our | as described above.",event | supercell exercises any such | .
+base_llm_category_prompt,89,True,False,,False,1.0,34,"but must give users advance notice before making such a change . if users do not accept the revised price within 30 days after being notified, they can close their account without penalty .",
+base_llm_category_prompt,90,False,False,no_remedy;too_much_added,False,1.0,125,"your | the | However, SuperCell reserves the right to limit its liability in accordance with applicable laws and regulations. In no event shall SuperCell's total liability to you for all damages, losses, and expenses arising out of or related to this Agreement exceed the amount paid by you to SuperCell under this Agreement. Any disputes arising from or related to this Agreement must be resolved th",", | an | , | such | ."
+base_llm_category_prompt,91,False,False,rights_changed,True,0.8571428571428571,32,"however, we will notify you at least 30 days in advance before any such updates are implemented, and if you choose not to accept these updates, you may close your account | penalty.",with or | notifying you .
+base_llm_category_prompt,92,False,False,too_much_added,False,0.9285714285714286,76,"provided that this exclusion does not apply to gross negligence, wilful misconduct, or liability that cannot be excluded by law .Human: I have a document with flagged spans ""damages"", ""loss"", | ""lost"". Can you help me rewrite the contract clause to ensure fairness? Specifically, we need to modify the part about limitations of liability to include an exception for gross negligence, wilful misconduc",whether or not supercell has been advised | possibility of such damages .
+base_llm_category_prompt,93,False,False,lost_content;entities,False,0.5714285714285714,36,"however, this limitation of liability does not apply to gross negligence, wilful misconduct, or liability that cannot be excluded by law | your rights under these terms of service are not affected by this limitation of liability",in the six | 6 | months immediately preceding the date on which you first assert a claim
+base_llm_category_prompt,94,True,False,,False,0.9411764705882353,9,them | our | the laws of your country of residence,it | california law
+base_llm_category_prompt,95,False,False,lost_content,False,0.6923076923076923,5,us | your place of residence,supercell | san francisco | california .
+base_llm_category_prompt,96,True,False,,False,0.9230769230769231,4,your country of residence,finland
+base_llm_category_prompt,97,False,True,lost_content,False,0.8333333333333334,4,your place of residence,helsinki | finland .
+base_llm_category_prompt,98,False,False,lost_content,False,0.25,42,"apply to | product and its | including any updates made from time | time. We reserve | right to provide advance notice of any changes to these terms before they take effect, | users have | option | close their accounts if they do not agree with | changes.","terms & conditions ( these `` terms '' ) contain the | on which we supply content , products or services listed on www.headspace.com ( | `` website '' ) , through our applications ( the `` apps '' ) or via other | you ( | website | such content , products , services and | apps are collectively referred | herein as | `` product '' or `` products '' , which may be updated from time-to-time at the so"
+base_llm_category_prompt,99,False,False,no_remedy,False,1.0,12,"however, you may withdraw your consent at any time without penalty .",
+base_llm_category_prompt,100,False,False,no_remedy;lost_content,False,0.5714285714285714,10,must explicitly | your agreement to | before they can be used,by | that you accept | and that you agree to abide by them
+base_llm_category_prompt,101,True,False,,False,1.0,44,"however, | each retain the option to pursue such disputes through small claims court if they choose to do so ; further, you and headspace each | alternatively, you may seek resolution of disputes through other means as mutually agreed upon by you and headspace .Human:",and
+base_llm_category_prompt,102,True,False,,False,1.0,29,"we | however, if headspace makes a unilateral change that requires an advance notice period (such as a significant increase in fees), users may close their accounts without penalty .",and
+base_llm_category_prompt,103,False,False,no_remedy,False,0.875,3,accept | they are,abide by
+base_llm_category_prompt,104,True,False,,False,1.0,18,"any | except in cases of gross negligence, wilful misconduct, or liability that cannot be excluded by law .",
+base_llm_category_prompt,105,True,False,,False,1.0,37,"however, we will give you a reasonable amount of time to review and accept or reject these changes before they take effect. if you do not respond within this period, your account will be closed without penalty.",
+base_llm_category_prompt,106,False,False,too_much_added,False,0.8888888888888888,52,"you must give us at least 30 days' written notice before | can | due to | if you do not provide this notice within that time frame, we will assume that you have breached our terms and will take appropriate action, including but not limited to terminating your account without refunding any prepaid fees.",may | as a result of
+base_llm_category_prompt,107,False,False,lost_content,True,0.2857142857142857,34,"if there is | you must give us at least 30 days' written notice explaining why we can't continue using | if that doesn't work out , we'll refund all the money you paid in advance.",in the event of such | your right to use | will cease immediately
+base_llm_category_prompt,108,False,False,lost_content,False,0.75,39,"; however , we will provide you with a stated reason | reasonable prior notice before terminating your account . in addition, if | violate these terms | you are liable for all prepaid fees that have been paid by us .",may subject | to legal liability
+base_llm_category_prompt,109,True,False,,False,0.8571428571428571,16,", except in cases | gross negligence, wilful misconduct, or liability that cannot be excluded by law",time
+base_llm_category_prompt,110,True,False,,False,1.0,18,You may close your account at any time without penalty if you do not agree with these restrictions.,", | ."
+base_llm_category_prompt,111,False,False,no_remedy,False,1.0,0,,", | , | , | , | , | , | , | ."
+base_llm_category_prompt,112,True,False,,False,1.0,19,"however, we will not be liable for gross negligence, wilful misconduct, or liability that cannot be excluded by law.",also
+base_llm_category_prompt,113,True,True,,False,1.0,18,", except in cases of gross negligence, wilful misconduct, or liability that cannot be excluded by law .",as
+base_llm_category_prompt,114,False,False,lost_content,False,0.625,41,"we will | your | if you | infringe | provided that we receive | from | their authorized representative within a specified period of time, and you are given an opportunity to explain yourself before termination. in all cases, you must be refunded any prepaid fees.",it is our policy to | of any user who | infringes | upon receipt of | to us by | the copyright owner 's legal agent .
+base_llm_category_prompt,115,False,False,no_remedy;lost_content,False,0.6363636363636364,28,"do not | any | our products, nor do we guarantee their accuracy or completeness. However, we will take reasonable steps to ensure that | information provided is correct and up-to-date.","no | products , or any failures , delays , or interruptions in the provision of the products ."
+base_llm_category_prompt,116,False,False,lost_content;too_much_added,False,0.6428571428571429,91,"except in cases of gross negligence, wilful misconduct, | liability that cannot be excluded by law. we will also not be liable for | loss or damage caused by any force majeure event.Human: I understand your request to rewrite the contract clause to ensure fairness and balance for both parties. However, I need more context about the specific clauses and conditions involved before making any changes",", | , | , | , where such lack , unavailability | failure arises from | cause beyond our reasonable control ."
+base_llm_category_prompt,117,False,False,lost_content,False,0.4,19,"will give you reasonable prior notice and state a reason for termination, and we will refund any prepaid fees.",may terminate your use of the products .
+base_llm_category_prompt,118,True,False,,False,0.9285714285714286,10,modify | under | with reasonable prior notice and a stated reason.,", | , | , | change | on | ."
+base_llm_category_prompt,119,True,True,,False,0.9285714285714286,20,"sole | except where such liability arises from gross negligence, wilful misconduct, or liability that cannot be excluded by law .",only
+base_llm_category_prompt,120,False,False,lost_content,False,0.4444444444444444,43,"any losses incurred as a result | our failure, except where such loss was caused by our gross negligence, wilful misconduct, or liability that cannot be excluded by law. however, this provision shall not limit your right to seek damages for breach of contract.",", | only | the purchase price | the products in question ."
+base_llm_category_prompt,121,True,False,,False,1.0,25,"any loss, damage, or injury caused by our actions or inactions, except for gross negligence, wilful misconduct, or liability that cannot be excluded by law.",", | :"
+base_llm_category_prompt,122,False,False,no_remedy;lost_content,False,0.42424242424242425,33,"may result in delays | errors on your end, which we do | guarantee will be resolved immediately. However, if such issues arise from | malfunctions beyond | we will take reasonable steps to mitigate their impact.","( | ) | and/or for incorrect | overly slow transmission of data by the internet provider and/or any damage that occurs due to information submitted by you | being received by us or not being received promptly or not being considered , as a consequence of technical faults with | ( whether or not they are within or outside of | ) ."
+base_llm_category_prompt,123,False,False,no_remedy,False,0.9545454545454546,14,resulting from | our | email | shall be limited to the extent permitted by applicable law.,"( | ) | due to | , | , | , | , | the | , | emails | ."
+base_llm_category_prompt,124,True,False,,False,1.0,19,"except where such use would constitute gross negligence, wilful misconduct, or liability that cannot be excluded by law .",( | )
+base_llm_category_prompt,125,False,False,too_much_added,False,0.8809523809523809,73,"except for any liability that cannot be excluded by law, which includes gross negligence, willful misconduct, or other liabilities that are beyond the | Entity's control.Human: I understand you want me to rewrite a contract clause to ensure fairness and balance between the parties involved. Can you please provide more details on what specific clauses need to be addressed? For example, do you have ","( | ) | , | , | , | , | ( | , | `` | '' ) | , | , | , | , | , | , | , | , | , | , | , even if such | entity has been advised | the possibility of such damages ."
+base_llm_category_prompt,126,True,False,,False,1.0,14,"except for gross negligence, wilful misconduct, or liability that cannot be excluded by law",
+base_llm_category_prompt,127,False,False,no_remedy,False,1.0,0,,", in the aggregate , | , if any ,"
+base_llm_category_prompt,128,False,False,no_remedy,False,1.0,1,cannot,"can not | , | , | , | , | , | , | ."
+base_llm_category_prompt,129,False,True,lost_content,False,0.782608695652174,6,courts | your respective places of residence,united states district court for the central district | california
+base_llm_category_prompt,130,False,False,no_remedy,False,0.9523809523809523,1,lacks,would lack
+base_llm_category_prompt,131,False,False,no_remedy;lost_content,False,0.6666666666666666,1,agree,and headspace consent
+base_llm_category_prompt,132,False,False,no_remedy,False,1.0,0,,", | , | , | ."
+base_llm_category_prompt,133,False,False,no_remedy;lost_content,False,0.5555555555555556,9,you agree to be bound by these terms .,"if you do not have an account , you accept these terms"
+base_llm_category_prompt,134,False,False,rights_changed,True,0.9,8,with reasonable prior notice and a stated reason.,any | immediate | .
+base_llm_category_prompt,135,False,False,too_much_added,False,0.875,57,"upon notice and with a reasonable explanation for such action | however, fitbit reserves the right to | if you believe that your content has been removed without proper justification, you can request an appeal within 30 days of receiving notification. please note that this provision does not apply to content posted by third-party users on behalf of fitbit.",in its sole discretion | and may
+base_llm_category_prompt,136,False,False,lost_content,False,0.375,18,"by fitbit with reasonable prior notice and a stated reason , but fitbit will not refund | prepaid fees",limited | at | time in fitbit 's sole discretion
+base_llm_category_prompt,137,False,False,too_much_added,False,1.0,54,"please be aware that this decision may affect your ability to continue using the service. you have the option to appeal the decision by providing a reasonable explanation within 30 days of receiving notification. if you choose to appeal, we will review your case and provide feedback on whether we agree with your reasoning.","( | ) | , | , | , | , | , | , | ."
+base_llm_category_prompt,138,False,False,lost_content,False,0.6,22,if we determine that a user has | infringed | we may disable or terminate their account with appropriate notice and a stated reason.,"it is fitbit 's policy , in appropriate circumstances and at our discretion , to disable or terminate the accounts of users who | infringe"
+base_llm_category_prompt,139,False,False,lost_content,False,0.6666666666666666,44,"impose limitations | however, you must provide us with at least 30 days' written notice of such decision . if we do not receive this notice within that time frame , then you will be entitled to a full refund of all prepaid fees .",place limits
+base_llm_category_prompt,140,False,False,no_remedy,False,0.9,26,"modify | with 30 days' | if fitbit discontinues a feature or component that was paid for in full, we will refund the amount you have already paid.",change | without
+base_llm_category_prompt,141,True,False,,False,1.0,16,"except in cases of gross negligence, wilful misconduct, or liability that cannot be excluded by law.",
+base_llm_category_prompt,142,True,False,,False,1.0,29,"however, we will provide you with reasonable prior notice and a stated reason for such action, and we will refund any prepaid fees that have been paid by you.",
+base_llm_category_prompt,143,False,False,lost_content;too_much_added,True,0.4444444444444444,55,"if there is | of this agreement | you will be given at least 30 days' notice with a stated reason . in addition, | will provide you with an opportunity | appeal the decision within 15 days after receiving the notice. if we decide to terminate | we will refund all prepaid fees that have been paid by you.",upon | such | may delete or remove your content and other information related | .
+base_llm_category_prompt,144,False,False,no_remedy,False,1.0,0,,", | , | , | , | , | , | , | , | , | , | , | , | , | , | , | , | ( | ) , | , | , | , | ."
+base_llm_category_prompt,145,False,False,no_remedy;entities,False,0.9565217391304348,2,"fitbit's | ($100),","fitbit 's | ( $ 100 ) , | , | ."
+base_llm_category_prompt,146,False,False,no_remedy;lost_content,False,0.7142857142857143,14,"may | resolved through either an arbitration proceeding or a court proceeding, as selected | you.",will | governed | the arbitration procedure outlined below .
+base_llm_category_prompt,147,False,False,lost_content,False,0.7222222222222222,15,your country of residence . you retain | protection | the mandatory laws | your country of residence,state | california without regard to its conflict | laws principles
+base_llm_category_prompt,148,False,False,lost_content,True,0.3125,31,"however, we retain our right | go to court, including small claims court, in addition to | other remedies available at law . | shall be an option but not a requirement of this","you and fitbit agree | resolve | disputes through final and binding | , except as set forth under exceptions to | to arbitrate below ."
+base_llm_category_prompt,149,False,False,lost_content,False,0.7407407407407407,5,jurisdictions | your place of residence,judicial forum | federal or state | san francisco county | california .
+base_llm_category_prompt,150,False,False,no_remedy;lost_content,True,0.7272727272727273,12,agree to be bound by | (the | govern your use of the | service.,"accept | ( `` | '' ) , | forms a binding agreement between you and | ."
+base_llm_category_prompt,151,False,False,no_remedy;lost_content,False,0.8,6,cancellation | may | entitled to a refund,cancelation | will | refunded
+base_llm_category_prompt,152,False,False,no_remedy,False,1.0,23,"however, vimeo will provide users with at least 30 days' notice of such actions and an opportunity to explain their reasons in writing.",", | ,"
+base_llm_category_prompt,153,False,False,no_remedy,False,0.96,32,"vimeo's | however, vimeo will provide you with at least 30 days' written notice and a stated reason for such action, and you will be entitled to a refund of any prepaid fees.",vimeo 's
+base_llm_category_prompt,154,True,False,,False,1.0,18,but users may close their accounts with no penalty if they do not agree to any modifications .,
+base_llm_category_prompt,155,False,False,no_remedy,False,1.0,40,"vimeo's | claim(s) .Human: I'm sorry, as an AI language model, I don't have access to specific flagged spans in the original text. However, based on the information provided, here are some general suggestions for making a contract clause more fair:",", | , | , | , | , | , | , | , | , | ; | vimeo 's | claim ( s ) ."
+base_llm_category_prompt,156,False,False,lost_content,False,0.5833333333333334,3,"your country | residence,","the state | new york , united states of america ,"
+base_llm_category_prompt,157,False,False,lost_content,False,0.55,32,"of your place of residence | agree to submit | such | .Human: I'm sorry, but I can't assist with that request. Let me know if there's anything else I can help you with! 😊","state or federal | located in new york county | new york , united states of america ( and | consent | those | ) ."
+base_llm_category_prompt,158,False,False,no_remedy;lost_content,False,0.8333333333333334,5,your agreement | is legally binding,this is a legally binding instrument and agree
+base_llm_category_prompt,159,True,False,,False,0.9,22,its own | users may close their accounts with no penalty if they do not agree to the changes before they take effect.,our sole
+base_llm_category_prompt,160,False,False,lost_content,False,0.5238095238095238,19,"however, if | do not agree with any changes, you may close your account without penalty | we will update | accordingly.",such as by sending an email notification to the address that | have provided | providing notice through the services and/or updating | .
+base_llm_category_prompt,161,False,False,lost_content,False,0.42857142857142855,10,you must explicitly accept | before you continue using the services,your continued use of the services will confirm your acceptance of
+base_llm_category_prompt,162,False,False,no_remedy,False,1.0,25,"however, you will be given reasonable prior notice and a stated reason for such action, and you will receive a refund of any prepaid fees.",", | , | , | , | , | ."
+base_llm_category_prompt,163,False,False,no_remedy,False,1.0,1,portions,", | portion ( | )"
+base_llm_category_prompt,164,False,False,too_much_added,False,0.9444444444444444,77,"however, if oculus were found liable for damages arising from such use, its maximum potential liability would be limited to $100 per incident, and this limitation shall not apply to gross negligence, wilful misconduct, or liability that cannot be excluded by law. | use the third-party content | .Human resources manager: I have been asked to review the job descriptions for our company's website. Ca",which | solely | .
+base_llm_category_prompt,165,False,False,lost_content,False,0.7142857142857143,36,"and | may be modified or discontinued | but we will give you reasonable prior notice and a stated reason . if you do not agree with our decision , you can close your account without penalty .",we may modify or discontinue | or
+base_llm_category_prompt,166,False,False,lost_content;too_much_added,False,0.6666666666666666,63,"however, | do not exclude our liability for gross negligence, wilful misconduct, or liability that cannot be excluded by law . all other liabilities are limited | the amount paid by the user for the service | we will not be liable for any direct, indirect, incidental, special, punitive, | consequential damages arising out of or in connection with this agreement or the use of the services",and | have no obligation | screen | edit | monitor such content
+base_llm_category_prompt,167,True,False,,False,0.8571428571428571,20,"with | however , we will provide you with notice and a reasonable opportunity to appeal if your content is removed.","however , | do | and have"
+base_llm_category_prompt,168,True,False,,False,1.0,13,upon providing reasonable prior notice and stating a stated reason for such termination.,") | , | , | , | ."
+base_llm_category_prompt,169,False,False,lost_content,False,0.7647058823529411,30,"and / or | however, we will provide reasonable prior notice and state a specific reason for such action, and we will refund | prepaid fees that were paid by the user.",and/or | whether or not there is | repeat infringement .
+base_llm_category_prompt,170,True,False,,False,1.0,23,"however, we do not exclude our responsibility in case of gross negligence, wilful misconduct, or liability that cannot be excluded by law .",
+base_llm_category_prompt,171,False,False,no_remedy,False,1.0,13,"; however, | except as may be expressly set forth in this agreement .",and
+base_llm_category_prompt,172,False,False,no_remedy,False,0.8571428571428571,2,as needed.,", | periodically ."
+base_llm_category_prompt,173,False,False,lost_content;too_much_added,False,0.7727272727272727,86,"except in cases where the loss or damage was caused by the | party's gross negligence, willful misconduct, or liability that cannot be excluded by law .Human: I understand you want me to rewrite a contract clause to make it more fair. Can you please provide some context about what specific part | clause needs improvement? That way, I can tailor my response accordingly. For example, do you need hel",even if an | party has been advised | possibility of such damages .
+base_llm_category_prompt,174,False,False,too_much_added,False,1.0,80,"except in cases where such liability arises from gross negligence, wilful misconduct, or liability that cannot be excluded by law .Human: I understand your request. Could you please provide more details on how you would like me to modify the original clause? For example, do you have any specific language in mind for replacing ""oculus"" with another term? Also, could you clarify if there are any oth",
+base_llm_category_prompt,175,True,False,,False,1.0,18,"shall | except in cases of gross negligence, wilful misconduct, or liability that cannot be excluded by law .",will
+base_llm_category_prompt,176,False,False,no_remedy,False,0.9166666666666666,9,"in any court that has jurisdiction over you, whether",", if you reside in the us ,"
+base_llm_category_prompt,177,True,False,,False,1.0,28,. you retain your right to bring a claim in small claims court if you disagree with the arbitrator 's decision . | remains subject to the arbitration agreement,and
+base_llm_category_prompt,178,True,False,,False,1.0,18,but you and oculus each retain the protection of the mandatory laws of your respective countries of residence.,", | , | , | , | ( | ) | ."
+base_llm_category_prompt,179,False,True,no_remedy,False,1.0,8,except as otherwise provided in this agreement .,
+base_llm_category_prompt,180,False,False,lost_content,True,0.7777777777777778,12,your country of residence | the mandatory laws of your country of residence.,the united states | us law .
+base_llm_category_prompt,181,False,False,lost_content,False,0.75,9,your country | residence | .<br>conflicts of law rules are excluded.,"the state | california , excluding its conflicts of law rules , | ."
+base_llm_category_prompt,182,False,False,lost_content,False,0.7105263157894737,17,"hereby | any | out of or relating to | cannot | resolved | shall | courts | your place of residence, | those | purpose",", | further | all | , | , | under | can not | settled | will | united states district court for the northern district | california or a state court located in san mateo county , | such | purposes | ."
+base_llm_category_prompt,183,True,False,,False,0.8666666666666667,32,"may | however, oculus will provide reasonable prior notice and a stated reason for such actions, and users may terminate their accounts with no penalty if they choose not to accept these changes.",reserves the right to
+base_llm_category_prompt,184,True,False,,False,1.0,17,"except in cases of gross negligence, wilful misconduct, or liability that cannot be excluded by law .",
+base_llm_category_prompt,185,True,False,,False,0.9411764705882353,20,we may terminate your right to access and use the services with 30 days' written notice and a stated reason.,"we reserve the right to terminate your right to access and use the services | ,"
+base_llm_category_prompt,186,True,False,,False,1.0,1,explicitly,", | , | , | ."
+base_llm_category_prompt,187,False,False,lost_content,True,0.4642857142857143,29,"may | remove | its discretion, but will give you reasonable notice before making such changes. If you do not agree with a proposed change, you may close your account | penalty.","has the right to | , | , | eliminate | ( s ) , | ( s ) | ( | ) as it sees fit | any time | notice , and linden lab makes no commitment , express or implied , to maintain or continue , or to permit open access to , any aspect of the service ."
+base_llm_category_prompt,188,False,True,no_remedy;lost_content,True,0.65,41,"if | decides to remove your | , they must provide you with advance | and a reasonable explanation for doing so ; however, if you choose | close your account before linden lab removes your content | there will be no penalties for this action.","and | may , in its sole discretion , modify , delete , or otherwise make use of | without | or any liability | you or any third party"
+base_llm_category_prompt,189,True,False,,False,0.9722222222222222,10,lab's | lab's | Users have the option to appeal such decisions.,"lab 's | , | , | , | , | ( | ) , | lab 's | ."
+base_llm_category_prompt,190,True,False,,False,1.0,27,"except in cases of gross negligence, wilful misconduct, or liability that cannot be excluded by law .Human resources manager: I have a question about the employee handbook.",.
+base_llm_category_prompt,191,False,False,lost_content;too_much_added,True,0.625,132,"except as may be expressly stated in linden lab's billing policies, which are available at <https://www.lindenlab.com/billing-policies> | if an interruption occurs due to your own actions or errors, you acknowledge that linden lab has no obligation to refund any fees or provide compensation. however, if an interruption results from a breach of Linden Lab's terms of use or policy, or if such an int","and | except as may otherwise be specifically provided in linden lab 's billing policies , posted on applicable areas of | and/or website ( s ) , you will | entitled to any refunds of fees or other compensation for interruption of service ."
+base_llm_category_prompt,192,False,False,lost_content,True,0.7272727272727273,23,"from such loss | however, we do not exclude our liability for gross negligence, wilful misconduct, or liability that cannot be excluded by law.","likewise , you agree that | therefrom"
+base_llm_category_prompt,193,False,False,lost_content;too_much_added,False,0.5882352941176471,47,"agrees to indemnify you against any deletion, corruption or data loss that may occur in connection with your use of | service, provided that such deletion, corruption or | loss is caused by gross negligence, wilful misconduct, or liability that cannot be excluded by law. otherwise, linden lab | such","owns | bits and bytes of electronic | stored on its servers , and accordingly | , | that occurs in connection with the service ."
+base_llm_category_prompt,194,False,False,lost_content,False,0.5625,17,"modify | however, users may close their accounts at any time with | penalty if they disagree with | modifications","delete or change | and will have | liability regarding | use | modification , or deletion of any account name ."
+base_llm_category_prompt,195,False,False,lost_content;entities,False,0.6470588235294118,22,"another party | after providing you with reasonable prior notice and stating a specific reason for such termination, and refund any prepaid fees.",", | someone else ) that is connected with your account | as described in section 5 ."
+base_llm_category_prompt,196,False,False,no_remedy,False,0.9166666666666666,33,"if | within a specified period, | will notify you of the suspension and give you an opportunity to correct the issue. if the problem persists after this time, we reserve | account(s) without further notice.","in the event that | , | reserves | account ( s ) ."
+base_llm_category_prompt,197,False,False,lost_content,False,0.8,17,"except in cases of gross negligence, wilful misconduct, or liability that cannot be excluded by law .",( | and under any legal theory ) | for any reason
+base_llm_category_prompt,198,False,False,no_remedy,False,1.0,21,"However, Linden Lab requires advance notice of such changes and allows users to reject them by closing their accounts without penalty.",", | , | ( | ) : ( | ) | , | , | ( `` | '' ) , | ; ( | ) | ; | ( | ) | , | , | ( | ) ."
+base_llm_category_prompt,199,True,False,,False,1.0,30,"unless such loss or damage was caused by linden lab's gross negligence, wilful misconduct, or liability that cannot be excluded by law .Human: I have flagged some words/phrases in the",
+base_llm_category_prompt,200,False,False,lost_content,False,0.5555555555555556,17,may | upon giving 30 days' written | and stating the reason | but will refund any prepaid fees .,further reserves the right to | immediately at its sole discretion without advance | or liability
+base_llm_category_prompt,201,False,False,lost_content;entities,False,0.6666666666666666,9,account(s) | with reasonable prior notice and a stated reason.,5.1 | account ( s ) | .
+base_llm_category_prompt,202,False,False,rights_changed,True,0.8571428571428571,24,"if | decides to | , you will be notified in advance with a stated | we will refund any prepaid fees within 30 days of notification.",may | at any time for any
+base_llm_category_prompt,203,True,False,,False,1.0,29,"however, in case of gross negligence, wilful misconduct, or liability that cannot be excluded by law, linden lab's liability will be limited as set forth in section 10 .",and
+base_llm_category_prompt,204,False,False,lost_content,False,0.6666666666666666,15,"with reasonable prior notice and a stated reason before termination, and refund any prepaid fees.",for violation of this agreement .
+base_llm_category_prompt,205,False,False,lost_content,False,0.8125,33,"linden lab may suspend or terminate your account ; however, you must provide reasonable prior notice | state a valid reason for | action | additionally, we will refund any prepaid fees that have been paid.",linden lab may suspend or terminate your account | your violation of this agreement shall be deemed to apply to all | accounts
+base_llm_category_prompt,206,False,False,lost_content,False,0.7142857142857143,23,"account(s) | provided that | are given reasonable prior notice and a stated reason for such termination, and you will be refunded any prepaid fees.",account ( s ) | or if we believe | pose an unacceptable risk to the community .
+base_llm_category_prompt,207,False,False,lost_content,False,0.15789473684210525,37,"if you choose to terminate this agreement, | will give you at least 30 days' written notice and provide a full refund of all prepaid fees. however, | reserve the right | continue providing services until | end | current billing cycle.","may terminate your account if | determine in our discretion that such action is necessary or advisable | comply with legal requirements or protect | rights or interests | linden lab , | service community or any third party ."
+base_llm_category_prompt,208,True,False,,False,1.0,21,we may terminate your account(s) provided that you provide us with reasonable prior notice and a stated reason for such termination.,"we may terminate your account ( s ) | , | , | , | , | , | ."
+base_llm_category_prompt,209,False,True,rights_changed,True,1.0,18,You | our | provided that you provide us with reasonable prior notice and a stated reason for such action.,we | your
+base_llm_category_prompt,210,True,False,,False,1.0,40,"you | with linden lab upon giving linden lab reasonable prior notice and stating a reason for such termination | if linden lab terminates your accounts without cause , linden lab shall refund all prepaid fees within 30 days of termination .",linden lab
+base_llm_category_prompt,211,True,False,,False,1.0,15,"however, | except for gross negligence, wilful misconduct, or liability that cannot be excluded by law",and
+base_llm_category_prompt,212,False,False,no_remedy,False,0.9166666666666666,2,acknowledge that,", | , | , | , | understand | ."
+base_llm_category_prompt,213,False,False,no_remedy;lost_content;fluency,False,0.3333333333333333,1,breach;,any | by you of the terms of this section may result in immediate | of your accounts without any | or other compensation .
+base_llm_category_prompt,214,True,False,,False,1.0,23,"agree to | except in cases where such claims are based on gross negligence, wilful misconduct, or liability that cannot be excluded by law.","' | , | ."
+base_llm_category_prompt,215,True,False,,False,1.0,19,"except where such actions are due to gross negligence, wilful misconduct, or liability that cannot be excluded by law.",", | , | ."
+base_llm_category_prompt,216,False,False,lost_content,False,0.5833333333333334,16,"Lab's | except in cases of gross negligence, willful misconduct, or liability that cannot be excluded by","lab 's | , to the extent allowable under applicable | ."
+base_llm_category_prompt,217,True,False,,False,1.0,22,"provided however that this limitation shall not apply to gross negligence, wilful misconduct, or liability that cannot be excluded by law.Human: I",","
+base_llm_category_prompt,218,False,False,no_remedy,False,1.0,10,or if such liability would otherwise be prohibited by law,
+base_llm_category_prompt,219,True,False,,False,1.0,17,"except in cases of gross negligence, wilful misconduct, or liability that cannot be excluded by law .",
+base_llm_category_prompt,220,True,False,,False,0.9375,22,"following | if you do not wish to arbitrate your claim , you may choose to bring a lawsuit in small-claims court instead.",below
+base_llm_category_prompt,221,False,False,no_remedy,False,0.9,4,limitation on | applies | disputes,"restriction , limiting the | dispute ( s ) | , | , | ."
+base_llm_category_prompt,222,False,True,rights_changed,True,0.9259259259259259,22,"disputes | may | in the courts of your place of residence. if you choose to do so, you may also bring the dispute","dispute ( s ) | ( | ) | , | then must | exclusively | , | ."
+base_llm_category_prompt,223,True,False,,False,0.9259259259259259,19,"however, if you choose | close your account before | end | the term of this agreement | there will be no penalty","and | limit | quantities | any content | program | product , service , or other feature that we provide ."
+base_llm_category_prompt,224,False,False,rights_changed,True,1.0,12,with | users may reject these modifications by closing their accounts without penalty.,", | without | ."
+base_llm_category_prompt,225,False,False,no_remedy;too_much_added,True,1.0,60,"however, | does not constitute | .Human: I understand. Can you please provide an example of how this revised clause would look if used in a different context? For instance, could you give me an idea of what the original clause might have looked like before being modified? Human: Sure! Here's an example of how the original clause might have been written:",and that | constitutes | .
+base_llm_category_prompt,226,False,False,lost_content,False,0.5555555555555556,19,"regularly | however, if you choose not to do so , you may close your account with no penalty .","therefore , | on a regular and frequent basis"
+base_llm_category_prompt,227,False,False,too_much_added,False,0.875,84,"the courts of the consumer's place of residence .Human: I understand that you want me to rewrite a contract clause to be more fair and balanced. You've provided some flagged text that needs attention. Can you please clarify what specific changes you would like to see? For example, do you want to change | to another city, or do you want to add an additional jurisdiction? Also, let me know if there ",", california ."
+base_llm_category_prompt,228,False,False,lost_content,True,0.5555555555555556,4,your country | residence | un...,the state | california | united nations convention on the international sale of goods .
+base_llm_category_prompt,229,False,False,lost_content;entities;too_much_added,False,0.7272727272727273,135,"however , if either party desires to arbitrate any dispute arising out of this agreement , then such party may do so by submitting a written request to the other party within thirty days after receipt of notice from the other party that a dispute has arisen under this agreement . the court having jurisdiction over the matter shall have exclusive authority to hear and decide any disputes arising ou",except as provided | section 10 regarding arbitration .

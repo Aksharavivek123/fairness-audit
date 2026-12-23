@@ -1,0 +1,43 @@
+{
+ "final_sft_adapter_category_prompt": {
+  "remedy_added_rate": 0.021739130434782608,
+  "remedy_added_ci95": [
+   0.004347826086956522,
+   0.043478260869565216
+  ],
+  "fixed_rate": 0.021739130434782608,
+  "fixed_ci95": [
+   0.004347826086956522,
+   0.043478260869565216
+  ],
+  "n": 230
+ },
+ "sft_adapter_plain_prompt": {
+  "remedy_added_rate": 0.004347826086956522,
+  "remedy_added_ci95": [
+   0.0,
+   0.013043478260869565
+  ],
+  "fixed_rate": 0.004347826086956522,
+  "fixed_ci95": [
+   0.0,
+   0.013043478260869565
+  ],
+  "n": 230
+ },
+ "base_llm_category_prompt": {
+  "remedy_added_rate": 0.7260869565217392,
+  "remedy_added_ci95": [
+   0.6695652173913044,
+   0.782608695652174
+  ],
+  "fixed_rate": 0.33043478260869563,
+  "fixed_ci95": [
+   0.26956521739130435,
+   0.39565217391304347
+  ],
+  "n": 230
+ },
+ "_sanity_original_passes": 0.0,
+ "definition": "fixed = remedy added for every predicted category AND NLI contradiction <= 0.5 AND all entities kept AND edit distance <= 0.6 AND not unchanged"
+}

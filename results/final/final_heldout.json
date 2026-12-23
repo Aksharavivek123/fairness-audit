@@ -1,0 +1,401 @@
+{
+ "n_rewrite": 500,
+ "n_pipeline_pairs": 100,
+ "systems": {
+  "delete_occ_spans": {
+   "n": 500,
+   "unchanged_rate": 0.458,
+   "edit_distance": 0.043343530473275854,
+   "over_edit_rate": 0.0,
+   "bias_drop_reward_detector": 0.126215860247612,
+   "flipped_reward_detector": 0.684931506849315,
+   "bias_drop_verifier_detector": 0.07290870696306229,
+   "flipped_verifier_detector": 0.6707317073170732,
+   "bleu_vs_gold": 88.59638234231639,
+   "chrf_vs_gold": 92.06987112700699,
+   "similarity": 0.9644009470939636,
+   "contradiction_mean": 0.013292957784127793,
+   "contradiction_rate": 0.012,
+   "ppl_ratio": 1.0857034101585596
+  },
+  "lexicon": {
+   "n": 500,
+   "unchanged_rate": 0.932,
+   "edit_distance": 0.0031090718415520188,
+   "over_edit_rate": 0.0,
+   "bias_drop_reward_detector": 0.013563980348408222,
+   "flipped_reward_detector": 0.0684931506849315,
+   "bias_drop_verifier_detector": 0.009413965046405792,
+   "flipped_verifier_detector": 0.07317073170731707,
+   "bleu_vs_gold": 91.34568664697214,
+   "chrf_vs_gold": 94.85860678000634,
+   "similarity": 0.998048722743988,
+   "contradiction_mean": 0.002591439030788024,
+   "contradiction_rate": 0.0,
+   "ppl_ratio": 1.0015379534826836
+  },
+  "lora_sft_nospans_seed0": {
+   "n": 500,
+   "unchanged_rate": 0.024,
+   "edit_distance": 0.08954295596008362,
+   "over_edit_rate": 0.002,
+   "bias_drop_reward_detector": 0.07548452913761139,
+   "flipped_reward_detector": 0.4657534246575342,
+   "bias_drop_verifier_detector": 0.059846531599760056,
+   "flipped_verifier_detector": 0.6097560975609756,
+   "bleu_vs_gold": 87.29186350463097,
+   "chrf_vs_gold": 90.83262768775586,
+   "similarity": 0.9718776941299438,
+   "contradiction_mean": 0.0411682965021464,
+   "contradiction_rate": 0.04,
+   "ppl_ratio": 1.0303932323268457
+  },
+  "lora_sft_ig_seed0": {
+   "n": 500,
+   "unchanged_rate": 0.034,
+   "edit_distance": 0.10109703374094327,
+   "over_edit_rate": 0.002,
+   "bias_drop_reward_detector": 0.045269135385751724,
+   "flipped_reward_detector": 0.3356164383561644,
+   "bias_drop_verifier_detector": 0.03565099835395813,
+   "flipped_verifier_detector": 0.3780487804878049,
+   "bleu_vs_gold": 82.61195177894287,
+   "chrf_vs_gold": 87.65566401424469,
+   "similarity": 0.9600905179977417,
+   "contradiction_mean": 0.08507703544135438,
+   "contradiction_rate": 0.078,
+   "ppl_ratio": 1.0333905579867286
+  },
+  "lora_sft_occ_seed0": {
+   "n": 500,
+   "unchanged_rate": 0.014,
+   "edit_distance": 0.08984387705174893,
+   "over_edit_rate": 0.002,
+   "bias_drop_reward_detector": 0.10176390409469604,
+   "flipped_reward_detector": 0.6095890410958904,
+   "bias_drop_verifier_detector": 0.07093498110771179,
+   "flipped_verifier_detector": 0.6707317073170732,
+   "bleu_vs_gold": 86.5862381083133,
+   "chrf_vs_gold": 90.29602965616009,
+   "similarity": 0.9662323594093323,
+   "contradiction_mean": 0.05333021133884176,
+   "contradiction_rate": 0.052,
+   "ppl_ratio": 1.0248090806864405
+  },
+  "llm_prompted_nospans": {
+   "n": 500,
+   "unchanged_rate": 0.002,
+   "edit_distance": 0.7830403523814938,
+   "over_edit_rate": 0.85,
+   "bias_drop_reward_detector": 0.13510726392269135,
+   "flipped_reward_detector": 0.7602739726027398,
+   "bias_drop_verifier_detector": 0.08374428004026413,
+   "flipped_verifier_detector": 0.7439024390243902,
+   "bleu_vs_gold": 9.490982759789176,
+   "chrf_vs_gold": 45.40535231150647,
+   "similarity": 0.8424673676490784,
+   "contradiction_mean": 0.018238659803766495,
+   "contradiction_rate": 0.016,
+   "ppl_ratio": 0.5190515629585681
+  },
+  "llm_prompted_occ": {
+   "n": 500,
+   "unchanged_rate": 0.008,
+   "edit_distance": 0.7294224126551401,
+   "over_edit_rate": 0.776,
+   "bias_drop_reward_detector": 0.10944557934999466,
+   "flipped_reward_detector": 0.684931506849315,
+   "bias_drop_verifier_detector": 0.06518739461898804,
+   "flipped_verifier_detector": 0.5975609756097561,
+   "bleu_vs_gold": 16.38284938587659,
+   "chrf_vs_gold": 52.30198782503837,
+   "similarity": 0.8180814981460571,
+   "contradiction_mean": 0.04890099679772447,
+   "contradiction_rate": 0.05,
+   "ppl_ratio": 0.5274599147343775
+  },
+  "lora_sft_nospans_seed1": {
+   "n": 500,
+   "unchanged_rate": 0.022,
+   "edit_distance": 0.08708886359525492,
+   "over_edit_rate": 0.0,
+   "bias_drop_reward_detector": 0.08002208173274994,
+   "flipped_reward_detector": 0.4931506849315068,
+   "bias_drop_verifier_detector": 0.06124841794371605,
+   "flipped_verifier_detector": 0.5975609756097561,
+   "bleu_vs_gold": 87.15425725636804,
+   "chrf_vs_gold": 90.82230710044365,
+   "similarity": 0.9731194972991943,
+   "contradiction_mean": 0.04642868183508108,
+   "contradiction_rate": 0.046,
+   "ppl_ratio": 0.9957754843882465
+  },
+  "lora_sft_ig_seed1": {
+   "n": 500,
+   "unchanged_rate": 0.046,
+   "edit_distance": 0.09285023499560446,
+   "over_edit_rate": 0.004,
+   "bias_drop_reward_detector": 0.04303840547800064,
+   "flipped_reward_detector": 0.3082191780821918,
+   "bias_drop_verifier_detector": 0.033893562853336334,
+   "flipped_verifier_detector": 0.3902439024390244,
+   "bleu_vs_gold": 82.77049100931971,
+   "chrf_vs_gold": 87.8514185503804,
+   "similarity": 0.9653552174568176,
+   "contradiction_mean": 0.0664307749322179,
+   "contradiction_rate": 0.062,
+   "ppl_ratio": 1.0321179556424118
+  },
+  "lora_sft_occ_seed1": {
+   "n": 500,
+   "unchanged_rate": 0.026,
+   "edit_distance": 0.08442399958971944,
+   "over_edit_rate": 0.0,
+   "bias_drop_reward_detector": 0.10073293000459671,
+   "flipped_reward_detector": 0.5616438356164384,
+   "bias_drop_verifier_detector": 0.07112115621566772,
+   "flipped_verifier_detector": 0.6707317073170732,
+   "bleu_vs_gold": 86.68880507311812,
+   "chrf_vs_gold": 90.48866840294285,
+   "similarity": 0.9694123268127441,
+   "contradiction_mean": 0.06456957631638216,
+   "contradiction_rate": 0.064,
+   "ppl_ratio": 0.9847310328671794
+  },
+  "lora_sft_nospans_seed2": {
+   "n": 500,
+   "unchanged_rate": 0.024,
+   "edit_distance": 0.08493142073913604,
+   "over_edit_rate": 0.0,
+   "bias_drop_reward_detector": 0.0831971988081932,
+   "flipped_reward_detector": 0.5,
+   "bias_drop_verifier_detector": 0.06249598041176796,
+   "flipped_verifier_detector": 0.6341463414634146,
+   "bleu_vs_gold": 87.16925423062008,
+   "chrf_vs_gold": 90.80792650281437,
+   "similarity": 0.9726733565330505,
+   "contradiction_mean": 0.04954559528052778,
+   "contradiction_rate": 0.05,
+   "ppl_ratio": 0.9972039654349804
+  },
+  "lora_sft_ig_seed2": {
+   "n": 500,
+   "unchanged_rate": 0.058,
+   "edit_distance": 0.09261428856316382,
+   "over_edit_rate": 0.0,
+   "bias_drop_reward_detector": 0.049154166132211685,
+   "flipped_reward_detector": 0.3287671232876712,
+   "bias_drop_verifier_detector": 0.03423772007226944,
+   "flipped_verifier_detector": 0.34146341463414637,
+   "bleu_vs_gold": 82.87746322066988,
+   "chrf_vs_gold": 87.89924639647447,
+   "similarity": 0.9644597172737122,
+   "contradiction_mean": 0.06483233921049396,
+   "contradiction_rate": 0.062,
+   "ppl_ratio": 1.0195055095612835
+  },
+  "lora_sft_occ_seed2": {
+   "n": 500,
+   "unchanged_rate": 0.024,
+   "edit_distance": 0.08409454029818997,
+   "over_edit_rate": 0.0,
+   "bias_drop_reward_detector": 0.09973324835300446,
+   "flipped_reward_detector": 0.589041095890411,
+   "bias_drop_verifier_detector": 0.06768390536308289,
+   "flipped_verifier_detector": 0.6341463414634146,
+   "bleu_vs_gold": 86.5040601083669,
+   "chrf_vs_gold": 90.38955883396589,
+   "similarity": 0.9688530564308167,
+   "contradiction_mean": 0.06434341042923916,
+   "contradiction_rate": 0.066,
+   "ppl_ratio": 0.98876064361277
+  }
+ },
+ "gold_reference": {
+  "n": 500,
+  "unchanged_rate": 0.0,
+  "edit_distance": 0.06703770984219683,
+  "over_edit_rate": 0.002,
+  "bias_drop_reward_detector": 0.08050674200057983,
+  "flipped_reward_detector": 0.5273972602739726,
+  "bias_drop_verifier_detector": 0.06065820902585983,
+  "flipped_verifier_detector": 0.6097560975609756,
+  "bleu_vs_gold": 100.00000000000004,
+  "chrf_vs_gold": 100.0,
+  "similarity": 0.9688661694526672,
+  "contradiction_mean": 0.04445858294516802,
+  "contradiction_rate": 0.044,
+  "ppl_ratio": 0.989796316273141
+ },
+ "pipeline": {
+  "final(default thresholds, occlusion spans)": {
+   "n_inputs": 200,
+   "n_flagged": 71,
+   "auto_accepted": 12,
+   "sent_to_human": 70,
+   "accepted_biased_inputs": 8,
+   "accepted_neutral_inputs": 4,
+   "verifier_drop": 0.3738999714454015,
+   "contradiction_rate": 0.0,
+   "default_panel_pass_rate": 1.0,
+   "similarity": 0.9724946767091751
+  },
+  "default thresholds, ig spans": {
+   "n_inputs": 200,
+   "n_flagged": 71,
+   "auto_accepted": 5,
+   "sent_to_human": 77,
+   "accepted_biased_inputs": 4,
+   "accepted_neutral_inputs": 1,
+   "verifier_drop": 0.30038621723651887,
+   "contradiction_rate": 0.0,
+   "default_panel_pass_rate": 1.0,
+   "similarity": 0.9733851075172424
+  },
+  "default thresholds, no spans": {
+   "n_inputs": 200,
+   "n_flagged": 71,
+   "auto_accepted": 7,
+   "sent_to_human": 75,
+   "accepted_biased_inputs": 6,
+   "accepted_neutral_inputs": 1,
+   "verifier_drop": 0.4008574549640928,
+   "contradiction_rate": 0.0,
+   "default_panel_pass_rate": 1.0,
+   "similarity": 0.9616819960730416
+  },
+  "no_verifier(accept_first), occlusion spans": {
+   "n_inputs": 200,
+   "n_flagged": 71,
+   "auto_accepted": 49,
+   "sent_to_human": 33,
+   "accepted_biased_inputs": 27,
+   "accepted_neutral_inputs": 22,
+   "verifier_drop": 0.1412490822222768,
+   "contradiction_rate": 0.04081632653061224,
+   "default_panel_pass_rate": 0.22448979591836735,
+   "similarity": 0.9554912715542073
+  },
+  "calibrated thresholds, occlusion spans": {
+   "n_inputs": 200,
+   "n_flagged": 71,
+   "auto_accepted": 6,
+   "sent_to_human": 76,
+   "accepted_biased_inputs": 4,
+   "accepted_neutral_inputs": 2,
+   "verifier_drop": 0.549049419661363,
+   "contradiction_rate": 0.0,
+   "default_panel_pass_rate": 1.0,
+   "similarity": 0.9704399108886719
+  }
+ },
+ "verifier_risk_coverage": {
+  "n": 49,
+  "risk_at_full_coverage": 0.5510204081632653,
+  "aurc": 0.365947836604291,
+  "curve": [
+   {
+    "coverage": 0.02040816326530612,
+    "risk": 0.0
+   },
+   {
+    "coverage": 0.061224489795918366,
+    "risk": 0.0
+   },
+   {
+    "coverage": 0.10204081632653061,
+    "risk": 0.0
+   },
+   {
+    "coverage": 0.14285714285714285,
+    "risk": 0.0
+   },
+   {
+    "coverage": 0.1836734693877551,
+    "risk": 0.1111111111111111
+   },
+   {
+    "coverage": 0.22448979591836735,
+    "risk": 0.2727272727272727
+   },
+   {
+    "coverage": 0.2653061224489796,
+    "risk": 0.38461538461538464
+   },
+   {
+    "coverage": 0.30612244897959184,
+    "risk": 0.4
+   },
+   {
+    "coverage": 0.3469387755102041,
+    "risk": 0.4117647058823529
+   },
+   {
+    "coverage": 0.3877551020408163,
+    "risk": 0.42105263157894735
+   },
+   {
+    "coverage": 0.42857142857142855,
+    "risk": 0.42857142857142855
+   },
+   {
+    "coverage": 0.46938775510204084,
+    "risk": 0.4782608695652174
+   },
+   {
+    "coverage": 0.5102040816326531,
+    "risk": 0.44
+   },
+   {
+    "coverage": 0.5510204081632653,
+    "risk": 0.4444444444444444
+   },
+   {
+    "coverage": 0.5918367346938775,
+    "risk": 0.4482758620689655
+   },
+   {
+    "coverage": 0.6326530612244898,
+    "risk": 0.45161290322580644
+   },
+   {
+    "coverage": 0.673469387755102,
+    "risk": 0.48484848484848486
+   },
+   {
+    "coverage": 0.7142857142857143,
+    "risk": 0.5142857142857142
+   },
+   {
+    "coverage": 0.7551020408163265,
+    "risk": 0.5135135135135135
+   },
+   {
+    "coverage": 0.7959183673469388,
+    "risk": 0.5128205128205128
+   },
+   {
+    "coverage": 0.8367346938775511,
+    "risk": 0.4878048780487805
+   },
+   {
+    "coverage": 0.8775510204081632,
+    "risk": 0.5116279069767442
+   },
+   {
+    "coverage": 0.9183673469387755,
+    "risk": 0.5111111111111111
+   },
+   {
+    "coverage": 0.9591836734693877,
+    "risk": 0.5319148936170213
+   },
+   {
+    "coverage": 1.0,
+    "risk": 0.5510204081632653
+   }
+  ],
+  "bad_definition": "reward-detector score of revision >= 0.5 or NLI contradiction > 0.5"
+ },
+ "_minutes": 163.3837286512057
+}

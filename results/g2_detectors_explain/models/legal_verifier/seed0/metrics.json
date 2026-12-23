@@ -1,0 +1,51 @@
+{
+ "micro_f1": 0.7240506329113924,
+ "macro_f1": 0.7313533696325432,
+ "per_label_f1": {
+  "Limitation of liability": 0.691358024691358,
+  "Unilateral termination": 0.7422680412371134,
+  "Unilateral change": 0.6774193548387096,
+  "Content removal": 0.6111111111111112,
+  "Contract by using": 0.8837209302325582,
+  "Choice of law": 0.8888888888888888,
+  "Jurisdiction": 0.6060606060606061,
+  "Arbitration": 0.75
+ },
+ "seed": 1,
+ "model": "microsoft/deberta-v3-base",
+ "temperature": 0.9161992073059082,
+ "history": [
+  {
+   "epoch": 0,
+   "val_macro_f1": 0.0,
+   "minutes": 1.4551072279612223
+  },
+  {
+   "epoch": 1,
+   "val_macro_f1": 0.06521739130434782,
+   "minutes": 2.926772669951121
+  },
+  {
+   "epoch": 2,
+   "val_macro_f1": 0.33379676440849343,
+   "minutes": 4.409800159931183
+  },
+  {
+   "epoch": 3,
+   "val_macro_f1": 0.6876990229917815,
+   "minutes": 5.885668142636617
+  },
+  {
+   "epoch": 4,
+   "val_macro_f1": 0.6288237340644174,
+   "minutes": 7.36283186674118
+  },
+  {
+   "epoch": 5,
+   "val_macro_f1": 0.6867382759326492,
+   "minutes": 8.816297256946564
+  }
+ ],
+ "n_train": 5532,
+ "n_test": 1607
+}

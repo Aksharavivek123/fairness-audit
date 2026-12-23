@@ -1,0 +1,51 @@
+{
+ "sources": {
+  "news": [
+   "BABE",
+   "WNC"
+  ],
+  "legal": [
+   "CUAD_clauses",
+   "CLAUDETTE"
+  ]
+ },
+ "A_as_ingested": {
+  "n_per_class": 510,
+  "median_words_news": 30,
+  "median_words_legal": 5006,
+  "length_only_acc": 1.0,
+  "tfidf_acc": 0.9869281045751634
+ },
+ "B_clause_segmented": {
+  "n_per_class": 3000,
+  "median_words_news": 25,
+  "median_words_legal": 68,
+  "tfidf_random_split": [
+   0.9712962962962962,
+   0.0030202789685740638
+  ],
+  "tfidf_grouped_split": [
+   0.978261526892466,
+   0.005686727076497644
+  ],
+  "length_only": [
+   0.8018518518518518,
+   0.0029162992125969438
+  ],
+  "shuffled_label_control": [
+   0.5118518518518519,
+   0.033745395458901345
+  ]
+ },
+ "B_length_matched_20_60_words": {
+  "n": 1950,
+  "length_only_acc": 0.6991452991452991,
+  "tfidf_acc": 0.9794871794871794
+ },
+ "D_leave_one_source_out_acc": {
+  "BABE": 0.8746666666666667,
+  "WNC": 0.7533333333333333,
+  "CUAD_clauses": 0.7046666666666667,
+  "CLAUDETTE": 0.496
+ }
+}

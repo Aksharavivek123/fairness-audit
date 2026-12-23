@@ -1,0 +1,147 @@
+{
+ "protocol": "LexGLUE UNFAIR-ToS (9 columns incl. 'no unfair label', threshold 0.5)",
+ "n_test": 1607,
+ "models": {
+  "legal_large": {
+   "model": "microsoft/deberta-v3-large",
+   "n_seeds": 3,
+   "micro_f1": {
+    "mean": 0.9576031022079263,
+    "std": 0.0033097518110742578,
+    "per_seed": [
+     0.9613839975285758,
+     0.958102279728897,
+     0.953323029366306
+    ]
+   },
+   "macro_f1": {
+    "mean": 0.8193194248022088,
+    "std": 0.00746531871016741,
+    "per_seed": [
+     0.8264161588082638,
+     0.8225403819901209,
+     0.8090017336082417
+    ]
+   }
+  },
+  "legal_reward": {
+   "model": "nlpaueb/legal-bert-base-uncased",
+   "n_seeds": 3,
+   "micro_f1": {
+    "mean": 0.9604854314627893,
+    "std": 0.0009201284840082806,
+    "per_seed": [
+     0.9595304294099475,
+     0.9601974699166924,
+     0.9617283950617284
+    ]
+   },
+   "macro_f1": {
+    "mean": 0.834723775050947,
+    "std": 0.009422624727996367,
+    "per_seed": [
+     0.8415039998551282,
+     0.8213988652754547,
+     0.8412684600222577
+    ]
+   }
+  },
+  "legal_verifier": {
+   "model": "microsoft/deberta-v3-base",
+   "n_seeds": 1,
+   "micro_f1": {
+    "mean": 0.9482071713147411,
+    "std": 0.0,
+    "per_seed": [
+     0.9482071713147411
+    ]
+   },
+   "macro_f1": {
+    "mean": 0.7588784949964773,
+    "std": 0.0,
+    "per_seed": [
+     0.7588784949964773
+    ]
+   }
+  }
+ },
+ "ensembles": {
+  "legalbert_3seed": {
+   "members": [
+    "legal_reward"
+   ],
+   "micro_f1": 0.9622991347342398,
+   "macro_f1": 0.8491505627993923,
+   "ci95": {
+    "micro_f1": [
+     0.9525255443793607,
+     0.9712345924538819
+    ],
+    "macro_f1": [
+     0.7958173932670525,
+     0.8878001272099292
+    ]
+   }
+  },
+  "all_models": {
+   "members": [
+    "legal_large",
+    "legal_reward",
+    "legal_verifier"
+   ],
+   "micro_f1": 0.9626197096076614,
+   "macro_f1": 0.8497929577449602,
+   "ci95": {
+    "micro_f1": [
+     0.9529978359734039,
+     0.9715702783158278
+    ],
+    "macro_f1": [
+     0.7966922603413606,
+     0.8883450237134497
+    ]
+   }
+  }
+ },
+ "published_reference": {
+  "source": "LexGLUE README leaderboard (github.com/coastalcph/lex-glue), UNFAIR-ToS test, micro-F1 / macro-F1, retrieved 2026-10-21",
+  "rows": {
+   "TFIDF+SVM": [
+    94.7,
+    75.0
+   ],
+   "BERT": [
+    95.6,
+    81.3
+   ],
+   "RoBERTa": [
+    95.2,
+    79.2
+   ],
+   "DeBERTa": [
+    95.5,
+    80.3
+   ],
+   "Longformer": [
+    95.5,
+    80.9
+   ],
+   "BigBird": [
+    95.7,
+    81.3
+   ],
+   "Legal-BERT": [
+    96.0,
+    83.0
+   ],
+   "CaseLaw-BERT": [
+    96.0,
+    82.3
+   ],
+   "RoBERTa-large": [
+    95.8,
+    81.6
+   ]
+  }
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "model": "unsloth/Qwen2.5-7B-Instruct-bnb-4bit",
+ "n": 500,
+ "shots_from": "WNC train split (data v2)",
+ "shots": [
+  [
+   "obesity rates have increased rapidly for all population groups in the united states over the last several decades.",
+   "obesity rates have increased for all population groups in the united states over the last several decades."
+  ],
+  [
+   "however, this dream does not last long as new conflicts show the world that mankind never learns from its mistakes.",
+   "however, this dream does not last long as new conflicts show the world that humankind never learns from its mistakes."
+  ],
+  [
+   "time slave is a 1975 hybrid of historical fiction and science fiction by reactionary philosopher john norman.",
+   "time slave is a 1975 hybrid of historical fiction and science fiction by philosopher john norman."
+  ]
+ ],
+ "systems": {
+  "qwen7b_zeroshot": {
+   "n": 500,
+   "unchanged_rate": 0.002,
+   "edit_distance": 0.47666069639673325,
+   "over_edit_rate": 0.244,
+   "bias_drop_reward_detector": 0.14535006880760193,
+   "flipped_reward_detector": 0.7191780821917808,
+   "bias_drop_verifier_detector": 0.08934130519628525,
+   "flipped_verifier_detector": 0.7439024390243902,
+   "bleu_vs_gold": 37.24839974843947,
+   "chrf_vs_gold": 67.26280112953184,
+   "similarity": 0.9510732293128967,
+   "contradiction_mean": 0.024879166886323217,
+   "contradiction_rate": 0.026,
+   "ppl_ratio": 0.518653465612264
+  },
+  "qwen7b_3shot": {
+   "n": 500,
+   "unchanged_rate": 0.026,
+   "edit_distance": 0.33830077120745067,
+   "over_edit_rate": 0.1,
+   "bias_drop_reward_detector": 0.10362420976161957,
+   "flipped_reward_detector": 0.541095890410959,
+   "bias_drop_verifier_detector": 0.0541875958442688,
+   "flipped_verifier_detector": 0.45121951219512196,
+   "bleu_vs_gold": 49.43253552009479,
+   "chrf_vs_gold": 74.72240616434227,
+   "similarity": 0.970926821231842,
+   "contradiction_mean": 0.02590281728109403,
+   "contradiction_rate": 0.026,
+   "ppl_ratio": 0.6172165073953281
+  }
+ },
+ "_minutes": 111.27885226011276
+}

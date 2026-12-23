@@ -1,0 +1,64 @@
+{
+ "rules": "verify/legal_verifier.py v2",
+ "thresholds": {
+  "min_retention": 0.85,
+  "max_added_words": 45,
+  "max_ppl_ratio": 3.0
+ },
+ "n": 230,
+ "systems": {
+  "final_sft_adapter_category_prompt": {
+   "pass_rate_v2": 0.017391304347826087,
+   "pass_rate_v2_ci95": [
+    0.004347826086956522,
+    0.034782608695652174
+   ],
+   "pass_rate_old_panel": 0.02608695652173913,
+   "needs_signoff_rights_changed": 0,
+   "accepted_or_signoff_rate": 0.017391304347826087,
+   "failure_counts": {
+    "unchanged": 30,
+    "no_remedy": 225,
+    "lost_content": 38,
+    "entities": 5,
+    "fluency": 1
+   }
+  },
+  "sft_adapter_plain_prompt": {
+   "pass_rate_v2": 0.004347826086956522,
+   "pass_rate_v2_ci95": [
+    0.0,
+    0.013043478260869565
+   ],
+   "pass_rate_old_panel": 0.030434782608695653,
+   "needs_signoff_rights_changed": 0,
+   "accepted_or_signoff_rate": 0.004347826086956522,
+   "failure_counts": {
+    "no_remedy": 229,
+    "lost_content": 41,
+    "unchanged": 21,
+    "entities": 5,
+    "fluency": 1
+   }
+  },
+  "base_llm_category_prompt": {
+   "pass_rate_v2": 0.2956521739130435,
+   "pass_rate_v2_ci95": [
+    0.2391304347826087,
+    0.3565217391304348
+   ],
+   "pass_rate_old_panel": 0.043478260869565216,
+   "needs_signoff_rights_changed": 9,
+   "accepted_or_signoff_rate": 0.3347826086956522,
+   "failure_counts": {
+    "lost_content": 98,
+    "too_much_added": 28,
+    "no_remedy": 63,
+    "entities": 6,
+    "rights_changed": 9,
+    "fluency": 1
+   }
+  }
+ },
+ "_sanity_copy_passes": 0.0
+}

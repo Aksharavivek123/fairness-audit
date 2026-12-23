@@ -1,0 +1,72 @@
+{
+ "n_inputs": 800,
+ "bad_definition": "accepted news rewrite with reward-detector score >= 0.5 or NLI contradiction > 0.5",
+ "variants": {
+  "no_verifier(accept_first), occlusion spans": {
+   "auto_accepted": 178,
+   "acceptance_rate": 0.2225,
+   "accepted_neutral_inputs": 70,
+   "bad_among_accepted": 0.5393258426966292,
+   "n_accepted_news": 178,
+   "bad_among_accepted_ci95": [
+    0.46315302144249515,
+    0.6108108108108108
+   ],
+   "acceptance_rate_ci95": [
+    0.19375,
+    0.2500312499999998
+   ],
+   "per_slice_bad": {
+    "heldout1": 0.5510204081632653,
+    "heldout2": 0.5348837209302325
+   }
+  },
+  "final(default thresholds, occlusion spans)": {
+   "auto_accepted": 46,
+   "acceptance_rate": 0.0575,
+   "accepted_neutral_inputs": 10,
+   "bad_among_accepted": 0.2608695652173913,
+   "n_accepted_news": 46,
+   "bad_among_accepted_ci95": [
+    0.13953488372093023,
+    0.391304347826087
+   ],
+   "acceptance_rate_ci95": [
+    0.04125,
+    0.075
+   ],
+   "per_slice_bad": {
+    "heldout1": 0.25,
+    "heldout2": 0.2647058823529412
+   }
+  },
+  "calibrated thresholds, occlusion spans": {
+   "auto_accepted": 28,
+   "acceptance_rate": 0.035,
+   "accepted_neutral_inputs": 6,
+   "bad_among_accepted": 0.10714285714285714,
+   "n_accepted_news": 28,
+   "bad_among_accepted_ci95": [
+    0.0,
+    0.22736013986013937
+   ],
+   "acceptance_rate_ci95": [
+    0.02375,
+    0.04753124999999983
+   ],
+   "per_slice_bad": {
+    "heldout1": 0.0,
+    "heldout2": 0.13636363636363635
+   }
+  }
+ },
+ "risk_coverage": {
+  "n": 178,
+  "aurc_verifier_order": 0.3859434783813459,
+  "aurc_ci95": [
+   0.3003523719627318,
+   0.4821523926077409
+  ],
+  "risk_full_coverage": 0.5393258426966292
+ }
+}

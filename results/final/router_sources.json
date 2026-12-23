@@ -1,0 +1,43 @@
+{
+ "classifier": "TF-IDF (1-2 grams) + logistic regression, as in the group-1 shortcut audit",
+ "n_per_source_cap": 1500,
+ "new_sources": {
+  "LEDGAR": {
+   "n": 4000,
+   "dropped_as_in_claudette": 0,
+   "column": null,
+   "median_words": 73,
+   "example": "The Interests that are the subject of this Option Agreement shall vest upon the Effective Date and are exercisable respectively for a period of eighteen months, until January 19, 2019. All interests p"
+  },
+  "PRIVACY_POLICIES": {
+   "n": 1025,
+   "dropped_as_in_claudette": 0,
+   "column": "text",
+   "median_words": 23,
+   "example": "You agree and consent to our collection, transfer, and processing of yourPersonal InformationandNon-Identifiable Informationin accordance with this Privacy Statement."
+  },
+  "CONSUMER_CONTRACTS": {
+   "n": 22,
+   "dropped_as_in_claudette": 0,
+   "column": "contract",
+   "median_words": 158,
+   "example": "Were constantly developing new technologies and features to improve our services. For example, we invest in artificial intelligence that uses machine learning to detect and block spam and malware, and"
+  }
+ },
+ "loso_original_4_sources": {
+  "BABE": 0.8746666666666667,
+  "WNC": 0.7533333333333333,
+  "CUAD_clauses": 0.7046666666666667,
+  "CLAUDETTE": 0.496
+ },
+ "loso_with_new_sources": {
+  "BABE": 0.6886666666666666,
+  "WNC": 0.442,
+  "CUAD_clauses": 0.9606666666666667,
+  "CLAUDETTE": 0.916,
+  "LEDGAR": 0.996,
+  "PRIVACY_POLICIES": 0.9521951219512195,
+  "CONSUMER_CONTRACTS": 1.0
+ },
+ "_minutes": 0.7019985357920329
+}

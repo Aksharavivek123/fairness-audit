@@ -1,0 +1,71 @@
+{
+ "BABE_test_gold=annotated_biased_words": {
+  "ig": {
+   "top_k_precision": 0.20137301587301587,
+   "iou": 0.1525279484029484,
+   "auprc": 0.3116290678276244,
+   "comprehensiveness": 0.08330411903560161,
+   "sufficiency": 0.036197387551267945,
+   "n": 200
+  },
+  "occlusion": {
+   "top_k_precision": 0.4176428571428572,
+   "iou": 0.35260806817703366,
+   "auprc": 0.5106685591797416,
+   "comprehensiveness": 0.24098991740494966,
+   "sufficiency": -0.07142908881107966,
+   "n": 200
+  },
+  "attention": {
+   "top_k_precision": 0.19291071428571427,
+   "iou": 0.14872657897657898,
+   "auprc": 0.3082112715463658,
+   "comprehensiveness": 0.07404341456790765,
+   "sufficiency": 0.04440858455995719,
+   "n": 200
+  },
+  "random": {
+   "top_k_precision": 0.07417460317460317,
+   "iou": 0.05233459024635495,
+   "auprc": 0.1843202945061544,
+   "comprehensiveness": 0.010193857823808989,
+   "sufficiency": 0.11936851414541405,
+   "n": 200
+  }
+ },
+ "WNC_test_gold=edited_words": {
+  "ig": {
+   "top_k_precision": 0.1275,
+   "iou": 0.12666666666666665,
+   "auprc": 0.2467887649275888,
+   "comprehensiveness": -0.004678634330630303,
+   "sufficiency": -0.08558922951420149,
+   "n": 200
+  },
+  "occlusion": {
+   "top_k_precision": 0.3775,
+   "iou": 0.375,
+   "auprc": 0.5019184148706286,
+   "comprehensiveness": 0.1484180954347054,
+   "sufficiency": -0.2224000078688065,
+   "n": 200
+  },
+  "attention": {
+   "top_k_precision": 0.035,
+   "iou": 0.03333333333333333,
+   "auprc": 0.16178112035719017,
+   "comprehensiveness": 0.019001948945224285,
+   "sufficiency": -0.07188470145066579,
+   "n": 200
+  },
+  "random": {
+   "top_k_precision": 0.0625,
+   "iou": 0.06166666666666667,
+   "auprc": 0.17854169864405509,
+   "comprehensiveness": -0.043494319717089336,
+   "sufficiency": -0.051808907066782324,
+   "n": 200
+  }
+ },
+ "_minutes": 6.088692255814871
+}

@@ -1,0 +1,37 @@
+{
+ "n": 172,
+ "note": "Same 172 clauses and default verifier panel as round 1. Categories predicted by the legal reward detector.",
+ "sft_adapter_legal_v2": {
+  "n": 172,
+  "unchanged_rate": 0.08139534883720931,
+  "edit_distance": 0.11527758894099478,
+  "over_edit_rate": 0.023255813953488372,
+  "bias_drop_reward_detector": -0.013840966857969761,
+  "flipped_reward_detector": 0.03571428571428571,
+  "bias_drop_verifier_detector": 0.015647176653146744,
+  "flipped_verifier_detector": 0.06711409395973154,
+  "similarity": 0.9602067470550537,
+  "contradiction_mean": 0.04946488938893771,
+  "contradiction_rate": 0.05232558139534884,
+  "ppl_ratio": 1.0538944826863659,
+  "entity_keep": 0.9883720930232558,
+  "verifier_pass_rate": 0.05232558139534884
+ },
+ "base_llm_legal_v2": {
+  "n": 172,
+  "unchanged_rate": 0.0,
+  "edit_distance": 0.5153441707695379,
+  "over_edit_rate": 0.4418604651162791,
+  "bias_drop_reward_detector": 0.058675482869148254,
+  "flipped_reward_detector": 0.12142857142857143,
+  "bias_drop_verifier_detector": 0.04915560036897659,
+  "flipped_verifier_detector": 0.10067114093959731,
+  "similarity": 0.8333956599235535,
+  "contradiction_mean": 0.11854962210593861,
+  "contradiction_rate": 0.11627906976744186,
+  "ppl_ratio": 0.7025503651927908,
+  "entity_keep": 0.9898255813953488,
+  "verifier_pass_rate": 0.011627906976744186
+ },
+ "_minutes": 17.167879088719687
+}

@@ -1,0 +1,180 @@
+{
+ "old_4_sources": [
+  "BABE",
+  "CLAUDETTE",
+  "CUAD",
+  "WNC"
+ ],
+ "sources": {
+  "legal": {
+   "AG_News": 0,
+   "BABE": 0,
+   "BBC_News": 0,
+   "CLAUDETTE": 1500,
+   "CNN_DailyMail": 0,
+   "CUAD": 1500,
+   "ECtHR": 1500,
+   "EUR-Lex": 1500,
+   "LEDGAR": 1500,
+   "WNC": 0
+  },
+  "news": {
+   "AG_News": 1500,
+   "BABE": 1500,
+   "BBC_News": 1500,
+   "CLAUDETTE": 0,
+   "CNN_DailyMail": 1500,
+   "CUAD": 0,
+   "ECtHR": 0,
+   "EUR-Lex": 0,
+   "LEDGAR": 0,
+   "WNC": 1500
+  }
+ },
+ "failed_sources": {},
+ "preprocessing": "lower-cased; split into sentences of 8-60 words; up to 1500 units per source",
+ "unsure_threshold": 0.7,
+ "grouped_random_split_10_sources": {
+  "n": 2971,
+  "tfidf_accuracy": 0.9532144059239314,
+  "embedding_accuracy": 0.9495119488387749,
+  "embedding_unsure_rate": 0.07674183776506227,
+  "embedding_accuracy_on_decided": 0.9737513671162961,
+  "embedding_confidently_wrong_rate": 0.024234264557388085
+ },
+ "leave_one_source_out_10_sources": {
+  "AG_News": {
+   "n": 1500,
+   "tfidf_accuracy": 0.9533333333333334,
+   "embedding_accuracy": 0.8993333333333333,
+   "embedding_unsure_rate": 0.126,
+   "embedding_accuracy_on_decided": 0.9511823035850496,
+   "embedding_confidently_wrong_rate": 0.042666666666666665
+  },
+  "BABE": {
+   "n": 1500,
+   "tfidf_accuracy": 0.9693333333333334,
+   "embedding_accuracy": 0.986,
+   "embedding_unsure_rate": 0.029333333333333333,
+   "embedding_accuracy_on_decided": 0.9938186813186813,
+   "embedding_confidently_wrong_rate": 0.006
+  },
+  "BBC_News": {
+   "n": 1500,
+   "tfidf_accuracy": 0.9346666666666666,
+   "embedding_accuracy": 0.8586666666666667,
+   "embedding_unsure_rate": 0.146,
+   "embedding_accuracy_on_decided": 0.907103825136612,
+   "embedding_confidently_wrong_rate": 0.07933333333333334
+  },
+  "CLAUDETTE": {
+   "n": 1500,
+   "tfidf_accuracy": 0.78,
+   "embedding_accuracy": 0.77,
+   "embedding_unsure_rate": 0.22333333333333333,
+   "embedding_accuracy_on_decided": 0.8317596566523605,
+   "embedding_confidently_wrong_rate": 0.13066666666666665
+  },
+  "CNN_DailyMail": {
+   "n": 1500,
+   "tfidf_accuracy": 0.9413333333333334,
+   "embedding_accuracy": 0.93,
+   "embedding_unsure_rate": 0.096,
+   "embedding_accuracy_on_decided": 0.9587020648967551,
+   "embedding_confidently_wrong_rate": 0.037333333333333336
+  },
+  "CUAD": {
+   "n": 1500,
+   "tfidf_accuracy": 0.8873333333333333,
+   "embedding_accuracy": 0.9446666666666667,
+   "embedding_unsure_rate": 0.07,
+   "embedding_accuracy_on_decided": 0.9698924731182795,
+   "embedding_confidently_wrong_rate": 0.028
+  },
+  "ECtHR": {
+   "n": 1500,
+   "tfidf_accuracy": 0.166,
+   "embedding_accuracy": 0.31866666666666665,
+   "embedding_unsure_rate": 0.266,
+   "embedding_accuracy_on_decided": 0.2688465031789282,
+   "embedding_confidently_wrong_rate": 0.5366666666666666
+  },
+  "EUR-Lex": {
+   "n": 1500,
+   "tfidf_accuracy": 0.682,
+   "embedding_accuracy": 0.842,
+   "embedding_unsure_rate": 0.12466666666666666,
+   "embedding_accuracy_on_decided": 0.8811881188118812,
+   "embedding_confidently_wrong_rate": 0.104
+  },
+  "LEDGAR": {
+   "n": 1500,
+   "tfidf_accuracy": 0.9813333333333333,
+   "embedding_accuracy": 0.9846666666666667,
+   "embedding_unsure_rate": 0.021333333333333333,
+   "embedding_accuracy_on_decided": 0.9904632152588556,
+   "embedding_confidently_wrong_rate": 0.009333333333333334
+  },
+  "WNC": {
+   "n": 1500,
+   "tfidf_accuracy": 0.8386666666666667,
+   "embedding_accuracy": 0.908,
+   "embedding_unsure_rate": 0.15266666666666667,
+   "embedding_accuracy_on_decided": 0.943351691581432,
+   "embedding_confidently_wrong_rate": 0.048
+  }
+ },
+ "loso_mean_tfidf_accuracy": 0.8134,
+ "loso_mean_embedding_accuracy": 0.8442000000000001,
+ "leave_one_source_out_old_4_sources": {
+  "BABE": {
+   "n": 1500,
+   "tfidf_accuracy": 0.876,
+   "embedding_accuracy": 0.962,
+   "embedding_unsure_rate": 0.07333333333333333,
+   "embedding_accuracy_on_decided": 0.9848920863309353,
+   "embedding_confidently_wrong_rate": 0.014
+  },
+  "CLAUDETTE": {
+   "n": 1500,
+   "tfidf_accuracy": 0.7773333333333333,
+   "embedding_accuracy": 0.8933333333333333,
+   "embedding_unsure_rate": 0.17,
+   "embedding_accuracy_on_decided": 0.946987951807229,
+   "embedding_confidently_wrong_rate": 0.044
+  },
+  "CUAD": {
+   "n": 1500,
+   "tfidf_accuracy": 0.542,
+   "embedding_accuracy": 0.89,
+   "embedding_unsure_rate": 0.14066666666666666,
+   "embedding_accuracy_on_decided": 0.939487975174554,
+   "embedding_confidently_wrong_rate": 0.052
+  },
+  "WNC": {
+   "n": 1500,
+   "tfidf_accuracy": 0.76,
+   "embedding_accuracy": 0.8046666666666666,
+   "embedding_unsure_rate": 0.31266666666666665,
+   "embedding_accuracy_on_decided": 0.8884578079534433,
+   "embedding_confidently_wrong_rate": 0.07666666666666666
+  }
+ },
+ "loso_old4_mean_tfidf_accuracy": 0.7388333333333332,
+ "loso_old4_mean_embedding_accuracy": 0.8875,
+ "hard_cases_leave_one_source_out": {
+  "news_about_legal_topics": {
+   "n": 441,
+   "tfidf_accuracy": 0.891156462585034,
+   "embedding_accuracy": 0.8276643990929705,
+   "embedding_unsure_rate": 0.17233560090702948
+  },
+  "plain_language_legal": {
+   "n": 4010,
+   "tfidf_accuracy": 0.49875311720698257,
+   "embedding_accuracy": 0.6296758104738155,
+   "embedding_unsure_rate": 0.20773067331670822
+  }
+ },
+ "_minutes": 6.6337681611378985
+}

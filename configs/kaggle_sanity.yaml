@@ -1,0 +1,31 @@
+# GPU sanity run: the real models from kaggle.yaml on tiny subsets, to shake out GPU/fp16 bugs in every stage
+# before spending quota. Numbers from this config are NOT reportable (tiny n, 1 seed, 1 epoch).
+models:
+  news_reward_detector: roberta-base
+  news_verifier_detector: microsoft/deberta-v3-base
+  legal_reward_detector: nlpaueb/legal-bert-base-uncased
+  legal_verifier_detector: microsoft/deberta-v3-base
+  lm: Qwen/Qwen2.5-1.5B-Instruct
+  seq2seq: google/flan-t5-base
+  nli: cross-encoder/nli-deberta-v3-base
+  embedder: sentence-transformers/all-MiniLM-L6-v2
+  fluency: distilgpt2
+data: {wnc_n: 2000, router_per_source: 500, wnc_file: biased.word.train}
+detect: {seeds: [0], epochs: 1, bs: 16, lr: 2.0e-5, max_len: 128, wnc_train_n: 500, legal_epochs: 1}
+explain: {n: 20}
+revise: {sft_n: 200, sft_epochs: 1, sft_bs: 2, sft_grad_accum: 8, lora_r: 16, test_n: 30, t5_n: 200, t5_epochs: 1, span_k: 2, load_4bit: false}
+dpo: {n_items: 30, n_samples: 4, min_gap: 0.15, beta: 0.1, lr: 5.0e-6, epochs: 1, bs: 2, grad_accum: 8}
+legal: {n: 10}
+ablation: {n_news: 10, n_legal: 6}
+large: {news_models: {roberta_large: roberta-large, deberta_v3_large: microsoft/deberta-v3-large}, legal_model: microsoft/deberta-v3-large, seeds: [0], epochs: 1, legal_epochs: 1, lr: 1.0e-5, bs: 16}
+calibration: {n: 60, q: 0.9}
+legal_v2: {max_new_tokens: 192}
+dpo_v2: {n_items: 40, n_samples: 4, min_gap: 0.0, val_n: 20, bs: 2, grad_accum: 8, grid: [[0.1, 5.0e-6, 1], [0.3, 1.0e-5, 1]]}
+heldout: {n_rewrite: 30, n_pipeline: 8}
+final: {seeds: [0, 1], legal_n: 8}
+router_hard: {n_per_set: 30}
+round4: {judge_n: 6, wnc_official_n: 6, strong_lm: Qwen/Qwen2.5-0.5B-Instruct, judge_lm: Qwen/Qwen2.5-0.5B-Instruct}
+router_v2: {n_per_source: 40, min_conf: 0.7}
+ocr_v2: {n: 6}
+pipeline_more: {n_pairs: 4}
+legal_v3: {n_samples: 2, temperature: 0.8, max_new_tokens: 48, sample_bs: 2, sft_epochs: 1, n_train: 30, min_pairs: 3}

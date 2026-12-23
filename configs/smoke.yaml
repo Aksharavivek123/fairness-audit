@@ -1,0 +1,49 @@
+models:
+  news_reward_detector: ${TINY_DIR}/bert
+  news_verifier_detector: ${TINY_DIR}/bert
+  legal_reward_detector: ${TINY_DIR}/bert
+  legal_verifier_detector: ${TINY_DIR}/bert
+  lm: ${TINY_DIR}/lm
+  seq2seq: ${TINY_DIR}/t5
+  nli: ${TINY_DIR}/bert
+  embedder: ${TINY_DIR}/bert
+  fluency: ${TINY_DIR}/lm
+data:
+  wnc_n: 300
+  router_per_source: 300
+  wnc_file: biased.word.train
+detect:
+  seeds:
+  - 0
+  epochs: 1
+  bs: 16
+  lr: 0.0005
+  max_len: 48
+  wnc_train_n: 200
+  legal_epochs: 1
+explain:
+  n: 8
+revise:
+  sft_n: 64
+  sft_epochs: 1
+  sft_bs: 4
+  lora_r: 4
+  test_n: 12
+  t5_n: 64
+  t5_epochs: 1
+  span_k: 2
+  load_4bit: false
+  lora_targets:
+  - c_attn
+dpo:
+  n_items: 8
+  n_samples: 3
+  min_gap: 0.0
+  beta: 0.1
+  lr: 0.001
+  epochs: 1
+legal:
+  n: 6
+ablation:
+  n_news: 6
+  n_legal: 4

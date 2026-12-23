@@ -1,0 +1,44 @@
+{
+ "pairs": {
+  "n_pairs": 433,
+  "mean_reward_gap": 0.19998612878503313
+ },
+ "sft": {
+  "n": 500,
+  "unchanged_rate": 0.05,
+  "edit_distance": 0.08337440517085251,
+  "over_edit_rate": 0.0,
+  "bias_drop_reward_detector": 0.043147750198841095,
+  "flipped_reward_detector": 0.2986111111111111,
+  "bias_drop_verifier_detector": 0.03029911033809185,
+  "flipped_verifier_detector": 0.3048780487804878,
+  "bleu_vs_gold": 85.08836714934147,
+  "chrf_vs_gold": 89.3250833886732,
+  "similarity": 0.9676550626754761,
+  "contradiction_mean": 0.08671420532570483,
+  "contradiction_rate": 0.088,
+  "ppl_ratio": 1.01523832885718
+ },
+ "sft_then_dpo": {
+  "n": 500,
+  "unchanged_rate": 0.066,
+  "edit_distance": 0.07597890697695182,
+  "over_edit_rate": 0.0,
+  "bias_drop_reward_detector": 0.04142177104949951,
+  "flipped_reward_detector": 0.2777777777777778,
+  "bias_drop_verifier_detector": 0.027511214837431908,
+  "flipped_verifier_detector": 0.2926829268292683,
+  "bleu_vs_gold": 85.37721856347254,
+  "chrf_vs_gold": 89.58874796346436,
+  "similarity": 0.9688801169395447,
+  "contradiction_mean": 0.07156589120566059,
+  "contradiction_rate": 0.072,
+  "ppl_ratio": 1.0169228678260471
+ },
+ "reward_hacking_check": {
+  "reward_detector_gain": -0.0017259791493415833,
+  "heldout_verifier_gain": -0.0027878955006599426,
+  "interpretation": "A large reward-detector gain with a small held-out gain indicates reward hacking."
+ },
+ "_minutes": 110.41044335365295
+}

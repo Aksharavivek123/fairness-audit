@@ -1,0 +1,66 @@
+{
+ "selection_rules": {
+  "news_about_legal_topics": [
+   "court",
+   "judge",
+   "lawsuit",
+   "sued",
+   "attorney",
+   "lawyer",
+   "ruling",
+   "supreme court",
+   "legal",
+   "law ",
+   "contract",
+   "verdict",
+   "prosecut",
+   "indict",
+   "litigation",
+   "settlement"
+  ],
+  "plain_language_legal_excludes": [
+   "shall",
+   "hereby",
+   "herein",
+   "hereunder",
+   "thereof",
+   "pursuant",
+   "agreement",
+   "liable",
+   "liability",
+   "indemnif",
+   "notwithstanding",
+   "warrant",
+   "arbitrat",
+   "jurisdiction",
+   "governing law"
+  ],
+  "max_words": 40
+ },
+ "pool_sizes": {
+  "news_about_legal_topics": 243,
+  "plain_language_legal": 974
+ },
+ "router_test (standard)": {
+  "n": 1485,
+  "tfidf_accuracy": 0.9730639730639731,
+  "embedding_router_unsure_rate": 0.026936026936026935,
+  "embedding_router_accuracy_on_decided": 0.9930795847750865,
+  "embedding_router_wrong_and_confident_rate": 0.006734006734006734
+ },
+ "news_about_legal_topics": {
+  "n": 243,
+  "tfidf_accuracy": 0.9958847736625515,
+  "embedding_router_unsure_rate": 0.05761316872427984,
+  "embedding_router_accuracy_on_decided": 0.9868995633187773,
+  "embedding_router_wrong_and_confident_rate": 0.012345679012345678
+ },
+ "plain_language_legal": {
+  "n": 300,
+  "tfidf_accuracy": 0.93,
+  "embedding_router_unsure_rate": 0.07333333333333333,
+  "embedding_router_accuracy_on_decided": 0.9892086330935251,
+  "embedding_router_wrong_and_confident_rate": 0.01
+ },
+ "_minutes": 0.7830500404040018
+}

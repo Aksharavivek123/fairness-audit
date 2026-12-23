@@ -1,0 +1,11 @@
+{
+ "news": {
+  "max_contradiction": 0.5,
+  "min_similarity": 0.8,
+  "min_bias_drop": 0.36401933431625366,
+  "max_final_score": 0.5,
+  "max_edit": 0.6,
+  "max_ppl_ratio": 3.0,
+  "min_entity_keep": 1.0
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "cuad": {
+  "contracts": 510,
+  "unique_contexts": 509,
+  "median_chars": 33143,
+  "median_words": 5006,
+  "p10_words": 967,
+  "p90_words": 18609,
+  "note": "each context is a whole contract; the three JSON files hold the same contracts"
+ },
+ "babe": {
+  "SG2_rows": 3674,
+  "SG1_rows": 1700,
+  "MBIC_rows": 1700,
+  "MBIC_in_SG2": 1692,
+  "first_review_used": "final_labels_MBIC.csv only",
+  "SG2_outlets": 11,
+  "SG2_label_counts": {
+   "Non-biased": 1863,
+   "Biased": 1810,
+   "No agreement": 1
+  },
+  "median_words_per_sentence": 31
+ },
+ "babe_outlet_bias_rate": {
+  "alternet": {
+   "biased_rate": 0.748,
+   "n": 771
+  },
+  "breitbart": {
+   "biased_rate": 0.633,
+   "n": 943
+  },
+  "federalist": {
+   "biased_rate": 0.803,
+   "n": 315
+  },
+  "fox news": {
+   "biased_rate": 0.306,
+   "n": 245
+  },
+  "huffpost": {
+   "biased_rate": 0.5,
+   "n": 124
+  },
+  "msnbc": {
+   "biased_rate": 0.388,
+   "n": 273
+  },
+  "reuters": {
+   "biased_rate": 0.096,
+   "n": 762
+  },
+  "usa today": {
+   "biased_rate": 0.156,
+   "n": 199
+  }
+ }
+}

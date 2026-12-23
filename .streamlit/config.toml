@@ -1,0 +1,14 @@
+[server]
+fileWatcherType = "none"
+headless = true
+enableStaticServing = true
+
+[theme]
+base = "light"
+primaryColor = "#c0392b"
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "viewer"

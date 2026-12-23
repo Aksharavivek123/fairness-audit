@@ -1,0 +1,86 @@
+{
+ "judge": "unsloth/phi-4-bnb-4bit",
+ "n_items": 230,
+ "note": "automatic LLM judge, NOT human evaluation",
+ "comparisons": {
+  "legal_sft_greedy vs base_greedy": {
+   "fairer": {
+    "win_rate_x": 0.48043478260869565,
+    "win_rate_ci95": [
+     0.41951086956521744,
+     0.5413043478260869
+    ],
+    "position_consistency": 0.7887323943661971
+   },
+   "meaning_preserved": {
+    "win_rate_x": 0.5369565217391304,
+    "win_rate_ci95": [
+     0.47608695652173916,
+     0.6
+    ],
+    "position_consistency": 0.647887323943662
+   },
+   "fluent": {
+    "win_rate_x": 0.5152173913043478,
+    "win_rate_ci95": [
+     0.4543478260869565,
+     0.5782608695652174
+    ],
+    "position_consistency": 0.5586854460093896
+   }
+  },
+  "legal_sft_best_of_n vs base_greedy": {
+   "fairer": {
+    "win_rate_x": 0.4260869565217391,
+    "win_rate_ci95": [
+     0.3630434782608696,
+     0.48695652173913045
+    ],
+    "position_consistency": 0.7935779816513762
+   },
+   "meaning_preserved": {
+    "win_rate_x": 0.6086956521739131,
+    "win_rate_ci95": [
+     0.5456521739130434,
+     0.6717391304347826
+    ],
+    "position_consistency": 0.6422018348623854
+   },
+   "fluent": {
+    "win_rate_x": 0.4782608695652174,
+    "win_rate_ci95": [
+     0.41304347826086957,
+     0.5413043478260869
+    ],
+    "position_consistency": 0.5458715596330275
+   }
+  },
+  "base_best_of_n vs base_greedy": {
+   "fairer": {
+    "win_rate_x": 0.5021739130434782,
+    "win_rate_ci95": [
+     0.4608695652173913,
+     0.5413043478260869
+    ],
+    "position_consistency": 0.7142857142857143
+   },
+   "meaning_preserved": {
+    "win_rate_x": 0.5108695652173914,
+    "win_rate_ci95": [
+     0.4738586956521739,
+     0.5500543478260868
+    ],
+    "position_consistency": 0.7692307692307693
+   },
+   "fluent": {
+    "win_rate_x": 0.532608695652174,
+    "win_rate_ci95": [
+     0.49130434782608695,
+     0.5717391304347826
+    ],
+    "position_consistency": 0.6153846153846154
+   }
+  }
+ },
+ "_minutes": 45.23539526859919
+}

@@ -1,0 +1,12 @@
+{
+ "sizes": {
+  "BABE": 3673,
+  "CUAD_clauses": 55031,
+  "WNC_pairs": 30000,
+  "CLAUDETTE": 9414
+ },
+ "notes": [
+  "CLAUDETTE uses the official LexGLUE train/val/test splits (no document id available for regrouping)."
+ ],
+ "_minutes": 0.926139485836029
+}

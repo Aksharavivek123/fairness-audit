@@ -1,0 +1,33 @@
+{
+ "n_val_pairs": 400,
+ "n_good_gold": 49,
+ "q": 0.9,
+ "gold_mean_drop": 0.0643162950873375,
+ "thresholds_default": {
+  "max_contradiction": 0.5,
+  "min_similarity": 0.8,
+  "min_bias_drop": 0.15,
+  "max_final_score": 0.5,
+  "max_edit": 0.6,
+  "max_ppl_ratio": 3.0,
+  "min_entity_keep": 1.0
+ },
+ "thresholds_calibrated": {
+  "max_contradiction": 0.5,
+  "min_similarity": 0.8,
+  "min_bias_drop": 0.36401933431625366,
+  "max_final_score": 0.5,
+  "max_edit": 0.6,
+  "max_ppl_ratio": 3.0,
+  "min_entity_keep": 1.0
+ },
+ "gold_pass_rate_default_all": 0.1275,
+ "gold_pass_rate_calibrated_all": 0.085,
+ "gold_pass_rate_default_good": 0.8571428571428571,
+ "gold_pass_rate_calibrated_good": 0.6938775510204082,
+ "n_flagged_gold": 73,
+ "gold_neutralised_share_of_flagged": 0.6712328767123288,
+ "gold_pass_rate_default_flagged": 0.5753424657534246,
+ "gold_pass_rate_calibrated_flagged": 0.4657534246575342,
+ "_minutes": 0.6001267671585083
+}

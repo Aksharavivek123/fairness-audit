@@ -1,0 +1,12 @@
+{
+ "wnc_file": "biased.word.train",
+ "full_pairs": 53462,
+ "used_in_data_v2": 30000,
+ "unused_pool": 23156,
+ "sampled": 600,
+ "seed": 2026,
+ "overlap_revision_ids": 0,
+ "overlap_texts": 0,
+ "legal_heldout": "CLAUDETTE official validation split, unfair clauses (never used for rewriting or prompt design)",
+ "_minutes": 0.06449546019236246
+}

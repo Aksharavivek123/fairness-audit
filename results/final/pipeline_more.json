@@ -1,0 +1,30 @@
+{
+ "n_pairs": 300,
+ "seed": 2027,
+ "source": "data-v2 WNC test-split pairs never used by any rewriting/DPO/pipeline stage (raw WNC download unavailable)",
+ "pool_size": 3786,
+ "variants": {
+  "calibrated thresholds, occlusion spans": {
+   "n_inputs": 600,
+   "auto_accepted": 22,
+   "accepted_neutral_inputs": 4,
+   "bad_among_accepted": 0.13636363636363635,
+   "n_accepted_news": 22
+  },
+  "final(default thresholds, occlusion spans)": {
+   "n_inputs": 600,
+   "auto_accepted": 34,
+   "accepted_neutral_inputs": 6,
+   "bad_among_accepted": 0.2647058823529412,
+   "n_accepted_news": 34
+  },
+  "no_verifier(accept_first), occlusion spans": {
+   "n_inputs": 600,
+   "auto_accepted": 129,
+   "accepted_neutral_inputs": 48,
+   "bad_among_accepted": 0.5348837209302325,
+   "n_accepted_news": 129
+  }
+ },
+ "_minutes": 43.62952465613683
+}

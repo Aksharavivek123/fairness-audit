@@ -1,0 +1,36 @@
+# Full run on Kaggle/Colab GPU (T4 16GB). Edit sizes down if a stage exceeds the session budget.
+models:
+  news_reward_detector: roberta-base
+  news_verifier_detector: microsoft/deberta-v3-base
+  legal_reward_detector: nlpaueb/legal-bert-base-uncased
+  legal_verifier_detector: microsoft/deberta-v3-base
+  lm: Qwen/Qwen2.5-1.5B-Instruct
+  seq2seq: google/flan-t5-base
+  nli: cross-encoder/nli-deberta-v3-base
+  embedder: sentence-transformers/all-MiniLM-L6-v2
+  fluency: distilgpt2
+data: {wnc_n: 30000, router_per_source: 4000, wnc_file: biased.word.train}
+detect: {seeds: [0, 1, 2], epochs: 4, bs: 16, lr: 2.0e-5, max_len: 128, wnc_train_n: 20000, legal_epochs: 6}
+explain: {n: 200}
+revise: {sft_n: 12000, sft_epochs: 1, sft_bs: 2, sft_grad_accum: 8, lora_r: 16, test_n: 500, t5_n: 12000, t5_epochs: 2, span_k: 2, load_4bit: false}
+dpo: {n_items: 1500, n_samples: 6, min_gap: 0.15, beta: 0.1, lr: 5.0e-6, epochs: 1, bs: 2, grad_accum: 8}
+legal: {n: 200}
+ablation: {n_news: 200, n_legal: 100}
+grouped: {seeds: [0, 1, 2], min_outlet_rows: 50, n_boot: 1000, zero_shot: true, keep_models: false}
+# ---- round 2 (stages_v2): fixed before seeing test results; tuned on validation only
+large: {news_models: {roberta_large: roberta-large, deberta_v3_large: microsoft/deberta-v3-large}, legal_model: microsoft/deberta-v3-large, seeds: [0, 1, 2], epochs: 4, legal_epochs: 6, lr: 1.0e-5, bs: 16}
+calibration: {n: 400, q: 0.9}
+legal_v2: {max_new_tokens: 192}
+dpo_v2: {n_items: 2500, n_samples: 6, min_gap: 0.15, val_n: 200, bs: 2, grad_accum: 8, grid: [[0.1, 5.0e-6, 1], [0.1, 2.0e-5, 2], [0.3, 1.0e-5, 2]]}
+# ---- round 3 (stages_v3): final evaluation on a fresh held-out slice, once
+heldout: {n_rewrite: 500, n_pipeline: 100}
+final: {seeds: [0, 1, 2], legal_n: 250}
+router_hard: {n_per_set: 300}
+# ---- round 4 (stages_v4): prior-work comparison and automatic judge
+round4: {judge_n: 12}
+# ---- round 5 (stages_v5)
+router_v2: {n_per_source: 1500, min_conf: 0.7}
+ocr_v2: {n: 500}
+pipeline_more: {n_pairs: 300}
+# ---- round 6 (stages_v6): legal rewriting
+legal_v3: {n_samples: 8, temperature: 0.8, max_new_tokens: 192, sample_bs: 4, sft_epochs: 3}

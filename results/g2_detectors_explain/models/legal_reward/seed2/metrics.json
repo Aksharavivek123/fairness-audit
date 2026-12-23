@@ -1,0 +1,51 @@
+{
+ "micro_f1": 0.8032345013477089,
+ "macro_f1": 0.8236490461064272,
+ "per_label_f1": {
+  "Limitation of liability": 0.7671232876712328,
+  "Unilateral termination": 0.775,
+  "Unilateral change": 0.7222222222222222,
+  "Content removal": 0.8275862068965517,
+  "Contract by using": 0.8636363636363636,
+  "Choice of law": 0.96,
+  "Jurisdiction": 0.967741935483871,
+  "Arbitration": 0.7058823529411765
+ },
+ "seed": 2,
+ "model": "nlpaueb/legal-bert-base-uncased",
+ "temperature": 0.819199800491333,
+ "history": [
+  {
+   "epoch": 0,
+   "val_macro_f1": 0.0,
+   "minutes": 0.9257900834083557
+  },
+  {
+   "epoch": 1,
+   "val_macro_f1": 0.510839944129402,
+   "minutes": 1.8583118597666421
+  },
+  {
+   "epoch": 2,
+   "val_macro_f1": 0.7127231625674216,
+   "minutes": 2.7975818792978924
+  },
+  {
+   "epoch": 3,
+   "val_macro_f1": 0.7371614301131455,
+   "minutes": 3.7317094604174295
+  },
+  {
+   "epoch": 4,
+   "val_macro_f1": 0.7277722323810518,
+   "minutes": 4.671078578631083
+  },
+  {
+   "epoch": 5,
+   "val_macro_f1": 0.7360758612205093,
+   "minutes": 5.596515619754792
+  }
+ ],
+ "n_train": 5532,
+ "n_test": 1607
+}

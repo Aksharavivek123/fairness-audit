@@ -1,0 +1,6 @@
+data,0.93,cpu
+router_audit,0.72,cpu
+baselines,43.93,cpu
+detectors,49.95,gpu
+explanation,6.09,gpu
+detectors_large,103.71,gpu

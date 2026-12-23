@@ -1,0 +1,44 @@
+{
+ "sources": {
+  "news": [
+   "BABE"
+  ],
+  "legal": [
+   "CUAD_clauses"
+  ]
+ },
+ "A_as_ingested": {
+  "n_per_class": 510,
+  "median_words_news": 30,
+  "median_words_legal": 5006,
+  "length_only_acc": 1.0,
+  "tfidf_acc": 0.9869281045751634
+ },
+ "B_clause_segmented": {
+  "n_per_class": 3000,
+  "median_words_news": 31,
+  "median_words_legal": 72,
+  "tfidf_random_split": [
+   0.9851851851851853,
+   0.0009442628728875479
+  ],
+  "tfidf_grouped_split": [
+   0.9906728173939375,
+   0.0009477439120168697
+  ],
+  "length_only": [
+   0.8574074074074073,
+   0.004543645980142686
+  ],
+  "shuffled_label_control": [
+   0.522962962962963,
+   0.038969053178440745
+  ]
+ },
+ "B_length_matched_20_60_words": {
+  "n": 1672,
+  "length_only_acc": 0.7191235059760956,
+  "tfidf_acc": 0.9840637450199203
+ },
+ "D_leave_one_source_out_acc": {}
+}

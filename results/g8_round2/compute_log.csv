@@ -1,0 +1,14 @@
+data,0.93,cpu
+router_audit,0.72,cpu
+baselines,43.93,cpu
+detectors,49.95,gpu
+explanation,6.09,gpu
+revision,244.26,gpu
+dpo,110.41,gpu
+legal_revision,12.15,gpu
+ocr_robustness,4.31,gpu
+ablation,76.88,gpu
+revision_occlusion,29.39,gpu
+legal_revision_v2,17.17,gpu
+verifier_calibration,0.60,gpu
+ablation_v2,63.40,gpu

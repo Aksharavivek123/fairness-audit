@@ -1,0 +1,1633 @@
+{
+ "n_items": 500,
+ "n_boot": 1000,
+ "seed": 0,
+ "ci": "95% percentile bootstrap over test items",
+ "sources": {
+  "outputs": [
+   "results/final/final_heldout_outputs.csv",
+   "results/final/strong_llm_heldout_outputs.csv"
+  ],
+  "item_scores": [
+   "results/final/final_heldout_item_scores.csv",
+   "results/final/strong_llm_heldout_item_scores.csv"
+  ]
+ },
+ "python": "3.12.0",
+ "systems": {
+  "delete_occ_spans": {
+   "unchanged_rate": {
+    "value": 0.458,
+    "ci_low": 0.416,
+    "ci_high": 0.5,
+    "n_boot": 1000
+   },
+   "edit_distance": {
+    "value": 0.043343530473275854,
+    "ci_low": 0.038764704724119095,
+    "ci_high": 0.048499166743254364,
+    "n_boot": 1000
+   },
+   "over_edit_rate": {
+    "value": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n_boot": 1000
+   },
+   "bleu_vs_gold": {
+    "value": 88.59638234231639,
+    "ci_low": 87.79608001497958,
+    "ci_high": 89.4570712401371,
+    "n_boot": 1000
+   },
+   "chrf_vs_gold": {
+    "value": 92.06987112700699,
+    "ci_low": 91.46869178589581,
+    "ci_high": 92.67616659545965,
+    "n_boot": 1000
+   },
+   "bias_drop_verifier_detector": {
+    "value": 0.07290870609879493,
+    "ci_low": 0.05838665946796537,
+    "ci_high": 0.09005303026512264,
+    "n_boot": 1000
+   },
+   "flipped_verifier_detector": {
+    "value": 0.6707317073170732,
+    "ci_low": 0.5652046035805626,
+    "ci_high": 0.7761243126472899,
+    "n_boot": 1000
+   },
+   "bias_drop_reward_detector": {
+    "value": 0.1262158590555191,
+    "ci_low": 0.10814613043740391,
+    "ci_high": 0.14421918207444248,
+    "n_boot": 1000
+   },
+   "flipped_reward_detector": {
+    "value": 0.684931506849315,
+    "ci_low": 0.6095667063728409,
+    "ci_high": 0.7575804630152456,
+    "n_boot": 1000
+   },
+   "similarity": {
+    "value": 0.9644009140729904,
+    "ci_low": 0.9584012558966876,
+    "ci_high": 0.9699558917105198,
+    "n_boot": 1000
+   },
+   "contradiction_rate": {
+    "value": 0.012,
+    "ci_low": 0.002,
+    "ci_high": 0.024,
+    "n_boot": 1000
+   },
+   "ppl_ratio": {
+    "value": 1.0857034101585594,
+    "ci_low": 1.0342547095243517,
+    "ci_high": 1.1564328596171847,
+    "n_boot": 1000
+   }
+  },
+  "lexicon": {
+   "unchanged_rate": {
+    "value": 0.932,
+    "ci_low": 0.91,
+    "ci_high": 0.954,
+    "n_boot": 1000
+   },
+   "edit_distance": {
+    "value": 0.0031090718415520188,
+    "ci_low": 0.0019884055932102673,
+    "ci_high": 0.004365252521026764,
+    "n_boot": 1000
+   },
+   "over_edit_rate": {
+    "value": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n_boot": 1000
+   },
+   "bleu_vs_gold": {
+    "value": 91.34568664697214,
+    "ci_low": 90.89469933396904,
+    "ci_high": 91.76654966563258,
+    "n_boot": 1000
+   },
+   "chrf_vs_gold": {
+    "value": 94.85860678000634,
+    "ci_low": 94.41853988287173,
+    "ci_high": 95.25271224466107,
+    "n_boot": 1000
+   },
+   "bias_drop_verifier_detector": {
+    "value": 0.009413964122533798,
+    "ci_low": 0.00471814890652895,
+    "ci_high": 0.01541068112030625,
+    "n_boot": 1000
+   },
+   "flipped_verifier_detector": {
+    "value": 0.07317073170731707,
+    "ci_low": 0.024382897443432267,
+    "ci_high": 0.1341877446552243,
+    "n_boot": 1000
+   },
+   "bias_drop_reward_detector": {
+    "value": 0.01356398007273674,
+    "ci_low": 0.007244208520650865,
+    "ci_high": 0.02106481519043445,
+    "n_boot": 1000
+   },
+   "flipped_reward_detector": {
+    "value": 0.0684931506849315,
+    "ci_low": 0.03246229576874738,
+    "ci_high": 0.11184325542878175,
+    "n_boot": 1000
+   },
+   "similarity": {
+    "value": 0.9980486862659455,
+    "ci_low": 0.9960404789149762,
+    "ci_high": 0.999375638821721,
+    "n_boot": 1000
+   },
+   "contradiction_rate": {
+    "value": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n_boot": 1000
+   },
+   "ppl_ratio": {
+    "value": 1.0015379534826836,
+    "ci_low": 0.9979791354197922,
+    "ci_high": 1.0058130550332784,
+    "n_boot": 1000
+   }
+  },
+  "lora_sft_nospans_seed0": {
+   "unchanged_rate": {
+    "value": 0.024,
+    "ci_low": 0.012,
+    "ci_high": 0.038,
+    "n_boot": 1000
+   },
+   "edit_distance": {
+    "value": 0.08954295596008362,
+    "ci_low": 0.08196898818413975,
+    "ci_high": 0.09751471053353132,
+    "n_boot": 1000
+   },
+   "over_edit_rate": {
+    "value": 0.002,
+    "ci_low": 0.0,
+    "ci_high": 0.006,
+    "n_boot": 1000
+   },
+   "bleu_vs_gold": {
+    "value": 87.29186350463097,
+    "ci_low": 85.67758132429748,
+    "ci_high": 88.80812150112546,
+    "n_boot": 1000
+   },
+   "chrf_vs_gold": {
+    "value": 90.83262768775586,
+    "ci_low": 89.52968713638268,
+    "ci_high": 91.998707096135,
+    "n_boot": 1000
+   },
+   "bias_drop_verifier_detector": {
+    "value": 0.05984653024375439,
+    "ci_low": 0.04599837329685688,
+    "ci_high": 0.07467319630235433,
+    "n_boot": 1000
+   },
+   "flipped_verifier_detector": {
+    "value": 0.6097560975609756,
+    "ci_low": 0.49985632183908046,
+    "ci_high": 0.7111415525114155,
+    "n_boot": 1000
+   },
+   "bias_drop_reward_detector": {
+    "value": 0.07548452350497246,
+    "ci_low": 0.05938498972803354,
+    "ci_high": 0.09169693235233427,
+    "n_boot": 1000
+   },
+   "flipped_reward_detector": {
+    "value": 0.4657534246575342,
+    "ci_low": 0.3806439576311988,
+    "ci_high": 0.547305341055341,
+    "n_boot": 1000
+   },
+   "similarity": {
+    "value": 0.9718776820898056,
+    "ci_low": 0.9687695105016232,
+    "ci_high": 0.9749798211842775,
+    "n_boot": 1000
+   },
+   "contradiction_rate": {
+    "value": 0.04,
+    "ci_low": 0.024,
+    "ci_high": 0.058,
+    "n_boot": 1000
+   },
+   "ppl_ratio": {
+    "value": 1.0303932323268457,
+    "ci_low": 0.9793710846727297,
+    "ci_high": 1.1117284684546076,
+    "n_boot": 1000
+   }
+  },
+  "lora_sft_ig_seed0": {
+   "unchanged_rate": {
+    "value": 0.034,
+    "ci_low": 0.018,
+    "ci_high": 0.052,
+    "n_boot": 1000
+   },
+   "edit_distance": {
+    "value": 0.10109703374094327,
+    "ci_low": 0.09252884247420422,
+    "ci_high": 0.10948999800910783,
+    "n_boot": 1000
+   },
+   "over_edit_rate": {
+    "value": 0.002,
+    "ci_low": 0.0,
+    "ci_high": 0.006,
+    "n_boot": 1000
+   },
+   "bleu_vs_gold": {
+    "value": 82.61195177894287,
+    "ci_low": 81.14381192888744,
+    "ci_high": 83.95174565677952,
+    "n_boot": 1000
+   },
+   "chrf_vs_gold": {
+    "value": 87.65566401424469,
+    "ci_low": 86.52973318726798,
+    "ci_high": 88.7411822737307,
+    "n_boot": 1000
+   },
+   "bias_drop_verifier_detector": {
+    "value": 0.03565099804103374,
+    "ci_low": 0.024571472290530798,
+    "ci_high": 0.04940949119776487,
+    "n_boot": 1000
+   },
+   "flipped_verifier_detector": {
+    "value": 0.3780487804878049,
+    "ci_low": 0.27380952380952384,
+    "ci_high": 0.4823529411764706,
+    "n_boot": 1000
+   },
+   "bias_drop_reward_detector": {
+    "value": 0.04526913568377495,
+    "ci_low": 0.03173973362594843,
+    "ci_high": 0.06053475017175078,
+    "n_boot": 1000
+   },
+   "flipped_reward_detector": {
+    "value": 0.3356164383561644,
+    "ci_low": 0.2620557029177719,
+    "ci_high": 0.4142904135338346,
+    "n_boot": 1000
+   },
+   "similarity": {
+    "value": 0.9600905315876007,
+    "ci_low": 0.9555302229851484,
+    "ci_high": 0.9647104674130678,
+    "n_boot": 1000
+   },
+   "contradiction_rate": {
+    "value": 0.078,
+    "ci_low": 0.056,
+    "ci_high": 0.102,
+    "n_boot": 1000
+   },
+   "ppl_ratio": {
+    "value": 1.0333905579867286,
+    "ci_low": 1.0029631433800443,
+    "ci_high": 1.0692877938687444,
+    "n_boot": 1000
+   }
+  },
+  "lora_sft_occ_seed0": {
+   "unchanged_rate": {
+    "value": 0.014,
+    "ci_low": 0.004,
+    "ci_high": 0.026,
+    "n_boot": 1000
+   },
+   "edit_distance": {
+    "value": 0.08984387705174893,
+    "ci_low": 0.08234023867924012,
+    "ci_high": 0.09775714503191313,
+    "n_boot": 1000
+   },
+   "over_edit_rate": {
+    "value": 0.002,
+    "ci_low": 0.0,
+    "ci_high": 0.006,
+    "n_boot": 1000
+   },
+   "bleu_vs_gold": {
+    "value": 86.5862381083133,
+    "ci_low": 85.04157648809085,
+    "ci_high": 88.04481318869165,
+    "n_boot": 1000
+   },
+   "chrf_vs_gold": {
+    "value": 90.29602965616009,
+    "ci_low": 89.03481984120775,
+    "ci_high": 91.44872254693794,
+    "n_boot": 1000
+   },
+   "bias_drop_verifier_detector": {
+    "value": 0.07093497931957245,
+    "ci_low": 0.05662602631747723,
+    "ci_high": 0.0874214098855853,
+    "n_boot": 1000
+   },
+   "flipped_verifier_detector": {
+    "value": 0.6707317073170732,
+    "ci_low": 0.5594967532467533,
+    "ci_high": 0.7721518987341772,
+    "n_boot": 1000
+   },
+   "bias_drop_reward_detector": {
+    "value": 0.10176390390098095,
+    "ci_low": 0.08485426884889603,
+    "ci_high": 0.12012119745463132,
+    "n_boot": 1000
+   },
+   "flipped_reward_detector": {
+    "value": 0.6095890410958904,
+    "ci_low": 0.533809889687723,
+    "ci_high": 0.6846666666666666,
+    "n_boot": 1000
+   },
+   "similarity": {
+    "value": 0.9662323604822158,
+    "ci_low": 0.9625763013780118,
+    "ci_high": 0.9700542295306921,
+    "n_boot": 1000
+   },
+   "contradiction_rate": {
+    "value": 0.052,
+    "ci_low": 0.034,
+    "ci_high": 0.072,
+    "n_boot": 1000
+   },
+   "ppl_ratio": {
+    "value": 1.0248090806864405,
+    "ci_low": 0.967828205402984,
+    "ci_high": 1.1038436540987675,
+    "n_boot": 1000
+   }
+  },
+  "llm_prompted_nospans": {
+   "unchanged_rate": {
+    "value": 0.002,
+    "ci_low": 0.0,
+    "ci_high": 0.006,
+    "n_boot": 1000
+   },
+   "edit_distance": {
+    "value": 0.7830403523814938,
+    "ci_low": 0.768168056347906,
+    "ci_high": 0.7967893743061595,
+    "n_boot": 1000
+   },
+   "over_edit_rate": {
+    "value": 0.85,
+    "ci_low": 0.816,
+    "ci_high": 0.88205,
+    "n_boot": 1000
+   },
+   "bleu_vs_gold": {
+    "value": 9.490982759789176,
+    "ci_low": 8.525939521019337,
+    "ci_high": 10.507257324077385,
+    "n_boot": 1000
+   },
+   "chrf_vs_gold": {
+    "value": 45.40535231150647,
+    "ci_low": 44.20669317551201,
+    "ci_high": 46.49919297340238,
+    "n_boot": 1000
+   },
+   "bias_drop_verifier_detector": {
+    "value": 0.08374428072571755,
+    "ci_low": 0.06840816280394793,
+    "ci_high": 0.10107446839138866,
+    "n_boot": 1000
+   },
+   "flipped_verifier_detector": {
+    "value": 0.7439024390243902,
+    "ci_low": 0.6546162613981763,
+    "ci_high": 0.845260989010989,
+    "n_boot": 1000
+   },
+   "bias_drop_reward_detector": {
+    "value": 0.13510727532207967,
+    "ci_low": 0.11600150170065462,
+    "ci_high": 0.15736037215068935,
+    "n_boot": 1000
+   },
+   "flipped_reward_detector": {
+    "value": 0.7602739726027398,
+    "ci_low": 0.6942064429077416,
+    "ci_high": 0.8284008877182713,
+    "n_boot": 1000
+   },
+   "similarity": {
+    "value": 0.8424673466086388,
+    "ci_low": 0.8324647499293089,
+    "ci_high": 0.8519963226601481,
+    "n_boot": 1000
+   },
+   "contradiction_rate": {
+    "value": 0.016,
+    "ci_low": 0.006,
+    "ci_high": 0.028,
+    "n_boot": 1000
+   },
+   "ppl_ratio": {
+    "value": 0.5190515629585681,
+    "ci_low": 0.4599184482389083,
+    "ci_high": 0.5846668912082756,
+    "n_boot": 1000
+   }
+  },
+  "llm_prompted_occ": {
+   "unchanged_rate": {
+    "value": 0.008,
+    "ci_low": 0.002,
+    "ci_high": 0.016,
+    "n_boot": 1000
+   },
+   "edit_distance": {
+    "value": 0.7294224126551401,
+    "ci_low": 0.7111128911150467,
+    "ci_high": 0.7463541403849222,
+    "n_boot": 1000
+   },
+   "over_edit_rate": {
+    "value": 0.776,
+    "ci_low": 0.73795,
+    "ci_high": 0.816,
+    "n_boot": 1000
+   },
+   "bleu_vs_gold": {
+    "value": 16.38284938587659,
+    "ci_low": 14.866669723279323,
+    "ci_high": 17.97424425430706,
+    "n_boot": 1000
+   },
+   "chrf_vs_gold": {
+    "value": 52.30198782503837,
+    "ci_low": 50.67193078659038,
+    "ci_high": 53.87605001242883,
+    "n_boot": 1000
+   },
+   "bias_drop_verifier_detector": {
+    "value": 0.06518739400804043,
+    "ci_low": 0.05221090564578772,
+    "ci_high": 0.08061670834310353,
+    "n_boot": 1000
+   },
+   "flipped_verifier_detector": {
+    "value": 0.5975609756097561,
+    "ci_low": 0.4878048780487805,
+    "ci_high": 0.7066829268292683,
+    "n_boot": 1000
+   },
+   "bias_drop_reward_detector": {
+    "value": 0.10944558152556419,
+    "ci_low": 0.0908572268910706,
+    "ci_high": 0.12771884815767406,
+    "n_boot": 1000
+   },
+   "flipped_reward_detector": {
+    "value": 0.684931506849315,
+    "ci_low": 0.6114649681528662,
+    "ci_high": 0.7580645161290323,
+    "n_boot": 1000
+   },
+   "similarity": {
+    "value": 0.818081498771906,
+    "ci_low": 0.8041927463039755,
+    "ci_high": 0.8315815443813801,
+    "n_boot": 1000
+   },
+   "contradiction_rate": {
+    "value": 0.05,
+    "ci_low": 0.032,
+    "ci_high": 0.07004999999999996,
+    "n_boot": 1000
+   },
+   "ppl_ratio": {
+    "value": 0.5274599147343775,
+    "ci_low": 0.48376538526255297,
+    "ci_high": 0.5717274338578856,
+    "n_boot": 1000
+   }
+  },
+  "lora_sft_nospans_seed1": {
+   "unchanged_rate": {
+    "value": 0.022,
+    "ci_low": 0.01,
+    "ci_high": 0.036,
+    "n_boot": 1000
+   },
+   "edit_distance": {
+    "value": 0.08708886359525492,
+    "ci_low": 0.0800456024544242,
+    "ci_high": 0.09461340347960437,
+    "n_boot": 1000
+   },
+   "over_edit_rate": {
+    "value": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n_boot": 1000
+   },
+   "bleu_vs_gold": {
+    "value": 87.15425725636804,
+    "ci_low": 85.60998595093625,
+    "ci_high": 88.61212950110851,
+    "n_boot": 1000
+   },
+   "chrf_vs_gold": {
+    "value": 90.82230710044365,
+    "ci_low": 89.55528924637579,
+    "ci_high": 91.98312742547493,
+    "n_boot": 1000
+   },
+   "bias_drop_verifier_detector": {
+    "value": 0.06124841664731503,
+    "ci_low": 0.04727679620794952,
+    "ci_high": 0.07729502232261001,
+    "n_boot": 1000
+   },
+   "flipped_verifier_detector": {
+    "value": 0.5975609756097561,
+    "ci_low": 0.48146367521367517,
+    "ci_high": 0.7043026451391273,
+    "n_boot": 1000
+   },
+   "bias_drop_reward_detector": {
+    "value": 0.08002207922935486,
+    "ci_low": 0.06448503409177064,
+    "ci_high": 0.09612724560871722,
+    "n_boot": 1000
+   },
+   "flipped_reward_detector": {
+    "value": 0.4931506849315068,
+    "ci_low": 0.4071092132505176,
+    "ci_high": 0.5782572175211548,
+    "n_boot": 1000
+   },
+   "similarity": {
+    "value": 0.9731195318698883,
+    "ci_low": 0.9702960047513246,
+    "ci_high": 0.9758819917649031,
+    "n_boot": 1000
+   },
+   "contradiction_rate": {
+    "value": 0.046,
+    "ci_low": 0.028,
+    "ci_high": 0.066,
+    "n_boot": 1000
+   },
+   "ppl_ratio": {
+    "value": 0.9957754843882465,
+    "ci_low": 0.9718920565222378,
+    "ci_high": 1.0222856880127775,
+    "n_boot": 1000
+   }
+  },
+  "lora_sft_ig_seed1": {
+   "unchanged_rate": {
+    "value": 0.046,
+    "ci_low": 0.03,
+    "ci_high": 0.066,
+    "n_boot": 1000
+   },
+   "edit_distance": {
+    "value": 0.09285023499560446,
+    "ci_low": 0.08442972220160502,
+    "ci_high": 0.1010433522584375,
+    "n_boot": 1000
+   },
+   "over_edit_rate": {
+    "value": 0.004,
+    "ci_low": 0.0,
+    "ci_high": 0.01,
+    "n_boot": 1000
+   },
+   "bleu_vs_gold": {
+    "value": 82.77049100931971,
+    "ci_low": 81.27667445834669,
+    "ci_high": 84.17591214475858,
+    "n_boot": 1000
+   },
+   "chrf_vs_gold": {
+    "value": 87.8514185503804,
+    "ci_low": 86.64619388228797,
+    "ci_high": 88.99322743555771,
+    "n_boot": 1000
+   },
+   "bias_drop_verifier_detector": {
+    "value": 0.03389356444776058,
+    "ci_low": 0.02295542599409819,
+    "ci_high": 0.04706441417187452,
+    "n_boot": 1000
+   },
+   "flipped_verifier_detector": {
+    "value": 0.3902439024390244,
+    "ci_low": 0.287873599003736,
+    "ci_high": 0.493834422657952,
+    "n_boot": 1000
+   },
+   "bias_drop_reward_detector": {
+    "value": 0.04303840512037277,
+    "ci_low": 0.029606329914182425,
+    "ci_high": 0.05699318277612329,
+    "n_boot": 1000
+   },
+   "flipped_reward_detector": {
+    "value": 0.3082191780821918,
+    "ci_low": 0.23880597014925373,
+    "ci_high": 0.38314041031432333,
+    "n_boot": 1000
+   },
+   "similarity": {
+    "value": 0.9653552176356316,
+    "ci_low": 0.9605378211945295,
+    "ci_high": 0.9697597335904836,
+    "n_boot": 1000
+   },
+   "contradiction_rate": {
+    "value": 0.062,
+    "ci_low": 0.042,
+    "ci_high": 0.082,
+    "n_boot": 1000
+   },
+   "ppl_ratio": {
+    "value": 1.0321179556424118,
+    "ci_low": 1.0043320482400349,
+    "ci_high": 1.064091476395051,
+    "n_boot": 1000
+   }
+  },
+  "lora_sft_occ_seed1": {
+   "unchanged_rate": {
+    "value": 0.026,
+    "ci_low": 0.012,
+    "ci_high": 0.04,
+    "n_boot": 1000
+   },
+   "edit_distance": {
+    "value": 0.08442399958971944,
+    "ci_low": 0.07713556675426667,
+    "ci_high": 0.09233946992753973,
+    "n_boot": 1000
+   },
+   "over_edit_rate": {
+    "value": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n_boot": 1000
+   },
+   "bleu_vs_gold": {
+    "value": 86.68880507311812,
+    "ci_low": 85.19656095928022,
+    "ci_high": 88.17053954352498,
+    "n_boot": 1000
+   },
+   "chrf_vs_gold": {
+    "value": 90.48866840294285,
+    "ci_low": 89.31378693812512,
+    "ci_high": 91.61930135467921,
+    "n_boot": 1000
+   },
+   "bias_drop_verifier_detector": {
+    "value": 0.07112115576863288,
+    "ci_low": 0.05729153586551547,
+    "ci_high": 0.08709502301737665,
+    "n_boot": 1000
+   },
+   "flipped_verifier_detector": {
+    "value": 0.6707317073170732,
+    "ci_low": 0.5657473009446693,
+    "ci_high": 0.7733333333333333,
+    "n_boot": 1000
+   },
+   "bias_drop_reward_detector": {
+    "value": 0.10073293280601502,
+    "ci_low": 0.08416833973452449,
+    "ci_high": 0.11775746347457171,
+    "n_boot": 1000
+   },
+   "flipped_reward_detector": {
+    "value": 0.5616438356164384,
+    "ci_low": 0.4842665855143031,
+    "ci_high": 0.6389104554865424,
+    "n_boot": 1000
+   },
+   "similarity": {
+    "value": 0.9694122970104218,
+    "ci_low": 0.9663693811178208,
+    "ci_high": 0.9726101428300142,
+    "n_boot": 1000
+   },
+   "contradiction_rate": {
+    "value": 0.064,
+    "ci_low": 0.044,
+    "ci_high": 0.08604999999999995,
+    "n_boot": 1000
+   },
+   "ppl_ratio": {
+    "value": 0.9847310328671794,
+    "ci_low": 0.9595064362889003,
+    "ci_high": 1.0127425500524654,
+    "n_boot": 1000
+   }
+  },
+  "lora_sft_nospans_seed2": {
+   "unchanged_rate": {
+    "value": 0.024,
+    "ci_low": 0.012,
+    "ci_high": 0.038,
+    "n_boot": 1000
+   },
+   "edit_distance": {
+    "value": 0.08493142073913604,
+    "ci_low": 0.0778216097485533,
+    "ci_high": 0.09190907694312245,
+    "n_boot": 1000
+   },
+   "over_edit_rate": {
+    "value": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n_boot": 1000
+   },
+   "bleu_vs_gold": {
+    "value": 87.16925423062008,
+    "ci_low": 85.5777447986985,
+    "ci_high": 88.66145050424423,
+    "n_boot": 1000
+   },
+   "chrf_vs_gold": {
+    "value": 90.80792650281437,
+    "ci_low": 89.58996965444588,
+    "ci_high": 91.98364943291892,
+    "n_boot": 1000
+   },
+   "bias_drop_verifier_detector": {
+    "value": 0.062495981127023696,
+    "ci_low": 0.04820657619908452,
+    "ci_high": 0.07811239667236805,
+    "n_boot": 1000
+   },
+   "flipped_verifier_detector": {
+    "value": 0.6341463414634146,
+    "ci_low": 0.5211122901794327,
+    "ci_high": 0.7349397590361446,
+    "n_boot": 1000
+   },
+   "bias_drop_reward_detector": {
+    "value": 0.08319720074534416,
+    "ci_low": 0.06742328558042646,
+    "ci_high": 0.09853340645432472,
+    "n_boot": 1000
+   },
+   "flipped_reward_detector": {
+    "value": 0.5,
+    "ci_low": 0.41427339901477833,
+    "ci_high": 0.5793809523809524,
+    "n_boot": 1000
+   },
+   "similarity": {
+    "value": 0.9726733498573303,
+    "ci_low": 0.9699938619285822,
+    "ci_high": 0.975686493369937,
+    "n_boot": 1000
+   },
+   "contradiction_rate": {
+    "value": 0.05,
+    "ci_low": 0.032,
+    "ci_high": 0.068,
+    "n_boot": 1000
+   },
+   "ppl_ratio": {
+    "value": 0.9972039654349804,
+    "ci_low": 0.9727752302409658,
+    "ci_high": 1.0226864341550532,
+    "n_boot": 1000
+   }
+  },
+  "lora_sft_ig_seed2": {
+   "unchanged_rate": {
+    "value": 0.058,
+    "ci_low": 0.04,
+    "ci_high": 0.082,
+    "n_boot": 1000
+   },
+   "edit_distance": {
+    "value": 0.09261428856316382,
+    "ci_low": 0.0847265546709302,
+    "ci_high": 0.1004461341336088,
+    "n_boot": 1000
+   },
+   "over_edit_rate": {
+    "value": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n_boot": 1000
+   },
+   "bleu_vs_gold": {
+    "value": 82.87746322066988,
+    "ci_low": 81.37482567839905,
+    "ci_high": 84.22506179907035,
+    "n_boot": 1000
+   },
+   "chrf_vs_gold": {
+    "value": 87.89924639647447,
+    "ci_low": 86.75088135849305,
+    "ci_high": 88.99722167937448,
+    "n_boot": 1000
+   },
+   "bias_drop_verifier_detector": {
+    "value": 0.0342377198189497,
+    "ci_low": 0.02382605000138283,
+    "ci_high": 0.04665817756988108,
+    "n_boot": 1000
+   },
+   "flipped_verifier_detector": {
+    "value": 0.34146341463414637,
+    "ci_low": 0.24389462163852407,
+    "ci_high": 0.4444444444444444,
+    "n_boot": 1000
+   },
+   "bias_drop_reward_detector": {
+    "value": 0.04915416473150253,
+    "ci_low": 0.035759927886724475,
+    "ci_high": 0.06287436728999019,
+    "n_boot": 1000
+   },
+   "flipped_reward_detector": {
+    "value": 0.3287671232876712,
+    "ci_low": 0.2538405797101449,
+    "ci_high": 0.40491185835210064,
+    "n_boot": 1000
+   },
+   "similarity": {
+    "value": 0.9644597437977791,
+    "ci_low": 0.9596420857071877,
+    "ci_high": 0.9687483756318689,
+    "n_boot": 1000
+   },
+   "contradiction_rate": {
+    "value": 0.062,
+    "ci_low": 0.042,
+    "ci_high": 0.084,
+    "n_boot": 1000
+   },
+   "ppl_ratio": {
+    "value": 1.0195055095612835,
+    "ci_low": 0.9930409868412713,
+    "ci_high": 1.0476962135278893,
+    "n_boot": 1000
+   }
+  },
+  "lora_sft_occ_seed2": {
+   "unchanged_rate": {
+    "value": 0.024,
+    "ci_low": 0.012,
+    "ci_high": 0.04,
+    "n_boot": 1000
+   },
+   "edit_distance": {
+    "value": 0.08409454029818997,
+    "ci_low": 0.07702726963492533,
+    "ci_high": 0.09078168305986827,
+    "n_boot": 1000
+   },
+   "over_edit_rate": {
+    "value": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n_boot": 1000
+   },
+   "bleu_vs_gold": {
+    "value": 86.5040601083669,
+    "ci_low": 84.97406473531647,
+    "ci_high": 87.91216610730777,
+    "n_boot": 1000
+   },
+   "chrf_vs_gold": {
+    "value": 90.38955883396589,
+    "ci_low": 89.19207189245186,
+    "ci_high": 91.52654183175326,
+    "n_boot": 1000
+   },
+   "bias_drop_verifier_detector": {
+    "value": 0.0676839084327221,
+    "ci_low": 0.05339207752421498,
+    "ci_high": 0.08273655865341425,
+    "n_boot": 1000
+   },
+   "flipped_verifier_detector": {
+    "value": 0.6341463414634146,
+    "ci_low": 0.5217238211879975,
+    "ci_high": 0.7361607142857143,
+    "n_boot": 1000
+   },
+   "bias_drop_reward_detector": {
+    "value": 0.0997332546710968,
+    "ci_low": 0.08293514448478817,
+    "ci_high": 0.1156754669457674,
+    "n_boot": 1000
+   },
+   "flipped_reward_detector": {
+    "value": 0.589041095890411,
+    "ci_low": 0.5120376856262259,
+    "ci_high": 0.6688752908537676,
+    "n_boot": 1000
+   },
+   "similarity": {
+    "value": 0.9688529862165451,
+    "ci_low": 0.9654455201029777,
+    "ci_high": 0.9721083933621646,
+    "n_boot": 1000
+   },
+   "contradiction_rate": {
+    "value": 0.066,
+    "ci_low": 0.046,
+    "ci_high": 0.088,
+    "n_boot": 1000
+   },
+   "ppl_ratio": {
+    "value": 0.98876064361277,
+    "ci_low": 0.9652043180876374,
+    "ci_high": 1.0153181809130312,
+    "n_boot": 1000
+   }
+  },
+  "qwen7b_zeroshot": {
+   "unchanged_rate": {
+    "value": 0.002,
+    "ci_low": 0.0,
+    "ci_high": 0.006,
+    "n_boot": 1000
+   },
+   "edit_distance": {
+    "value": 0.47666069639673325,
+    "ci_low": 0.4602362726162175,
+    "ci_high": 0.49394857725953006,
+    "n_boot": 1000
+   },
+   "over_edit_rate": {
+    "value": 0.244,
+    "ci_low": 0.206,
+    "ci_high": 0.282,
+    "n_boot": 1000
+   },
+   "bleu_vs_gold": {
+    "value": 37.24839974843947,
+    "ci_low": 35.45645738708558,
+    "ci_high": 38.99522745372018,
+    "n_boot": 1000
+   },
+   "chrf_vs_gold": {
+    "value": 67.26280112953184,
+    "ci_low": 66.17068104813643,
+    "ci_high": 68.39086350900452,
+    "n_boot": 1000
+   },
+   "bias_drop_verifier_detector": {
+    "value": 0.08934130957722664,
+    "ci_low": 0.07304212870746851,
+    "ci_high": 0.1091658200904727,
+    "n_boot": 1000
+   },
+   "flipped_verifier_detector": {
+    "value": 0.7439024390243902,
+    "ci_low": 0.6511487811711965,
+    "ci_high": 0.8372165697674419,
+    "n_boot": 1000
+   },
+   "bias_drop_reward_detector": {
+    "value": 0.1453500623255968,
+    "ci_low": 0.12604721555374562,
+    "ci_high": 0.16696515961252154,
+    "n_boot": 1000
+   },
+   "flipped_reward_detector": {
+    "value": 0.7191780821917808,
+    "ci_low": 0.6412039115900813,
+    "ci_high": 0.7916666666666666,
+    "n_boot": 1000
+   },
+   "similarity": {
+    "value": 0.951073293209076,
+    "ci_low": 0.9458635312378406,
+    "ci_high": 0.9563772480428219,
+    "n_boot": 1000
+   },
+   "contradiction_rate": {
+    "value": 0.026,
+    "ci_low": 0.014,
+    "ci_high": 0.04,
+    "n_boot": 1000
+   },
+   "ppl_ratio": {
+    "value": 0.518653465612264,
+    "ci_low": 0.4814968470827929,
+    "ci_high": 0.5572018032972821,
+    "n_boot": 1000
+   }
+  },
+  "qwen7b_3shot": {
+   "unchanged_rate": {
+    "value": 0.026,
+    "ci_low": 0.014,
+    "ci_high": 0.04,
+    "n_boot": 1000
+   },
+   "edit_distance": {
+    "value": 0.33830077120745067,
+    "ci_low": 0.321368652651401,
+    "ci_high": 0.35622654539377047,
+    "n_boot": 1000
+   },
+   "over_edit_rate": {
+    "value": 0.1,
+    "ci_low": 0.074,
+    "ci_high": 0.126,
+    "n_boot": 1000
+   },
+   "bleu_vs_gold": {
+    "value": 49.43253552009479,
+    "ci_low": 47.36577166409432,
+    "ci_high": 51.34295551794136,
+    "n_boot": 1000
+   },
+   "chrf_vs_gold": {
+    "value": 74.72240616434227,
+    "ci_low": 73.56681054169255,
+    "ci_high": 75.8103157792502,
+    "n_boot": 1000
+   },
+   "bias_drop_verifier_detector": {
+    "value": 0.05418759377300739,
+    "ci_low": 0.04232412507832051,
+    "ci_high": 0.06870165310688317,
+    "n_boot": 1000
+   },
+   "flipped_verifier_detector": {
+    "value": 0.45121951219512196,
+    "ci_low": 0.3499849397590361,
+    "ci_high": 0.5555555555555556,
+    "n_boot": 1000
+   },
+   "bias_drop_reward_detector": {
+    "value": 0.10362420566380023,
+    "ci_low": 0.0875574621964246,
+    "ci_high": 0.12067311376072466,
+    "n_boot": 1000
+   },
+   "flipped_reward_detector": {
+    "value": 0.541095890410959,
+    "ci_low": 0.46152597402597406,
+    "ci_high": 0.6266228497241155,
+    "n_boot": 1000
+   },
+   "similarity": {
+    "value": 0.9709268286824226,
+    "ci_low": 0.9651239136889577,
+    "ci_high": 0.9752638692557812,
+    "n_boot": 1000
+   },
+   "contradiction_rate": {
+    "value": 0.026,
+    "ci_low": 0.014,
+    "ci_high": 0.042,
+    "n_boot": 1000
+   },
+   "ppl_ratio": {
+    "value": 0.6172165073953281,
+    "ci_low": 0.5872186845159255,
+    "ci_high": 0.6477703068326872,
+    "n_boot": 1000
+   }
+  },
+  "gold_reference": {
+   "unchanged_rate": {
+    "value": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n_boot": 1000
+   },
+   "edit_distance": {
+    "value": 0.06703770984219683,
+    "ci_low": 0.061543122437422264,
+    "ci_high": 0.07340630818893928,
+    "n_boot": 1000
+   },
+   "over_edit_rate": {
+    "value": 0.002,
+    "ci_low": 0.0,
+    "ci_high": 0.006,
+    "n_boot": 1000
+   },
+   "bias_drop_verifier_detector": {
+    "value": 0.060658212006092074,
+    "ci_low": 0.045746046708524224,
+    "ci_high": 0.07720542299374938,
+    "n_boot": 1000
+   },
+   "flipped_verifier_detector": {
+    "value": 0.6097560975609756,
+    "ci_low": 0.4947213622291022,
+    "ci_high": 0.7162986156888596,
+    "n_boot": 1000
+   },
+   "bias_drop_reward_detector": {
+    "value": 0.08050674994289875,
+    "ci_low": 0.06245639867559075,
+    "ci_high": 0.0984750217936933,
+    "n_boot": 1000
+   },
+   "flipped_reward_detector": {
+    "value": 0.5273972602739726,
+    "ci_low": 0.4459263295553618,
+    "ci_high": 0.6154362416107383,
+    "n_boot": 1000
+   },
+   "similarity": {
+    "value": 0.9688661313056945,
+    "ci_low": 0.963687297847867,
+    "ci_high": 0.9737649212345482,
+    "n_boot": 1000
+   },
+   "contradiction_rate": {
+    "value": 0.044,
+    "ci_low": 0.028,
+    "ci_high": 0.064,
+    "n_boot": 1000
+   },
+   "ppl_ratio": {
+    "value": 0.989796316273141,
+    "ci_low": 0.9695201532790395,
+    "ci_high": 1.012621336780861,
+    "n_boot": 1000
+   }
+  }
+ },
+ "paired": [
+  {
+   "question": "lora_sft_occ_seed0 vs qwen7b_zeroshot",
+   "A": "lora_sft_occ_seed0",
+   "B": "qwen7b_zeroshot",
+   "metric": "bias_drop_reward_detector",
+   "better": "higher",
+   "advantage_A": -0.043586158424615856,
+   "ci_low": -0.061074110719934106,
+   "ci_high": -0.026821971049904823,
+   "p_A_not_better": 1.0,
+   "note": "advantage_A = A - B if higher is better, else B - A (positive = A better)"
+  },
+  {
+   "question": "lora_sft_occ_seed0 vs qwen7b_zeroshot",
+   "A": "lora_sft_occ_seed0",
+   "B": "qwen7b_zeroshot",
+   "metric": "bias_drop_verifier_detector",
+   "better": "higher",
+   "advantage_A": -0.018406330257654188,
+   "ci_low": -0.030124447309970864,
+   "ci_high": -0.00717622412070632,
+   "p_A_not_better": 0.9995,
+   "note": "advantage_A = A - B if higher is better, else B - A (positive = A better)"
+  },
+  {
+   "question": "lora_sft_occ_seed0 vs qwen7b_zeroshot",
+   "A": "lora_sft_occ_seed0",
+   "B": "qwen7b_zeroshot",
+   "metric": "bleu_vs_gold",
+   "better": "higher",
+   "advantage_A": 49.33783835987383,
+   "ci_low": 47.16015719346538,
+   "ci_high": 51.50827318855234,
+   "p_A_not_better": 0.0,
+   "note": "advantage_A = A - B if higher is better, else B - A (positive = A better)"
+  },
+  {
+   "question": "lora_sft_occ_seed0 vs qwen7b_zeroshot",
+   "A": "lora_sft_occ_seed0",
+   "B": "qwen7b_zeroshot",
+   "metric": "chrf_vs_gold",
+   "better": "higher",
+   "advantage_A": 23.03322852662825,
+   "ci_low": 21.584617322370462,
+   "ci_high": 24.484242018451983,
+   "p_A_not_better": 0.0,
+   "note": "advantage_A = A - B if higher is better, else B - A (positive = A better)"
+  },
+  {
+   "question": "lora_sft_occ_seed0 vs qwen7b_zeroshot",
+   "A": "lora_sft_occ_seed0",
+   "B": "qwen7b_zeroshot",
+   "metric": "contradiction_rate",
+   "better": "lower",
+   "advantage_A": -0.026,
+   "ci_low": -0.05,
+   "ci_high": -0.0020000000000000018,
+   "p_A_not_better": 0.9845,
+   "note": "advantage_A = A - B if higher is better, else B - A (positive = A better)"
+  },
+  {
+   "question": "lora_sft_occ_seed0 vs qwen7b_zeroshot",
+   "A": "lora_sft_occ_seed0",
+   "B": "qwen7b_zeroshot",
+   "metric": "edit_distance",
+   "better": "lower",
+   "advantage_A": 0.38681681934498435,
+   "ci_low": 0.36877027248146593,
+   "ci_high": 0.4049875237771007,
+   "p_A_not_better": 0.0,
+   "note": "advantage_A = A - B if higher is better, else B - A (positive = A better)"
+  },
+  {
+   "question": "lora_sft_occ_seed0 vs qwen7b_zeroshot",
+   "A": "lora_sft_occ_seed0",
+   "B": "qwen7b_zeroshot",
+   "metric": "flipped_reward_detector",
+   "better": "higher",
+   "advantage_A": -0.1095890410958904,
+   "ci_low": -0.20439827812090583,
+   "ci_high": -0.013790741615493552,
+   "p_A_not_better": 0.988,
+   "note": "advantage_A = A - B if higher is better, else B - A (positive = A better)"
+  },
+  {
+   "question": "lora_sft_occ_seed0 vs qwen7b_zeroshot",
+   "A": "lora_sft_occ_seed0",
+   "B": "qwen7b_zeroshot",
+   "metric": "flipped_verifier_detector",
+   "better": "higher",
+   "advantage_A": -0.07317073170731703,
+   "ci_low": -0.19767441860465107,
+   "ci_high": 0.05555555555555547,
+   "p_A_not_better": 0.8925,
+   "note": "advantage_A = A - B if higher is better, else B - A (positive = A better)"
+  },
+  {
+   "question": "lora_sft_occ_seed0 vs qwen7b_zeroshot",
+   "A": "lora_sft_occ_seed0",
+   "B": "qwen7b_zeroshot",
+   "metric": "over_edit_rate",
+   "better": "lower",
+   "advantage_A": 0.242,
+   "ci_low": 0.206,
+   "ci_high": 0.28,
+   "p_A_not_better": 0.0,
+   "note": "advantage_A = A - B if higher is better, else B - A (positive = A better)"
+  },
+  {
+   "question": "lora_sft_occ_seed0 vs qwen7b_zeroshot",
+   "A": "lora_sft_occ_seed0",
+   "B": "qwen7b_zeroshot",
+   "metric": "ppl_ratio",
+   "better": "lower",
+   "advantage_A": -0.5061556150741765,
+   "ci_low": -0.5888904773836783,
+   "ci_high": -0.4428952958840983,
+   "p_A_not_better": 1.0,
+   "note": "advantage_A = A - B if higher is better, else B - A (positive = A better)"
+  },
+  {
+   "question": "lora_sft_occ_seed0 vs qwen7b_zeroshot",
+   "A": "lora_sft_occ_seed0",
+   "B": "qwen7b_zeroshot",
+   "metric": "similarity",
+   "better": "higher",
+   "advantage_A": 0.01515906727313987,
+   "ci_low": 0.00953183411061761,
+   "ci_high": 0.02075337823033327,
+   "p_A_not_better": 0.0,
+   "note": "advantage_A = A - B if higher is better, else B - A (positive = A better)"
+  },
+  {
+   "question": "lora_sft_occ_seed0 vs qwen7b_zeroshot",
+   "A": "lora_sft_occ_seed0",
+   "B": "qwen7b_zeroshot",
+   "metric": "unchanged_rate",
+   "better": "lower",
+   "advantage_A": -0.012,
+   "ci_low": -0.024,
+   "ci_high": -0.002,
+   "p_A_not_better": 0.992,
+   "note": "advantage_A = A - B if higher is better, else B - A (positive = A better)"
+  },
+  {
+   "question": "lora_sft_occ_seed0 vs qwen7b_3shot",
+   "A": "lora_sft_occ_seed0",
+   "B": "qwen7b_3shot",
+   "metric": "bias_drop_reward_detector",
+   "better": "higher",
+   "advantage_A": -0.0018603017628192886,
+   "ci_low": -0.018093115894123914,
+   "ci_high": 0.014582892402261497,
+   "p_A_not_better": 0.6015,
+   "note": "advantage_A = A - B if higher is better, else B - A (positive = A better)"
+  },
+  {
+   "question": "lora_sft_occ_seed0 vs qwen7b_3shot",
+   "A": "lora_sft_occ_seed0",
+   "B": "qwen7b_3shot",
+   "metric": "bias_drop_verifier_detector",
+   "better": "higher",
+   "advantage_A": 0.016747385546565054,
+   "ci_low": 0.0037290129654109503,
+   "ci_high": 0.03018475669547915,
+   "p_A_not_better": 0.0055,
+   "note": "advantage_A = A - B if higher is better, else B - A (positive = A better)"
+  },
+  {
+   "question": "lora_sft_occ_seed0 vs qwen7b_3shot",
+   "A": "lora_sft_occ_seed0",
+   "B": "qwen7b_3shot",
+   "metric": "bleu_vs_gold",
+   "better": "higher",
+   "advantage_A": 37.15370258821851,
+   "ci_low": 34.94696871214377,
+   "ci_high": 39.40730717473116,
+   "p_A_not_better": 0.0,
+   "note": "advantage_A = A - B if higher is better, else B - A (positive = A better)"
+  },
+  {
+   "question": "lora_sft_occ_seed0 vs qwen7b_3shot",
+   "A": "lora_sft_occ_seed0",
+   "B": "qwen7b_3shot",
+   "metric": "chrf_vs_gold",
+   "better": "higher",
+   "advantage_A": 15.573623491817813,
+   "ci_low": 14.17960250944854,
+   "ci_high": 16.98576200416721,
+   "p_A_not_better": 0.0,
+   "note": "advantage_A = A - B if higher is better, else B - A (positive = A better)"
+  },
+  {
+   "question": "lora_sft_occ_seed0 vs qwen7b_3shot",
+   "A": "lora_sft_occ_seed0",
+   "B": "qwen7b_3shot",
+   "metric": "contradiction_rate",
+   "better": "lower",
+   "advantage_A": -0.026,
+   "ci_low": -0.05,
+   "ci_high": -0.0020000000000000018,
+   "p_A_not_better": 0.9875,
+   "note": "advantage_A = A - B if higher is better, else B - A (positive = A better)"
+  },
+  {
+   "question": "lora_sft_occ_seed0 vs qwen7b_3shot",
+   "A": "lora_sft_occ_seed0",
+   "B": "qwen7b_3shot",
+   "metric": "edit_distance",
+   "better": "lower",
+   "advantage_A": 0.24845689415570174,
+   "ci_low": 0.2301477557549028,
+   "ci_high": 0.2672689346529374,
+   "p_A_not_better": 0.0,
+   "note": "advantage_A = A - B if higher is better, else B - A (positive = A better)"
+  },
+  {
+   "question": "lora_sft_occ_seed0 vs qwen7b_3shot",
+   "A": "lora_sft_occ_seed0",
+   "B": "qwen7b_3shot",
+   "metric": "flipped_reward_detector",
+   "better": "higher",
+   "advantage_A": 0.06849315068493145,
+   "ci_low": -0.02113430583501003,
+   "ci_high": 0.15828206400396921,
+   "p_A_not_better": 0.088,
+   "note": "advantage_A = A - B if higher is better, else B - A (positive = A better)"
+  },
+  {
+   "question": "lora_sft_occ_seed0 vs qwen7b_3shot",
+   "A": "lora_sft_occ_seed0",
+   "B": "qwen7b_3shot",
+   "metric": "flipped_verifier_detector",
+   "better": "higher",
+   "advantage_A": 0.21951219512195125,
+   "ci_low": 0.09406733746130032,
+   "ci_high": 0.3376714834461313,
+   "p_A_not_better": 0.0,
+   "note": "advantage_A = A - B if higher is better, else B - A (positive = A better)"
+  },
+  {
+   "question": "lora_sft_occ_seed0 vs qwen7b_3shot",
+   "A": "lora_sft_occ_seed0",
+   "B": "qwen7b_3shot",
+   "metric": "over_edit_rate",
+   "better": "lower",
+   "advantage_A": 0.098,
+   "ci_low": 0.072,
+   "ci_high": 0.126,
+   "p_A_not_better": 0.0,
+   "note": "advantage_A = A - B if higher is better, else B - A (positive = A better)"
+  },
+  {
+   "question": "lora_sft_occ_seed0 vs qwen7b_3shot",
+   "A": "lora_sft_occ_seed0",
+   "B": "qwen7b_3shot",
+   "metric": "ppl_ratio",
+   "better": "lower",
+   "advantage_A": -0.4075925732911124,
+   "ci_low": -0.49077144511575704,
+   "ci_high": -0.34457419506633424,
+   "p_A_not_better": 1.0,
+   "note": "advantage_A = A - B if higher is better, else B - A (positive = A better)"
+  },
+  {
+   "question": "lora_sft_occ_seed0 vs qwen7b_3shot",
+   "A": "lora_sft_occ_seed0",
+   "B": "qwen7b_3shot",
+   "metric": "similarity",
+   "better": "higher",
+   "advantage_A": -0.004694468200206803,
+   "ci_low": -0.010249385006725708,
+   "ci_high": 0.001832344402372845,
+   "p_A_not_better": 0.9265,
+   "note": "advantage_A = A - B if higher is better, else B - A (positive = A better)"
+  },
+  {
+   "question": "lora_sft_occ_seed0 vs qwen7b_3shot",
+   "A": "lora_sft_occ_seed0",
+   "B": "qwen7b_3shot",
+   "metric": "unchanged_rate",
+   "better": "lower",
+   "advantage_A": 0.011999999999999999,
+   "ci_low": -0.004,
+   "ci_high": 0.028,
+   "p_A_not_better": 0.0945,
+   "note": "advantage_A = A - B if higher is better, else B - A (positive = A better)"
+  },
+  {
+   "question": "lora_sft_nospans_seed0 vs qwen7b_3shot",
+   "A": "lora_sft_nospans_seed0",
+   "B": "qwen7b_3shot",
+   "metric": "bias_drop_reward_detector",
+   "better": "higher",
+   "advantage_A": -0.02813968215882777,
+   "ci_low": -0.044633857927843926,
+   "ci_high": -0.011776771120727074,
+   "p_A_not_better": 1.0,
+   "note": "advantage_A = A - B if higher is better, else B - A (positive = A better)"
+  },
+  {
+   "question": "lora_sft_nospans_seed0 vs qwen7b_3shot",
+   "A": "lora_sft_nospans_seed0",
+   "B": "qwen7b_3shot",
+   "metric": "bias_drop_verifier_detector",
+   "better": "higher",
+   "advantage_A": 0.005658936470746993,
+   "ci_low": -0.007180185470730068,
+   "ci_high": 0.01853254936113953,
+   "p_A_not_better": 0.203,
+   "note": "advantage_A = A - B if higher is better, else B - A (positive = A better)"
+  },
+  {
+   "question": "lora_sft_nospans_seed0 vs qwen7b_3shot",
+   "A": "lora_sft_nospans_seed0",
+   "B": "qwen7b_3shot",
+   "metric": "bleu_vs_gold",
+   "better": "higher",
+   "advantage_A": 37.85932798453618,
+   "ci_low": 35.64062345431711,
+   "ci_high": 40.074079448805236,
+   "p_A_not_better": 0.0,
+   "note": "advantage_A = A - B if higher is better, else B - A (positive = A better)"
+  },
+  {
+   "question": "lora_sft_nospans_seed0 vs qwen7b_3shot",
+   "A": "lora_sft_nospans_seed0",
+   "B": "qwen7b_3shot",
+   "metric": "chrf_vs_gold",
+   "better": "higher",
+   "advantage_A": 16.110221523413585,
+   "ci_low": 14.673360255443919,
+   "ci_high": 17.492766494966524,
+   "p_A_not_better": 0.0,
+   "note": "advantage_A = A - B if higher is better, else B - A (positive = A better)"
+  },
+  {
+   "question": "lora_sft_nospans_seed0 vs qwen7b_3shot",
+   "A": "lora_sft_nospans_seed0",
+   "B": "qwen7b_3shot",
+   "metric": "contradiction_rate",
+   "better": "lower",
+   "advantage_A": -0.014000000000000002,
+   "ci_low": -0.036000000000000004,
+   "ci_high": 0.008,
+   "p_A_not_better": 0.907,
+   "note": "advantage_A = A - B if higher is better, else B - A (positive = A better)"
+  },
+  {
+   "question": "lora_sft_nospans_seed0 vs qwen7b_3shot",
+   "A": "lora_sft_nospans_seed0",
+   "B": "qwen7b_3shot",
+   "metric": "edit_distance",
+   "better": "lower",
+   "advantage_A": 0.24875781524736706,
+   "ci_low": 0.23057808204325678,
+   "ci_high": 0.2679862406446055,
+   "p_A_not_better": 0.0,
+   "note": "advantage_A = A - B if higher is better, else B - A (positive = A better)"
+  },
+  {
+   "question": "lora_sft_nospans_seed0 vs qwen7b_3shot",
+   "A": "lora_sft_nospans_seed0",
+   "B": "qwen7b_3shot",
+   "metric": "flipped_reward_detector",
+   "better": "higher",
+   "advantage_A": -0.07534246575342474,
+   "ci_low": -0.18181818181818177,
+   "ci_high": 0.021154147104851154,
+   "p_A_not_better": 0.949,
+   "note": "advantage_A = A - B if higher is better, else B - A (positive = A better)"
+  },
+  {
+   "question": "lora_sft_nospans_seed0 vs qwen7b_3shot",
+   "A": "lora_sft_nospans_seed0",
+   "B": "qwen7b_3shot",
+   "metric": "flipped_verifier_detector",
+   "better": "higher",
+   "advantage_A": 0.15853658536585363,
+   "ci_low": 0.023515889114266313,
+   "ci_high": 0.2841314935064933,
+   "p_A_not_better": 0.0165,
+   "note": "advantage_A = A - B if higher is better, else B - A (positive = A better)"
+  },
+  {
+   "question": "lora_sft_nospans_seed0 vs qwen7b_3shot",
+   "A": "lora_sft_nospans_seed0",
+   "B": "qwen7b_3shot",
+   "metric": "over_edit_rate",
+   "better": "lower",
+   "advantage_A": 0.098,
+   "ci_low": 0.072,
+   "ci_high": 0.126,
+   "p_A_not_better": 0.0,
+   "note": "advantage_A = A - B if higher is better, else B - A (positive = A better)"
+  },
+  {
+   "question": "lora_sft_nospans_seed0 vs qwen7b_3shot",
+   "A": "lora_sft_nospans_seed0",
+   "B": "qwen7b_3shot",
+   "metric": "ppl_ratio",
+   "better": "lower",
+   "advantage_A": -0.4131767249315176,
+   "ci_low": -0.49558765283253026,
+   "ci_high": -0.3542143340849013,
+   "p_A_not_better": 1.0,
+   "note": "advantage_A = A - B if higher is better, else B - A (positive = A better)"
+  },
+  {
+   "question": "lora_sft_nospans_seed0 vs qwen7b_3shot",
+   "A": "lora_sft_nospans_seed0",
+   "B": "qwen7b_3shot",
+   "metric": "similarity",
+   "better": "higher",
+   "advantage_A": 0.00095085340738299,
+   "ci_low": -0.00420017458647487,
+   "ci_high": 0.00728967780917884,
+   "p_A_not_better": 0.3655,
+   "note": "advantage_A = A - B if higher is better, else B - A (positive = A better)"
+  },
+  {
+   "question": "lora_sft_nospans_seed0 vs qwen7b_3shot",
+   "A": "lora_sft_nospans_seed0",
+   "B": "qwen7b_3shot",
+   "metric": "unchanged_rate",
+   "better": "lower",
+   "advantage_A": 0.0019999999999999983,
+   "ci_low": -0.018,
+   "ci_high": 0.022,
+   "p_A_not_better": 0.4725,
+   "note": "advantage_A = A - B if higher is better, else B - A (positive = A better)"
+  }
+ ],
+ "point_estimate_check": {
+  "reference": [
+   "results/final/strong_llm_heldout.json"
+  ],
+  "n_checked": 24,
+  "max_abs_diff": 6.389617923652224e-08,
+  "worst": "qwen7b_zeroshot.similarity"
+ }
+}

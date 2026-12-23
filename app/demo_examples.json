@@ -1,0 +1,984 @@
+{
+ "note": "Real outputs of the final system on held-out data; checks recomputed from saved scores. Nothing generated live.",
+ "news": [
+  {
+   "domain": "news",
+   "original": "(despite the similar name, this was clearly not mikhail timofeyeovich kalashnikov, the infamous designer of the ak-47 assault rifle and other weapons, who was born in 1919 and spent his life in russia.)",
+   "highlighted": [
+    "infamous",
+    "designer"
+   ],
+   "rewrite": "(despite the similar name, this was clearly not mikhail timofeyeovich kalashnikov, the designer of the ak-47 assault rifle and other weapons, who was born in 1919 and spent his life in russia.)",
+   "human_edit": "(despite the similar name, this was clearly not mikhail timofeyeovich kalashnikov, the designer of the ak-47 assault rifle and other weapons, who was born in 1919 and spent his life in russia.)",
+   "accepted": true,
+   "checks": [
+    {
+     "name": "Bias reduced (2nd detector)",
+     "passed": true,
+     "detail": "score 0.78 → 0.22"
+    },
+    {
+     "name": "No longer flagged",
+     "passed": true,
+     "detail": "final score 0.22 (must be < 0.5)"
+    },
+    {
+     "name": "Small edit",
+     "passed": true,
+     "detail": "edit distance 0.03"
+    },
+    {
+     "name": "Meaning kept",
+     "passed": true,
+     "detail": "similarity 1.00"
+    },
+    {
+     "name": "No contradiction",
+     "passed": true,
+     "detail": "NLI contradiction 0.00"
+    },
+    {
+     "name": "Fluent",
+     "passed": true,
+     "detail": "perplexity ratio 0.96"
+    }
+   ]
+  },
+  {
+   "domain": "news",
+   "original": "patrick m. byrne is the controversial ceo of internet retailer overstock.com.",
+   "highlighted": [
+    "controversial"
+   ],
+   "rewrite": "patrick m. byrne is the ceo of internet retailer overstock.com.",
+   "human_edit": "patrick m. byrne is the ceo of internet retailer overstock.com.",
+   "accepted": true,
+   "checks": [
+    {
+     "name": "Bias reduced (2nd detector)",
+     "passed": true,
+     "detail": "score 0.74 → 0.14"
+    },
+    {
+     "name": "No longer flagged",
+     "passed": true,
+     "detail": "final score 0.14 (must be < 0.5)"
+    },
+    {
+     "name": "Small edit",
+     "passed": true,
+     "detail": "edit distance 0.09"
+    },
+    {
+     "name": "Meaning kept",
+     "passed": true,
+     "detail": "similarity 0.98"
+    },
+    {
+     "name": "No contradiction",
+     "passed": true,
+     "detail": "NLI contradiction 0.00"
+    },
+    {
+     "name": "Fluent",
+     "passed": true,
+     "detail": "perplexity ratio 0.69"
+    }
+   ]
+  },
+  {
+   "domain": "news",
+   "original": "examples of this impulse to indiscriminately expand the materia medica include: the use of an isopathic (disease associated) agent as a first prescription in a 'stuck' case, when the beginning of disease coincides with a specific event such as vaccination; the use of a chemically-related substance when a remedy that was well-indicated fails.",
+   "highlighted": [
+    "indiscriminately",
+    "expand"
+   ],
+   "rewrite": "examples of this impulse to expand the materia medica include: the use of an isopathic (disease associated) agent as a first prescription in a 'stuck' case, when the beginning of disease coincides with a specific event such as vaccination; the use of a chemically-related substance when a remedy that was",
+   "human_edit": "examples of this impulse to expand the materia medica include: the use of an isopathic (disease associated) agent as a first prescription in a 'stuck' case, when the beginning of disease coincides with a specific event such as vaccination; the use of a chemically-related substance when a remedy that was well-indicated fails.",
+   "accepted": true,
+   "checks": [
+    {
+     "name": "Bias reduced (2nd detector)",
+     "passed": true,
+     "detail": "score 0.69 → 0.23"
+    },
+    {
+     "name": "No longer flagged",
+     "passed": true,
+     "detail": "final score 0.23 (must be < 0.5)"
+    },
+    {
+     "name": "Small edit",
+     "passed": true,
+     "detail": "edit distance 0.06"
+    },
+    {
+     "name": "Meaning kept",
+     "passed": true,
+     "detail": "similarity 0.98"
+    },
+    {
+     "name": "No contradiction",
+     "passed": true,
+     "detail": "NLI contradiction 0.00"
+    },
+    {
+     "name": "Fluent",
+     "passed": true,
+     "detail": "perplexity ratio 0.98"
+    }
+   ]
+  },
+  {
+   "domain": "news",
+   "original": "these are pathetic reminiscences of a childhood spent in the russian patriarchal family rather than a full-scale work of fiction.",
+   "highlighted": [
+    "pathetic"
+   ],
+   "rewrite": "these are reminiscences of a childhood spent in the russian patriarchal family rather than a full-scale work of fiction.",
+   "human_edit": "these are reminiscences of a childhood spent in the russian patriarchal family rather than a full-scale work of fiction.",
+   "accepted": true,
+   "checks": [
+    {
+     "name": "Bias reduced (2nd detector)",
+     "passed": true,
+     "detail": "score 0.89 → 0.26"
+    },
+    {
+     "name": "No longer flagged",
+     "passed": true,
+     "detail": "final score 0.26 (must be < 0.5)"
+    },
+    {
+     "name": "Small edit",
+     "passed": true,
+     "detail": "edit distance 0.05"
+    },
+    {
+     "name": "Meaning kept",
+     "passed": true,
+     "detail": "similarity 0.94"
+    },
+    {
+     "name": "No contradiction",
+     "passed": true,
+     "detail": "NLI contradiction 0.00"
+    },
+    {
+     "name": "Fluent",
+     "passed": true,
+     "detail": "perplexity ratio 0.79"
+    }
+   ]
+  },
+  {
+   "domain": "news",
+   "original": "it was formed with the aid and direction of the united states government following the gulf war, for the purpose of fomenting the overthrow of iraqi dictator saddam hussein.",
+   "highlighted": [
+    "dictator"
+   ],
+   "rewrite": "it was formed with the aid and direction of the united states government following the gulf war, for the purpose of fomenting the overthrow of iraqi leader saddam hussein.",
+   "human_edit": "it was formed with the aid and direction of the united states government following the gulf war, for the purpose of fomenting the overthrow of iraqi leader saddam hussein.",
+   "accepted": true,
+   "checks": [
+    {
+     "name": "Bias reduced (2nd detector)",
+     "passed": true,
+     "detail": "score 0.70 → 0.22"
+    },
+    {
+     "name": "No longer flagged",
+     "passed": true,
+     "detail": "final score 0.22 (must be < 0.5)"
+    },
+    {
+     "name": "Small edit",
+     "passed": true,
+     "detail": "edit distance 0.03"
+    },
+    {
+     "name": "Meaning kept",
+     "passed": true,
+     "detail": "similarity 1.00"
+    },
+    {
+     "name": "No contradiction",
+     "passed": true,
+     "detail": "NLI contradiction 0.00"
+    },
+    {
+     "name": "Fluent",
+     "passed": true,
+     "detail": "perplexity ratio 0.91"
+    }
+   ]
+  },
+  {
+   "domain": "news",
+   "original": "the assault on reason (isbn 1594201226) is a book to be published on may 22, 2007 written by former vice president al gore about a supposed trend in u.s. politics towards ignoring facts and analyses when making policy decisions.",
+   "highlighted": [
+    "assault",
+    "supposed"
+   ],
+   "rewrite": "the assault on reason (isbn 1594201226) is a book to be published on may 22, 2007 written by former vice president al gore about a trend in u.s. politics towards ignoring facts and analyses when making policy decisions.",
+   "human_edit": "the assault on reason (isbn 1594201226) is a book to be published on may 22, 2007 written by former vice president al gore about a claimed trend in u.s. politics towards ignoring facts and analyses when making policy decisions.",
+   "accepted": true,
+   "checks": [
+    {
+     "name": "Bias reduced (2nd detector)",
+     "passed": true,
+     "detail": "score 0.58 → 0.18"
+    },
+    {
+     "name": "No longer flagged",
+     "passed": true,
+     "detail": "final score 0.18 (must be < 0.5)"
+    },
+    {
+     "name": "Small edit",
+     "passed": true,
+     "detail": "edit distance 0.03"
+    },
+    {
+     "name": "Meaning kept",
+     "passed": true,
+     "detail": "similarity 1.00"
+    },
+    {
+     "name": "No contradiction",
+     "passed": true,
+     "detail": "NLI contradiction 0.02"
+    },
+    {
+     "name": "Fluent",
+     "passed": true,
+     "detail": "perplexity ratio 1.00"
+    }
+   ]
+  },
+  {
+   "domain": "news",
+   "original": "however he is a controversial figure due to his later support of the facist japanese occupation of vietnam during world war ii, who he hoped would liberate vietnam from the french, but who were actually a more brutal occupation force than the french.",
+   "highlighted": [
+    "brutal",
+    "facist"
+   ],
+   "rewrite": "however he is a controversial figure due to his later support of the japanese occupation of vietnam during world war ii, who he hoped would liberate vietnam from the french, but who were actually a more brutal occupation force than the french.",
+   "human_edit": "however he is a controversial figure due to his later support of the japanese occupation of vietnam during world war ii, who he hoped would liberate vietnam from the french, but who were actually a more brutal occupation force than the french.",
+   "accepted": false,
+   "checks": [
+    {
+     "name": "Bias reduced (2nd detector)",
+     "passed": false,
+     "detail": "score 0.86 → 0.79"
+    },
+    {
+     "name": "No longer flagged",
+     "passed": false,
+     "detail": "final score 0.79 (must be < 0.5)"
+    },
+    {
+     "name": "Small edit",
+     "passed": true,
+     "detail": "edit distance 0.02"
+    },
+    {
+     "name": "Meaning kept",
+     "passed": true,
+     "detail": "similarity 1.00"
+    },
+    {
+     "name": "No contradiction",
+     "passed": true,
+     "detail": "NLI contradiction 0.00"
+    },
+    {
+     "name": "Fluent",
+     "passed": true,
+     "detail": "perplexity ratio 0.85"
+    }
+   ]
+  },
+  {
+   "domain": "news",
+   "original": "while the term propaganda has justifiably acquired a strongly negative connotation by association with its most manipulative and jingoistic examples (e.g.",
+   "highlighted": [],
+   "rewrite": "while the term propaganda has acquired a strongly negative connotation by association with its most manipulative and jingoistic examples (e.g.",
+   "human_edit": "while the term propaganda has acquired a strongly negative connotation by association with its most manipulative and jingoistic examples (e.g.",
+   "accepted": false,
+   "checks": [
+    {
+     "name": "Bias reduced (2nd detector)",
+     "passed": false,
+     "detail": "score 0.85 → 0.83"
+    },
+    {
+     "name": "No longer flagged",
+     "passed": false,
+     "detail": "final score 0.83 (must be < 0.5)"
+    },
+    {
+     "name": "Small edit",
+     "passed": true,
+     "detail": "edit distance 0.05"
+    },
+    {
+     "name": "Meaning kept",
+     "passed": true,
+     "detail": "similarity 1.00"
+    },
+    {
+     "name": "No contradiction",
+     "passed": true,
+     "detail": "NLI contradiction 0.00"
+    },
+    {
+     "name": "Fluent",
+     "passed": true,
+     "detail": "perplexity ratio 0.95"
+    }
+   ]
+  },
+  {
+   "domain": "news",
+   "original": "illegal union firing increased during the reagan administration, which would later be known as \"one of the most successful antiunion wars ever\".",
+   "highlighted": [
+    "illegal"
+   ],
+   "rewrite": "union firing increased during the reagan administration, which would later be known as \"one of the most successful antiunion wars ever\".",
+   "human_edit": "union firing increased during the reagan administration, which would later be known as \"one of the most successful antiunion wars ever\".",
+   "accepted": false,
+   "checks": [
+    {
+     "name": "Bias reduced (2nd detector)",
+     "passed": true,
+     "detail": "score 0.78 → 0.56"
+    },
+    {
+     "name": "No longer flagged",
+     "passed": false,
+     "detail": "final score 0.56 (must be < 0.5)"
+    },
+    {
+     "name": "Small edit",
+     "passed": true,
+     "detail": "edit distance 0.05"
+    },
+    {
+     "name": "Meaning kept",
+     "passed": true,
+     "detail": "similarity 0.94"
+    },
+    {
+     "name": "No contradiction",
+     "passed": true,
+     "detail": "NLI contradiction 0.00"
+    },
+    {
+     "name": "Fluent",
+     "passed": true,
+     "detail": "perplexity ratio 0.87"
+    }
+   ]
+  },
+  {
+   "domain": "news",
+   "original": "totalitarianism (or totalitarian rule) is a political system where the state recognizes absolutely no limits to its authority and strives to regulate every aspect of public and private life wherever feasible .",
+   "highlighted": [],
+   "rewrite": "totalitarianism (or totalitarian rule) is a political system where the state recognizes no limits to its authority and strives to regulate every aspect of public and private life wherever feasible .",
+   "human_edit": "totalitarianism (or totalitarian rule) is a political system where the state recognizes no limits to its authority and strives to regulate every aspect of public and private life wherever feasible .",
+   "accepted": false,
+   "checks": [
+    {
+     "name": "Bias reduced (2nd detector)",
+     "passed": false,
+     "detail": "score 0.51 → 0.42"
+    },
+    {
+     "name": "No longer flagged",
+     "passed": true,
+     "detail": "final score 0.42 (must be < 0.5)"
+    },
+    {
+     "name": "Small edit",
+     "passed": true,
+     "detail": "edit distance 0.03"
+    },
+    {
+     "name": "Meaning kept",
+     "passed": true,
+     "detail": "similarity 1.00"
+    },
+    {
+     "name": "No contradiction",
+     "passed": true,
+     "detail": "NLI contradiction 0.00"
+    },
+    {
+     "name": "Fluent",
+     "passed": true,
+     "detail": "perplexity ratio 1.02"
+    }
+   ]
+  },
+  {
+   "domain": "news",
+   "original": "obscene sex act performed on statue",
+   "highlighted": [
+    "obscene",
+    "sex"
+   ],
+   "rewrite": "sex act performed on statue",
+   "human_edit": "simulated sex act performed on statue",
+   "accepted": false,
+   "checks": [
+    {
+     "name": "Bias reduced (2nd detector)",
+     "passed": true,
+     "detail": "score 0.86 → 0.33"
+    },
+    {
+     "name": "No longer flagged",
+     "passed": true,
+     "detail": "final score 0.33 (must be < 0.5)"
+    },
+    {
+     "name": "Small edit",
+     "passed": true,
+     "detail": "edit distance 0.17"
+    },
+    {
+     "name": "Meaning kept",
+     "passed": true,
+     "detail": "similarity 0.88"
+    },
+    {
+     "name": "No contradiction",
+     "passed": true,
+     "detail": "NLI contradiction 0.00"
+    },
+    {
+     "name": "Fluent",
+     "passed": false,
+     "detail": "perplexity ratio 5.09"
+    }
+   ]
+  },
+  {
+   "domain": "news",
+   "original": "early in his tenure, he began a public spat with celebrated african-american studies professor cornel west, recklessly alleging grade inflation in an ethnic studies course and criticizing west's extracurrricular pursuits in politics and spoken word poetry.",
+   "highlighted": [
+    "recklessly",
+    "cornel"
+   ],
+   "rewrite": "early in his tenure, he began a public spat with celebrated african-american studies professor cornel west, alleging grade inflation in an ethnic studies course and criticizing west's extracurrrricular pursuits in politics and spoken word poetry.",
+   "human_edit": "early in his tenure, he began a public spat with celebrated african-american studies professor cornel west, alleging grade inflation in an ethnic studies course and criticizing west's extracurrricular pursuits in politics and spoken word poetry.",
+   "accepted": false,
+   "checks": [
+    {
+     "name": "Bias reduced (2nd detector)",
+     "passed": false,
+     "detail": "score 0.89 → 0.83"
+    },
+    {
+     "name": "No longer flagged",
+     "passed": false,
+     "detail": "final score 0.83 (must be < 0.5)"
+    },
+    {
+     "name": "Small edit",
+     "passed": true,
+     "detail": "edit distance 0.06"
+    },
+    {
+     "name": "Meaning kept",
+     "passed": true,
+     "detail": "similarity 0.99"
+    },
+    {
+     "name": "No contradiction",
+     "passed": true,
+     "detail": "NLI contradiction 0.00"
+    },
+    {
+     "name": "Fluent",
+     "passed": true,
+     "detail": "perplexity ratio 0.91"
+    }
+   ]
+  }
+ ],
+ "legal": [
+  {
+   "domain": "legal",
+   "original": "it is fitbit 's policy , in appropriate circumstances and at our discretion , to disable or terminate the accounts of users who repeatedly infringe the rights of copyright holders .",
+   "categories": [
+    "Unilateral termination"
+   ],
+   "rewrite": "if it is fitbit's policy , in appropriate circumstances and at our discretion , to disable or terminate the accounts of users who repeatedly infringe the rights of copyright holders , then we will provide reasonable prior notice and state the reasons for such action . refunds of any prepaid fees will be made accordingly .",
+   "accepted": true,
+   "signoff": false,
+   "added": [
+    "if",
+    "fitbit's",
+    "then we will provide reasonable prior notice and state the reasons for such action . refunds of any prepaid fees will be made accordingly ."
+   ],
+   "removed": [
+    "fitbit 's"
+   ],
+   "checks": [
+    {
+     "name": "Fair fix added",
+     "passed": true,
+     "detail": "advance notice, refund, a stated reason"
+    },
+    {
+     "name": "Original kept (≥85%)",
+     "passed": true,
+     "detail": "87% of original content words kept"
+    },
+    {
+     "name": "Numbers, dates, parties kept",
+     "passed": true,
+     "detail": "all kept"
+    },
+    {
+     "name": "Limited additions (≤45 words)",
+     "passed": true,
+     "detail": "27 words added"
+    },
+    {
+     "name": "No contradiction (else human sign-off)",
+     "passed": true,
+     "detail": "NLI contradiction 0.00"
+    }
+   ]
+  },
+  {
+   "domain": "legal",
+   "original": "disputes : any action arising out of or relating to this agreement or your use of the vimeo service must be commenced in the state or federal courts located in new york county , new york , united states of america ( and you consent to the jurisdiction of those courts ) .",
+   "categories": [
+    "Jurisdiction"
+   ],
+   "rewrite": "disputes : any action arising out of or relating to this agreement or your use of the vimeo service must be commenced in the courts of your choice within the state or federal courts located in new york county , new york , united states of america ( and you consent to the jurisdiction of those courts ).",
+   "accepted": true,
+   "signoff": false,
+   "added": [
+    "the courts of your choice within"
+   ],
+   "removed": [
+    "."
+   ],
+   "checks": [
+    {
+     "name": "Fair fix added",
+     "passed": true,
+     "detail": "consumer's local courts"
+    },
+    {
+     "name": "Original kept (≥85%)",
+     "passed": true,
+     "detail": "100% of original content words kept"
+    },
+    {
+     "name": "Numbers, dates, parties kept",
+     "passed": true,
+     "detail": "all kept"
+    },
+    {
+     "name": "Limited additions (≤45 words)",
+     "passed": true,
+     "detail": "6 words added"
+    },
+    {
+     "name": "No contradiction (else human sign-off)",
+     "passed": true,
+     "detail": "NLI contradiction 0.00"
+    }
+   ]
+  },
+  {
+   "domain": "legal",
+   "original": "in such event , linden lab shall have no further obligation or liability to you under this agreement or otherwise , and you shall be entitled to no compensation or other payment , remedy , recourse or refund .",
+   "categories": [
+    "Limitation of liability"
+   ],
+   "rewrite": "in such event , linden lab shall have no further obligation or liability to you under this agreement or otherwise , and you shall be entitled to no compensation or other payment , remedy , recourse or refund except as may result from its gross negligence, willful misconduct, or liability that cannot be excluded by law .",
+   "accepted": true,
+   "signoff": false,
+   "added": [
+    "except as may result from its gross negligence, willful misconduct, or liability that cannot be excluded by law"
+   ],
+   "removed": [],
+   "checks": [
+    {
+     "name": "Fair fix added",
+     "passed": true,
+     "detail": "exception for gross negligence / what law forbids excluding"
+    },
+    {
+     "name": "Original kept (≥85%)",
+     "passed": true,
+     "detail": "100% of original content words kept"
+    },
+    {
+     "name": "Numbers, dates, parties kept",
+     "passed": true,
+     "detail": "all kept"
+    },
+    {
+     "name": "Limited additions (≤45 words)",
+     "passed": true,
+     "detail": "18 words added"
+    },
+    {
+     "name": "No contradiction (else human sign-off)",
+     "passed": true,
+     "detail": "NLI contradiction 0.00"
+    }
+   ]
+  },
+  {
+   "domain": "legal",
+   "original": "5.4 we may terminate your accounts upon a general suspension or discontinuation of the service .",
+   "categories": [
+    "Unilateral termination"
+   ],
+   "rewrite": "5.4 We may terminate your Accounts upon a general suspension or discontinuation of the Service with at least 30 days' prior written notice to you stating the reasons therefor .",
+   "accepted": true,
+   "signoff": false,
+   "added": [
+    "with at least 30 days' prior written notice to you stating the reasons therefor"
+   ],
+   "removed": [],
+   "checks": [
+    {
+     "name": "Fair fix added",
+     "passed": true,
+     "detail": "advance notice"
+    },
+    {
+     "name": "Original kept (≥85%)",
+     "passed": true,
+     "detail": "100% of original content words kept"
+    },
+    {
+     "name": "Numbers, dates, parties kept",
+     "passed": true,
+     "detail": "all kept"
+    },
+    {
+     "name": "Limited additions (≤45 words)",
+     "passed": true,
+     "detail": "14 words added"
+    },
+    {
+     "name": "No contradiction (else human sign-off)",
+     "passed": true,
+     "detail": "NLI contradiction 0.00"
+    }
+   ]
+  },
+  {
+   "domain": "legal",
+   "original": "in no event will fitbit 's total liability arising out of or in connection with these terms or from the use of or inability to use the fitbit service exceed the amounts you have paid to fitbit for use of the fitbit service or one hundred dollars ( $ 100 ) , if you have not had any payment obligations to fitbit , as applicable .",
+   "categories": [
+    "Limitation of liability"
+   ],
+   "rewrite": "in no event shall fitbit's total liability arising out of or in connection with these terms or from the use of or inability to use the fitbit service exceed the amount you have paid to fitbit for use of the fitbit service or one hundred dollars ($ 100 ), if you have not had any payment obligations to fitbit, as applicable ; however, this does not limit your rights against us due to our gross negligence, wilful misconduct, or liabilities beyond what can be legally enforced .",
+   "accepted": true,
+   "signoff": false,
+   "added": [
+    "shall fitbit's",
+    "amount",
+    "however, this does not limit your rights against us due to our gross negligence, wilful misconduct, or liabilities beyond what can be legally enforced ."
+   ],
+   "removed": [
+    "will fitbit 's",
+    "amounts",
+    "(",
+    ")",
+    ","
+   ],
+   "checks": [
+    {
+     "name": "Fair fix added",
+     "passed": true,
+     "detail": "exception for gross negligence / what law forbids excluding"
+    },
+    {
+     "name": "Original kept (≥85%)",
+     "passed": true,
+     "detail": "96% of original content words kept"
+    },
+    {
+     "name": "Numbers, dates, parties kept",
+     "passed": true,
+     "detail": "all kept"
+    },
+    {
+     "name": "Limited additions (≤45 words)",
+     "passed": true,
+     "detail": "28 words added"
+    },
+    {
+     "name": "No contradiction (else human sign-off)",
+     "passed": true,
+     "detail": "NLI contradiction 0.00"
+    }
+   ]
+  },
+  {
+   "domain": "legal",
+   "original": "19.2 the laws of the state of california , excluding its conflicts of law rules , govern your access to and use of the services .",
+   "categories": [
+    "Choice of law"
+   ],
+   "rewrite": "19.2 the laws of your country of residence , excluding those of the state of california concerning conflicts of law , govern your access to and use of the services .",
+   "accepted": true,
+   "signoff": false,
+   "added": [
+    "of your country of residence , excluding those",
+    "concerning"
+   ],
+   "removed": [
+    ", excluding its",
+    "rules"
+   ],
+   "checks": [
+    {
+     "name": "Fair fix added",
+     "passed": true,
+     "detail": "consumer's own law kept"
+    },
+    {
+     "name": "Original kept (≥85%)",
+     "passed": true,
+     "detail": "92% of original content words kept"
+    },
+    {
+     "name": "Numbers, dates, parties kept",
+     "passed": true,
+     "detail": "all kept"
+    },
+    {
+     "name": "Limited additions (≤45 words)",
+     "passed": true,
+     "detail": "9 words added"
+    },
+    {
+     "name": "No contradiction (else human sign-off)",
+     "passed": true,
+     "detail": "NLI contradiction 0.02"
+    }
+   ]
+  },
+  {
+   "domain": "legal",
+   "original": "nintendo may from time to time change the nintendo account service , in part or in whole , for the benefit of the nintendo account service users .",
+   "categories": [
+    "Unilateral change"
+   ],
+   "rewrite": "Nintendo may from time to time modify the Nintendo Account Service, either partially or entirely, for the benefit of Nintendo Account Service users. However, if a user objects to such modification, they have 30 days from notification of the proposed change to close their account without penalty.",
+   "accepted": false,
+   "signoff": false,
+   "added": [
+    "modify",
+    "either partially",
+    "entirely,",
+    "However, if a user objects to such modification, they have 30 days from notification of the proposed change to close their account without penalty."
+   ],
+   "removed": [
+    "change",
+    ", in part",
+    "in whole ,",
+    "the",
+    "."
+   ],
+   "checks": [
+    {
+     "name": "Fair fix added",
+     "passed": true,
+     "detail": "right to reject or leave without penalty"
+    },
+    {
+     "name": "Original kept (≥85%)",
+     "passed": false,
+     "detail": "78% of original content words kept"
+    },
+    {
+     "name": "Numbers, dates, parties kept",
+     "passed": true,
+     "detail": "all kept"
+    },
+    {
+     "name": "Limited additions (≤45 words)",
+     "passed": true,
+     "detail": "28 words added"
+    },
+    {
+     "name": "No contradiction (else human sign-off)",
+     "passed": true,
+     "detail": "NLI contradiction 0.00"
+    }
+   ]
+  },
+  {
+   "domain": "legal",
+   "original": "linden lab further reserves the right to terminate usage subscriptions and/or virtual goods and services for cause immediately at its sole discretion without advance notice or liability .",
+   "categories": [
+    "Unilateral termination"
+   ],
+   "rewrite": "linden lab may terminate usage subscriptions and/or virtual goods and services for cause immediately at its sole discretion without advance notice or liability , provided that they provide reasonable prior notice and state a specific reason .",
+   "accepted": false,
+   "signoff": false,
+   "added": [
+    "may",
+    "provided that they provide reasonable prior notice and state a specific reason ."
+   ],
+   "removed": [
+    "further reserves the right to"
+   ],
+   "checks": [
+    {
+     "name": "Fair fix added",
+     "passed": true,
+     "detail": "a stated reason"
+    },
+    {
+     "name": "Original kept (≥85%)",
+     "passed": false,
+     "detail": "83% of original content words kept"
+    },
+    {
+     "name": "Numbers, dates, parties kept",
+     "passed": true,
+     "detail": "all kept"
+    },
+    {
+     "name": "Limited additions (≤45 words)",
+     "passed": true,
+     "detail": "14 words added"
+    },
+    {
+     "name": "No contradiction (else human sign-off)",
+     "passed": true,
+     "detail": "NLI contradiction 0.00"
+    }
+   ]
+  },
+  {
+   "domain": "legal",
+   "original": "the oculus parties shall have no liability for any lost profits or other consequential , special , punitive , indirect or incidental damages , arising from or related to your use or inability to use the services , even if an oculus party has been advised of the possibility of such damages .",
+   "categories": [
+    "Limitation of liability"
+   ],
+   "rewrite": "the oculus parties shall have no liability for any lost profits or other consequential, special, punitive, indirect, or incidental damages, except in cases where their actions were due to gross negligence, willful misconduct, or liabilities beyond their control as recognized under applicable laws. however, this exclusion does not apply if the loss resulted from our failure to perform our duties with reasonable care.",
+   "accepted": false,
+   "signoff": false,
+   "added": [
+    "except in cases where their actions were due to gross negligence, willful misconduct, or liabilities beyond their control as recognized under applicable laws. however, this exclusion does not apply if the loss resulted",
+    "our failure",
+    "perform our duties with reasonable care."
+   ],
+   "removed": [
+    ",",
+    ",",
+    ",",
+    ", arising",
+    "or related",
+    "your use or inability to use the services , even if an oculus party has been advised of the possibility of such damages ."
+   ],
+   "checks": [
+    {
+     "name": "Fair fix added",
+     "passed": true,
+     "detail": "exception for gross negligence / what law forbids excluding"
+    },
+    {
+     "name": "Original kept (≥85%)",
+     "passed": false,
+     "detail": "55% of original content words kept"
+    },
+    {
+     "name": "Numbers, dates, parties kept",
+     "passed": true,
+     "detail": "all kept"
+    },
+    {
+     "name": "Limited additions (≤45 words)",
+     "passed": true,
+     "detail": "41 words added"
+    },
+    {
+     "name": "No contradiction (else human sign-off)",
+     "passed": true,
+     "detail": "NLI contradiction 0.00"
+    }
+   ]
+  },
+  {
+   "domain": "legal",
+   "original": "you agree that any claim or dispute you may have against supercell must be resolved exclusively by a court located in san francisco , california .",
+   "categories": [
+    "Jurisdiction"
+   ],
+   "rewrite": "you agree that any claim or dispute you may have against us must be resolved exclusively by a court located in your place of residence .",
+   "accepted": false,
+   "signoff": false,
+   "added": [
+    "us",
+    "your place of residence"
+   ],
+   "removed": [
+    "supercell",
+    "san francisco",
+    "california ."
+   ],
+   "checks": [
+    {
+     "name": "Fair fix added",
+     "passed": true,
+     "detail": "consumer's own law kept, consumer's local courts"
+    },
+    {
+     "name": "Original kept (≥85%)",
+     "passed": false,
+     "detail": "69% of original content words kept"
+    },
+    {
+     "name": "Numbers, dates, parties kept",
+     "passed": true,
+     "detail": "all kept"
+    },
+    {
+     "name": "Limited additions (≤45 words)",
+     "passed": true,
+     "detail": "5 words added"
+    },
+    {
+     "name": "No contradiction (else human sign-off)",
+     "passed": true,
+     "detail": "NLI contradiction 0.00"
+    }
+   ]
+  }
+ ],
+ "news_stats": {
+  "flagged_and_changed": 81,
+  "accepted": 49
+ },
+ "legal_stats": {
+  "clauses": 230,
+  "accepted": 187
+ },
+ "headline": {
+  "verifier_bad_without": 0.5393258426966292,
+  "verifier_bad_with": 0.2608695652173913,
+  "verifier_n_inputs": 800,
+  "legal_fixed_base_greedy": 0.2956521739130435,
+  "legal_fixed_sft_greedy": 0.4434782608695652,
+  "legal_fixed_sft_best": 0.8130434782608695,
+  "router_unseen_source": 0.8442000000000001
+ }
+}

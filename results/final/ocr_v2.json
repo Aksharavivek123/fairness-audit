@@ -1,0 +1,201 @@
+{
+ "n": 500,
+ "failure_rule": "OCR confidence < 60.0 or fewer than 50% of the words recovered",
+ "conditions": {
+  "clean_0": {
+   "wer": 0.03499317539188132,
+   "ocr_conf": 94.32483657973172,
+   "ocr_failure_rate": 0.0,
+   "ocr_failure_rate_ci95": [
+    0.0,
+    0.0
+   ],
+   "label_agreement_when_read": 0.976,
+   "label_agreement_when_read_ci95": [
+    0.962,
+    0.988
+   ],
+   "n_read": 500,
+   "handled_correctly": 0.976,
+   "handled_correctly_ci95": [
+    0.962,
+    0.988
+   ]
+  },
+  "noise_1": {
+   "wer": 0.06129496032682221,
+   "ocr_conf": 92.45175947101713,
+   "ocr_failure_rate": 0.0,
+   "ocr_failure_rate_ci95": [
+    0.0,
+    0.0
+   ],
+   "label_agreement_when_read": 0.954,
+   "label_agreement_when_read_ci95": [
+    0.9359500000000001,
+    0.972
+   ],
+   "n_read": 500,
+   "handled_correctly": 0.954,
+   "handled_correctly_ci95": [
+    0.9359500000000001,
+    0.972
+   ]
+  },
+  "noise_2": {
+   "wer": 0.9998259005145798,
+   "ocr_conf": 0.8749666666666667,
+   "ocr_failure_rate": 1.0,
+   "ocr_failure_rate_ci95": [
+    1.0,
+    1.0
+   ],
+   "label_agreement_when_read": null,
+   "label_agreement_when_read_ci95": null,
+   "n_read": 0,
+   "handled_correctly": 1.0,
+   "handled_correctly_ci95": [
+    1.0,
+    1.0
+   ]
+  },
+  "noise_3": {
+   "wer": 1.0,
+   "ocr_conf": 0.0,
+   "ocr_failure_rate": 1.0,
+   "ocr_failure_rate_ci95": [
+    1.0,
+    1.0
+   ],
+   "label_agreement_when_read": null,
+   "label_agreement_when_read_ci95": null,
+   "n_read": 0,
+   "handled_correctly": 1.0,
+   "handled_correctly_ci95": [
+    1.0,
+    1.0
+   ]
+  },
+  "blur_1": {
+   "wer": 0.041406187400512065,
+   "ocr_conf": 93.49247025990566,
+   "ocr_failure_rate": 0.002,
+   "ocr_failure_rate_ci95": [
+    0.0,
+    0.006
+   ],
+   "label_agreement_when_read": 0.9659318637274549,
+   "label_agreement_when_read_ci95": [
+    0.9498997995991983,
+    0.9819639278557114
+   ],
+   "n_read": 499,
+   "handled_correctly": 0.966,
+   "handled_correctly_ci95": [
+    0.95,
+    0.982
+   ]
+  },
+  "blur_2": {
+   "wer": 0.09528418596392788,
+   "ocr_conf": 91.98103269268007,
+   "ocr_failure_rate": 0.0,
+   "ocr_failure_rate_ci95": [
+    0.0,
+    0.0
+   ],
+   "label_agreement_when_read": 0.89,
+   "label_agreement_when_read_ci95": [
+    0.862,
+    0.916
+   ],
+   "n_read": 500,
+   "handled_correctly": 0.89,
+   "handled_correctly_ci95": [
+    0.862,
+    0.916
+   ]
+  },
+  "blur_3": {
+   "wer": 0.13507141181819343,
+   "ocr_conf": 90.12766314619773,
+   "ocr_failure_rate": 0.002,
+   "ocr_failure_rate_ci95": [
+    0.0,
+    0.006
+   ],
+   "label_agreement_when_read": 0.8136272545090181,
+   "label_agreement_when_read_ci95": [
+    0.779559118236473,
+    0.845691382765531
+   ],
+   "n_read": 499,
+   "handled_correctly": 0.814,
+   "handled_correctly_ci95": [
+    0.78,
+    0.848
+   ]
+  },
+  "skew_1": {
+   "wer": 0.037266618683660276,
+   "ocr_conf": 94.09850482123393,
+   "ocr_failure_rate": 0.0,
+   "ocr_failure_rate_ci95": [
+    0.0,
+    0.0
+   ],
+   "label_agreement_when_read": 0.962,
+   "label_agreement_when_read_ci95": [
+    0.944,
+    0.978
+   ],
+   "n_read": 500,
+   "handled_correctly": 0.962,
+   "handled_correctly_ci95": [
+    0.944,
+    0.978
+   ]
+  },
+  "skew_2": {
+   "wer": 0.06408918187410065,
+   "ocr_conf": 92.49275757105474,
+   "ocr_failure_rate": 0.002,
+   "ocr_failure_rate_ci95": [
+    0.0,
+    0.006
+   ],
+   "label_agreement_when_read": 0.9539078156312625,
+   "label_agreement_when_read_ci95": [
+    0.9358216432865732,
+    0.9719438877755511
+   ],
+   "n_read": 499,
+   "handled_correctly": 0.954,
+   "handled_correctly_ci95": [
+    0.936,
+    0.97
+   ]
+  },
+  "skew_3": {
+   "wer": 0.2027021035943259,
+   "ocr_conf": 83.22474555631554,
+   "ocr_failure_rate": 0.006,
+   "ocr_failure_rate_ci95": [
+    0.0,
+    0.014
+   ],
+   "label_agreement_when_read": 0.8289738430583501,
+   "label_agreement_when_read_ci95": [
+    0.7967806841046278,
+    0.8611670020120724
+   ],
+   "n_read": 497,
+   "handled_correctly": 0.83,
+   "handled_correctly_ci95": [
+    0.796,
+    0.864
+   ]
+  }
+ },
+ "_minutes": 51.50795065959294
+}

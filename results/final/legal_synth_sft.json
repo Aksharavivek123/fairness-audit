@@ -1,0 +1,11 @@
+{
+ "source": "CLAUDETTE train split, unfair clauses only (gold categories)",
+ "n_clauses": 630,
+ "candidates_per_clause": 9,
+ "kept_pairs": 374,
+ "kept_rate": 0.5936507936507937,
+ "greedy_alone_would_keep": 0.2841269841269841,
+ "sft_steps": 72,
+ "loss_last20": 0.19136009933426976,
+ "_minutes": 187.09219922622046
+}

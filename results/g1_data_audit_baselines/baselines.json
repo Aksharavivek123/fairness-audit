@@ -1,0 +1,210 @@
+{
+ "news": {
+  "random_split": {
+   "majority": {
+    "accuracy": {
+     "mean": 0.5082,
+     "std": 0.0
+    },
+    "macro_f1": {
+     "mean": 0.3369,
+     "std": 0.0
+    }
+   },
+   "length_only_lr": {
+    "accuracy": {
+     "mean": 0.5541,
+     "std": 0.0073
+    },
+    "macro_f1": {
+     "mean": 0.5538,
+     "std": 0.0076
+    }
+   },
+   "tfidf_lr": {
+    "accuracy": {
+     "mean": 0.726,
+     "std": 0.0228
+    },
+    "macro_f1": {
+     "mean": 0.7253,
+     "std": 0.0232
+    }
+   },
+   "tfidf_svm": {
+    "accuracy": {
+     "mean": 0.7114,
+     "std": 0.0141
+    },
+    "macro_f1": {
+     "mean": 0.7109,
+     "std": 0.0145
+    }
+   },
+   "tfidf_cnb": {
+    "accuracy": {
+     "mean": 0.7247,
+     "std": 0.006
+    },
+    "macro_f1": {
+     "mean": 0.7238,
+     "std": 0.0064
+    }
+   }
+  },
+  "grouped_by_article": {
+   "majority": {
+    "accuracy": {
+     "mean": 0.5351,
+     "std": 0.0264
+    },
+    "macro_f1": {
+     "mean": 0.3484,
+     "std": 0.0113
+    }
+   },
+   "length_only_lr": {
+    "accuracy": {
+     "mean": 0.5473,
+     "std": 0.011
+    },
+    "macro_f1": {
+     "mean": 0.5456,
+     "std": 0.0117
+    }
+   },
+   "tfidf_lr": {
+    "accuracy": {
+     "mean": 0.7185,
+     "std": 0.005
+    },
+    "macro_f1": {
+     "mean": 0.7171,
+     "std": 0.0055
+    }
+   },
+   "tfidf_svm": {
+    "accuracy": {
+     "mean": 0.7159,
+     "std": 0.0057
+    },
+    "macro_f1": {
+     "mean": 0.7147,
+     "std": 0.0047
+    }
+   },
+   "tfidf_cnb": {
+    "accuracy": {
+     "mean": 0.7307,
+     "std": 0.006
+    },
+    "macro_f1": {
+     "mean": 0.7281,
+     "std": 0.006
+    }
+   }
+  },
+  "leave_one_outlet_out": {
+   "majority": {
+    "accuracy": {
+     "mean": 0.2827,
+     "std": 0.1252
+    },
+    "macro_f1": {
+     "mean": 0.2129,
+     "std": 0.0765
+    }
+   },
+   "length_only_lr": {
+    "accuracy": {
+     "mean": 0.3966,
+     "std": 0.1236
+    },
+    "macro_f1": {
+     "mean": 0.3789,
+     "std": 0.1237
+    }
+   },
+   "tfidf_lr": {
+    "accuracy": {
+     "mean": 0.6306,
+     "std": 0.0546
+    },
+    "macro_f1": {
+     "mean": 0.5765,
+     "std": 0.0708
+    }
+   },
+   "tfidf_svm": {
+    "accuracy": {
+     "mean": 0.6435,
+     "std": 0.038
+    },
+    "macro_f1": {
+     "mean": 0.5806,
+     "std": 0.0562
+    }
+   },
+   "tfidf_cnb": {
+    "accuracy": {
+     "mean": 0.6485,
+     "std": 0.0515
+    },
+    "macro_f1": {
+     "mean": 0.5886,
+     "std": 0.0548
+    }
+   }
+  }
+ },
+ "legal": {
+  "n_train": 5532,
+  "n_test": 1607,
+  "majority_micro_f1": 0.0,
+  "tfidf_lr": {
+   "micro_f1": 0.72,
+   "macro_f1": 0.7430879107579242,
+   "per_label_f1": {
+    "Limitation of liability": 0.7126436781609196,
+    "Unilateral termination": 0.7252747252747253,
+    "Unilateral change": 0.6506024096385542,
+    "Content removal": 0.6,
+    "Contract by using": 0.7755102040816326,
+    "Choice of law": 0.8571428571428571,
+    "Jurisdiction": 0.8,
+    "Arbitration": 0.8235294117647058
+   },
+   "unfair_vs_fair_f1": 0.7989130434782609
+  },
+  "unfair_rate_test": 0.10703173615432483,
+  "all_unfair_baseline_f1": 0.19336706014614952
+ },
+ "zero_shot_llm_news": {
+  "accuracy": 0.7058823529411765,
+  "macro_f1": 0.7057297764648667,
+  "precision": 0.6818181818181818,
+  "recall": 0.7171314741035857,
+  "f1": 0.6990291262135923,
+  "mcc": 0.4123196655584434,
+  "kappa": 0.41181765159097616,
+  "auroc": 0.7578670823950575,
+  "pr_auc": 0.7374649608130683,
+  "brier": 0.2545121088337111,
+  "ece": 0.2217134354915293,
+  "note": "threshold = median score (no tuning labels used)"
+ },
+ "zero_shot_llm_legal_unfair_vs_fair": {
+  "accuracy": 0.542,
+  "macro_f1": 0.440456235858692,
+  "precision": 0.116,
+  "recall": 0.7837837837837838,
+  "f1": 0.20209059233449478,
+  "mcc": 0.16044564637418376,
+  "kappa": 0.08399999999999996,
+  "auroc": 0.6829723892358882,
+  "pr_auc": 0.12403536269049131,
+  "brier": 0.27792847276693555,
+  "ece": 0.4442127777934074
+ },
+ "_minutes": 43.92889738082886
+}
